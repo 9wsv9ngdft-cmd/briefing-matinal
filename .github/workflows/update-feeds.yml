@@ -1,0 +1,35 @@
+name: Mettre à jour les flux RSS
+
+on:
+  schedule:
+    # Toutes les 2 heures entre 5h et 21h UTC
+    - cron: "0 5-21/2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-rss:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rafraîchir data/feeds.json
+        run: python3 scripts/update_feeds.py
+
+      - name: Enregistrer les nouveaux titres si modifiés
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/feeds.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: mise à jour automatique des flux RSS"
+            git push
+          fi

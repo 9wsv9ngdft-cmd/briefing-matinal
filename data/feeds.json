@@ -1,0 +1,75 @@
+{
+  "updated_at": "2026-12-04T07:30:00Z",
+  "items": [
+    {
+      "id": "fi-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Transports en Île-de-France : trafic globalement fluide en début de matinée sur les principales lignes",
+      "summary": "La circulation reste régulière sur le réseau métro et RER malgré quelques ralentissements ponctuels liés à la météo hivernale.",
+      "link": "https://www.franceinfo.fr/",
+      "published": "Il y a 12 min"
+    },
+    {
+      "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Rénovation thermique et sobriété : les gestes simples qui réduisent vraiment la facture d'hiver",
+      "summary": "Des mesures concrètes sur le pilotage pièce par pièce et la chasse aux veilles permettent de réduire significativement la consommation.",
+      "link": "https://vert.eco/",
+      "published": "Il y a 24 min"
+    },
+    {
+      "id": "f24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Union européenne : nouvelles négociations autour des infrastructures ferroviaires transfrontalières",
+      "summary": "Les ministres des Transports examinent un plan d'investissement pour accélérer les trains de nuit et les liaisons régionales.",
+      "link": "https://www.france24.com/fr/",
+      "published": "Il y a 35 min"
+    },
+    {
+      "id": "rep-1",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "En ville, les micro-forêts et cours végétalisées confirment leur efficacité face aux pluies intenses",
+      "summary": "De nouvelles études locales montrent une meilleure infiltration de l'eau et un retour rapide de la biodiversité urbaine.",
+      "link": "https://reporterre.net/",
+      "published": "Il y a 48 min"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Énergies renouvelables : l'éolien et le solaire franchissent un nouveau cap de production en Europe",
+      "summary": "Le stockage par batteries et la flexibilité des réseaux deviennent les priorités industrielles des prochains mois.",
+      "link": "https://www.rfi.fr/fr/",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lm-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Qualité des fleuves français : un suivi hydrologique en temps réel de plus en plus précis",
+      "summary": "Grâce aux capteurs ouverts et aux données publiques, les communes anticipent mieux les crues hivernales comme les étiages d'été.",
+      "link": "https://www.lemonde.fr/planete/",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "bp-1",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
+      "category": "ecolo",
+      "title": "Mobilité du quotidien : pourquoi la marche et le vélo restent les grands gagnants des trajets courts",
+      "summary": "Analyse sourcée des impacts sur la santé, le budget des ménages et les émissions locales de particules fines.",
+      "link": "https://bonpote.com/",
+      "published": "Il y a 2 h"
+    }
+  ]
+}

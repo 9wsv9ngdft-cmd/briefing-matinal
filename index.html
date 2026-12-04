@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="vert-matin">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Briefing Matinal</title>
+  <meta name="description" content="Briefing matinal épuré : éphémérides, météo 6h, transports, niveau de la Seine, qualité de l'air, actualités et culture légère." />
+  <meta name="theme-color" content="#24543a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Briefing" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- BARRE SUPÉRIEURE : ÉPHÉMÉRIDES & ACTIONS -->
+    <header class="ephemeris-bar" aria-label="Éphémérides du jour">
+      <div class="ephemeris-left">
+        <span class="eph-date" id="eph-date">Chargement…</span>
+        <span class="eph-sep" aria-hidden="true">·</span>
+        <span class="eph-saint" id="eph-saint">Bonne journée</span>
+      </div>
+      <div class="ephemeris-right">
+        <span class="eph-sun" id="eph-sun" title="Lever, coucher et durée du jour">☀️ --:-- / --:--</span>
+        <button class="icon-btn" id="btn-refresh" type="button" title="Actualiser les données" aria-label="Actualiser les données">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <polyline points="21 3 21 9 15 9"/>
+          </svg>
+        </button>
+        <button class="icon-btn" id="btn-settings" type="button" title="Réglages" aria-label="Ouvrir les réglages">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- BANDEAU D'ALERTE DYNAMIQUE (MASQUÉ PAR DÉFAUT) -->
+    <section id="alert-banner" class="alert-banner hidden" role="alert" aria-live="polite"></section>
+
+    <!-- 1. EN-TÊTE OUVERT : MÉTÉO SUR 6 HEURES (HORS TUILE) -->
+    <section id="module-weather" class="weather-hero" aria-label="Météo sur 6 heures">
+      <div class="weather-main">
+        <div class="weather-now">
+          <div class="weather-icon" id="weather-icon" aria-hidden="true">⛅</div>
+          <div>
+            <div class="weather-temp-row">
+              <span class="weather-temp" id="weather-temp">--°</span>
+              <span class="weather-city" id="weather-city">Issy-les-Moulineaux</span>
+            </div>
+            <p class="weather-desc" id="weather-desc">Chargement de la météo…</p>
+          </div>
+        </div>
+        <div class="weather-advice">
+          <div class="advice-chip" id="advice-outfit">🧥 Conseil tenue en cours…</div>
+          <div class="advice-chip advice-slot" id="advice-slot">🚶 Créneau sortie en cours…</div>
+        </div>
+      </div>
+
+      <div class="weather-hourly" id="weather-hourly" aria-label="Prévisions des 6 prochaines heures">
+        <!-- Injecté par JS -->
+      </div>
+    </section>
+
+    <!-- 2. LIGNE DE PASTILLES DISCRÈTES -->
+    <section class="pills-section" aria-label="Indicateurs rapides">
+      <div class="pills-row" id="pills-row">
+        <button class="pill" id="pill-transport" type="button" data-panel="transport" aria-expanded="false">
+          <span class="pill-dot dot-ok" id="dot-transport"></span>
+          <span class="pill-label">Transports</span>
+          <strong class="pill-value" id="val-transport">Tout roule</strong>
+          <span class="pill-chevron" aria-hidden="true">▾</span>
+        </button>
+
+        <button class="pill" id="pill-seine" type="button" data-panel="seine" aria-expanded="false">
+          <span class="pill-dot dot-ok" id="dot-seine"></span>
+          <span class="pill-label">Seine</span>
+          <strong class="pill-value" id="val-seine">-- m · --</strong>
+          <span class="pill-chevron" aria-hidden="true">▾</span>
+        </button>
+
+        <button class="pill" id="pill-air" type="button" data-panel="air" aria-expanded="false">
+          <span class="pill-dot dot-ok" id="dot-air"></span>
+          <span class="pill-label">Air</span>
+          <strong class="pill-value" id="val-air">--</strong>
+          <span class="pill-chevron" aria-hidden="true">▾</span>
+        </button>
+
+        <button class="pill" id="pill-countdown" type="button" data-panel="countdown" aria-expanded="false">
+          <span class="pill-dot dot-neutral"></span>
+          <span class="pill-label" id="label-countdown">Zone C</span>
+          <strong class="pill-value" id="val-countdown">J---</strong>
+          <span class="pill-chevron" aria-hidden="true">▾</span>
+        </button>
+      </div>
+
+      <!-- PANNEAU DÉPLIABLE DES PASTILLES -->
+      <div id="pill-drawer" class="pill-drawer hidden" aria-live="polite"></div>
+    </section>
+
+    <!-- 3. FIL D'ACTUALITÉS : ROTATION DOUCE 5 SECONDES -->
+    <section id="module-news" class="news-strip" aria-label="Fil d'actualités">
+      <div class="news-top">
+        <div class="news-filters" role="tablist" aria-label="Filtrer les actualités">
+          <button class="filter-btn active" type="button" data-filter="all">Tous</button>
+          <button class="filter-btn" type="button" data-filter="actu">Actu</button>
+          <button class="filter-btn" type="button" data-filter="ecolo">Écolo</button>
+        </div>
+        <div class="news-controls">
+          <span class="news-counter" id="news-counter">1 / 12</span>
+          <span class="news-pause-badge hidden" id="news-pause-badge">En pause</span>
+          <button class="mini-btn" id="news-prev" type="button" title="Titre précédent" aria-label="Titre précédent">‹</button>
+          <button class="mini-btn" id="news-toggle" type="button" title="Mettre en pause ou reprendre" aria-label="Mettre en pause ou reprendre">⏸</button>
+          <button class="mini-btn" id="news-next" type="button" title="Titre suivant" aria-label="Titre suivant">›</button>
+        </div>
+      </div>
+
+      <div class="news-body" id="news-body" tabindex="0">
+        <div class="news-meta">
+          <span class="news-badge" id="news-source">Actu</span>
+          <span class="news-time" id="news-time">--</span>
+        </div>
+        <h2 class="news-title" id="news-title">Chargement des titres du matin…</h2>
+        <p class="news-summary hidden" id="news-summary"></p>
+        <div class="news-actions hidden" id="news-actions">
+          <a id="news-link" href="#" target="_blank" rel="noopener noreferrer" class="text-link">Lire l'article complet ↗</a>
+          <button type="button" id="news-close-summary" class="text-btn">Fermer le résumé</button>
+        </div>
+      </div>
+
+      <div class="news-progress-track" aria-hidden="true">
+        <div class="news-progress-fill" id="news-progress"></div>
+      </div>
+    </section>
+
+    <!-- 4. GRILLE BENTO -->
+    <main class="bento-grid" aria-label="Contenus du matin">
+      <!-- CARTE 1 : AGENDA & RAPPELS -->
+      <article id="module-agenda" class="bento-card bento-wide">
+        <div class="card-head">
+          <h3>Agenda &amp; Rappels</h3>
+          <span class="card-tag" id="agenda-count">0 actif</span>
+        </div>
+        <form id="agenda-form" class="agenda-form">
+          <input type="time" id="agenda-time" class="input-time" aria-label="Heure optionnelle" />
+          <input type="text" id="agenda-input" class="input-text" placeholder="Ajouter un rappel pour aujourd'hui…" maxlength="90" required />
+          <button type="submit" class="btn-primary-sm" aria-label="Ajouter">+</button>
+        </form>
+        <ul id="agenda-list" class="agenda-list"></ul>
+      </article>
+
+      <!-- CARTE 2 : CE JOUR-LÀ -->
+      <article id="module-history" class="bento-card">
+        <div class="card-head">
+          <h3>Ce jour-là</h3>
+          <button type="button" class="card-action" id="history-next" title="Voir un autre événement">Autre ↻</button>
+        </div>
+        <div class="history-year" id="history-year">----</div>
+        <p class="card-text" id="history-text">Chargement de l'éphéméride historique…</p>
+        <a id="history-link" class="text-link hidden" href="#" target="_blank" rel="noopener noreferrer">Wikipédia ↗</a>
+      </article>
+
+      <!-- CARTE 3 : MOT RARE / MINI-ÉNIGME -->
+      <article id="module-word" class="bento-card">
+        <div class="card-head">
+          <h3 id="culture-mode-title">Mot rare</h3>
+          <div class="card-head-actions">
+            <button type="button" class="card-action" id="culture-switch" title="Alterner Mot rare / Mini-énigme">Énigme</button>
+            <button type="button" class="card-action" id="culture-shuffle" title="Nouveau tirage">↻</button>
+          </div>
+        </div>
+        <div id="culture-content"></div>
+      </article>
+
+      <!-- CARTE 4 : PODCASTS DU MATIN -->
+      <article id="module-podcasts" class="bento-card bento-wide">
+        <div class="card-head">
+          <h3>Podcasts du matin</h3>
+          <span class="card-tag">Pause café</span>
+        </div>
+        <div id="podcasts-list" class="podcasts-list"></div>
+      </article>
+    </main>
+
+    <footer class="app-footer">
+      <span id="last-sync">Synchronisation…</span>
+      <span>·</span>
+      <span>100 % local, sans pub ni suivi</span>
+    </footer>
+  </div>
+
+  <!-- TIROIR DE RÉGLAGES -->
+  <div id="settings-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <aside id="settings-drawer" class="settings-drawer hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+    <div class="drawer-head">
+      <h2 id="settings-title">Réglages</h2>
+      <button type="button" class="icon-btn" id="btn-close-settings" aria-label="Fermer les réglages">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="settings-group">
+        <h3>Ambiance visuelle</h3>
+        <div class="theme-picker" id="theme-picker">
+          <button type="button" class="theme-chip" data-theme-choice="vert-matin">🌿 Vert Matin</button>
+          <button type="button" class="theme-chip" data-theme-choice="vert-foret">🌲 Vert Forêt</button>
+          <button type="button" class="theme-chip" data-theme-choice="brume-claire">☁️ Brume</button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <h3>Modules affichés</h3>
+        <div class="toggle-grid" id="module-toggles"></div>
+      </div>
+
+      <div class="settings-group">
+        <h3>Fil d'actualités</h3>
+        <label class="field-row">
+          <span>Cadence de rotation</span>
+          <select id="setting-news-speed">
+            <option value="5000">5 secondes (rapide)</option>
+            <option value="8000">8 secondes (posé)</option>
+            <option value="0">Manuel uniquement</option>
+          </select>
+        </label>
+        <div class="sources-grid" id="sources-toggles"></div>
+      </div>
+
+      <div class="settings-group">
+        <h3>Localisation &amp; Seine</h3>
+        <label class="field-stack">
+          <span>Ville affichée</span>
+          <input type="text" id="setting-city" placeholder="Issy-les-Moulineaux" />
+        </label>
+        <div class="coords-row">
+          <label class="field-stack">
+            <span>Latitude</span>
+            <input type="number" step="0.0001" id="setting-lat" />
+          </label>
+          <label class="field-stack">
+            <span>Longitude</span>
+            <input type="number" step="0.0001" id="setting-lon" />
+          </label>
+        </div>
+        <label class="field-row">
+          <span>Station Seine (Hub'Eau)</span>
+          <select id="setting-seine-station">
+            <option value="F700000103">Paris-Austerlitz (référence)</option>
+            <option value="F706000101">Suresnes (aval)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="settings-group">
+        <h3>Transports favoris</h3>
+        <p class="field-hint">Séparez vos lignes par des virgules (ex. M12, RER C, T2).</p>
+        <input type="text" id="setting-lines" class="full-input" placeholder="M12, RER C, T2, Bus 123" />
+        <label class="field-stack" style="margin-top:0.65rem;">
+          <span>Endpoint trafic optionnel (Home Assistant / proxy)</span>
+          <input type="url" id="setting-transport-url" placeholder="http://homeassistant.local:8123/..." />
+        </label>
+      </div>
+
+      <div class="settings-group">
+        <h3>Simulateur d'alertes (test)</h3>
+        <div class="sim-grid">
+          <label class="switch-row">
+            <span>Vigilance Météo-France</span>
+            <input type="checkbox" id="sim-weather" />
+          </label>
+          <label class="switch-row">
+            <span>Crue de la Seine</span>
+            <input type="checkbox" id="sim-seine" />
+          </label>
+          <label class="switch-row">
+            <span>Trafic perturbé</span>
+            <input type="checkbox" id="sim-transport" />
+          </label>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <h3>Sauvegarde &amp; Transfert</h3>
+        <div class="btn-row">
+          <button type="button" class="btn-secondary" id="btn-export-config">Exporter JSON</button>
+          <label class="btn-secondary file-btn">
+            Importer JSON
+            <input type="file" id="input-import-config" accept="application/json" hidden />
+          </label>
+          <button type="button" class="btn-danger-ghost" id="btn-reset-config">Réinitialiser</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="./js/saints.js"></script>
+  <script src="./js/culture-data.js"></script>
+  <script src="./js/api.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
