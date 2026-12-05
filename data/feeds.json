@@ -1,54 +1,54 @@
 {
-  "updated_at": "2026-12-04T21:38:36.833267Z",
+  "updated_at": "2026-12-05T14:06:42.714293Z",
   "items": [
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Présidentielle 2027 : le candidat LFI Jean-Luc Mélenchon, renforcé par l'accord trouvé avec les Ecologistes, tient un meeting au Havre",
+      "summary": "Les deux autres principaux candidats à gauche, Raphaël Glucksmann et Fabien Roussel, tiennent eux leur premier grand meeting de campagne dimanche.",
+      "link": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 min"
+    },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "«J’ai été un objet que l’on possédait»: à son procès en France, une Ivoirienne raconte huit ans d'esclavage moderne",
-      "summary": "Un procès pour traite des êtres humains s’est ouvert vendredi 4 décembre au tribunal correctionnel de Bobigny, à côté de Paris. Mme A.K., aujourd’hui âgée d’une trentaine d’années, affirme avoir été exploitée dès l’âge de 10 ans par une fam…",
-      "link": "https://www.rfi.fr/fr/france/20261204-j-ai-%C3%A9t%C3%A9-un-objet-que-l-on-poss%C3%A9dait-%C3%A0-son-proc%C3%A8s-en-france-une-ivoirienne-raconte-huit-ans-d-esclavage-moderne",
-      "published": "Il y a 30 min"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen",
-      "summary": "Frédéric Chatillon et Axel Loustau, figures emblématiques de l'ex-GUD et anciens proches de la figure de l'extrême droite française Marine Le Pen, ont été mis en examen vendredi 4 décembre pour détournement de fonds publics en bande organis…",
-      "link": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen",
-      "published": "Il y a 39 min"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "CAF Awards 2026 : le Maroc rafle la mise",
-      "summary": "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos. Les choix du jury sont-ils incont…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
-      "summary": "Le ministre du logement a réuni en visioconférence vendredi 4 décembre les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée na…",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
-      "published": "Il y a 1 h"
+      "title": "La Suisse à nouveau épinglée par le Conseil de l'Europe pour son inaction climatique",
+      "summary": "Vendredi 4 décembre, le Conseil de l'Europe a demandé au pays de « clarifier ses intentions » d'ici à un an car il ne s'est toujours pas mis en conformité avec l'arrêt rendu en 2024 par la Cour européenne des droits de l'homme. La CEDH avai…",
+      "link": "https://www.rfi.fr/fr/europe/20261205-la-suisse-%C3%A0-nouveau-%C3%A9pingl%C3%A9e-par-le-conseil-de-l-europe-pour-son-inaction-climatique",
+      "published": "Il y a 6 min"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"François Hollande, (re)lui président ?\" : regardez le documentaire de franceinfo consacré à l'ex-chef de l'Etat, qui maintient le suspense sur ses ambitions pour 2027",
-      "summary": "Le député socialiste de Corrèze veut attendre février pour se prononcer sur une possible candidature. Mais l'hypothèse d'un retour à l'Elysée est-elle crédible ? Décryptage et analyse, avec les spécialistes politiques de France Télévisions.",
-      "link": "https://www.franceinfo.fr/politique/francois-hollande/direct-francois-hollande-re-lui-president-regardez-le-documentaire-de-franceinfo-consacre-a-l-ex-chef-de-l-etat-qui-maintient-le-suspense-sur-ses-ambitions-pour-2027_8312727.html#xtor=RSS-3-[lestitres]",
+      "title": "Mort de Quentin Deranque : après des révélations du \"Figaro\", Bruno Retailleau juge \"impossible qu'on laisse siéger\" le député LFI Raphaël Arnault",
+      "summary": "Le quotidien affirme que le député insoumis a échangé des messages avec les militants antifascistes mis en cause dans la mort de Quentin Deranque quelques heures après les violences à l'origine de son décès.",
+      "link": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-apres-des-revelations-du-figaro-bruno-retailleau-juge-impossible-qu-on-laisse-sieger-le-depute-lfi-raphael-arnault_8316177.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 17 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Dany Laferrière : \"Le premier pays d'un écrivain est sa bibliothèque\"",
+      "summary": "L'invité de notre émission \"Avec Judith\" cette semaine est Dany Laferrière, écrivain né à Port-au-Prince, en Haïti, et membre de l'Académie française. Il revient pour nous sur son parcours, marqué par l'exil : alors qu'il travaille comme jo…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/avec-judith/20261205-dany-laferri%C3%A8re-le-premier-pays-d-un-%C3%A9crivain-est-sa-biblioth%C3%A8que",
+      "published": "Il y a 55 min"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Japon: alcool, sorties... les militaires américains à Okinawa soumis à un régime drastique",
+      "summary": "Freins à la consommation d’alcool, couvre-feu, meilleure éducation : le Japon et les États-Unis prennent des mesures strictes pour mieux encadrer les 54 000 soldats Américains stationnés au Japon après l’arrestation, en octobre 2026, d’un M…",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261205-japon-alcool-sorties-les-militaires-am%C3%A9ricains-%C3%A0-okinawa-soumis-%C3%A0-un-r%C3%A9gime-drastique",
       "published": "Il y a 1 h"
     },
     {
@@ -56,149 +56,149 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Guerre en Ukraine, tractations en Israël, Législatives anticipées en Espagne",
-      "summary": "Au sommaire de l'émission cette semaine: la pression de Moscou qui ne cesse de s'accroître tant sur Kiev que sur ses soutiens européens; les tractations qui se poursuivent en Israël en vue de former un gouvernement; un nouveau drame sur la …",
-      "link": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261204-guerre-en-ukraine-tractations-en-isra%C3%ABl-l%C3%A9gislatives-anticip%C3%A9es-en-espagne",
+      "title": "🔴 Natation : records du monde en cascade pour Léon Marchand aux Mondiaux en petit bassin de Pékin",
+      "summary": "",
+      "link": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes",
       "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: Eisenkot espère présenter un gouvernement dans les prochains jours, Netanyahu joue ses dernières cartes",
-      "summary": "Le centriste Gadi Eisenkot, chargé de former un nouveau gouvernement en Israël, a dit vendredi 4 décembre espérer présenter un gouvernement dans les prochains jours, malgré le flou qui persiste et le camp des ultra-orthodoxes qui joue la mo…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261204-isra%C3%ABl-eisenkot-esp%C3%A8re-pr%C3%A9senter-un-gouvernement-dans-les-prochains-jours-netanyahu-joue-ses-derni%C3%A8res-cartes",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Marie-Christine Saragosse : \"la start-up France 24 est devenue une grande chaîne référente\"",
-      "summary": "France 24 fête déjà ses 20 ans! 20 ans d'information internationale, de reportages, de documentaires. 20 ans pour une rédaction multilingue qui, forte de ses 60 nationalités, s'efforce d'éclairer sur le chaos du monde avec nuance, rigueur e…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261204-marie-christine-saragosse-la-start-up-france-24-est-devenue-une-grande-cha%C3%AEne-r%C3%A9f%C3%A9rente",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de \"raclure\"",
-      "summary": "John Bolton, diplomate américain et ex-conseiller à la sécurité nationale de Donald Trump, a été condamné à six mois de prison ferme. Le président américain, qui avait désigné son ancien allié comme une cible depuis son retour à la Maison B…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Liban: le Hezbollah mobilise la rue pour faire pression contre son désarmement",
-      "summary": "Le Hezbollah a organisé vendredi 4 décembre des manifestations dans plusieurs régions libanaises pour réclamer la libération de cinq de ses membres accusés de transport d’explosifs et d’atteinte à la sécurité de l’État et mettre la pression…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261204-liban-le-hezbollah-mobilise-la-rue-pour-faire-pression-contre-son-d%C3%A9sarmement",
-      "published": "Il y a 4 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfacturations dans de récentes campagnes du RN",
-      "summary": "Les deux hommes, âgés respectivement de 58 et 55 ans, ont par ailleurs été placés sous contrôle judiciaire, conformément aux réquisitions du parquet.",
-      "link": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "title": "À Vannes, le banquet du Canon français placé sous haute sécurité",
+      "summary": "Le banquet du Canon français débute à Vannes, ce samedi 5 décembre, sous très haute tension après les violences du week-end précédent à Biarritz : 650 policiers et gendarmes sont mobilisés. Des centaines de manifestants, opposés à l’événeme…",
+      "link": "https://www.franceinfo.fr/societe/le-canon-francais/a-vannes-le-banquet-du-canon-francais-place-sous-haute-securite_8316168.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage aux victimes de l'attentat raciste de Trappes et La Verrière",
-      "summary": "En ouverture de la cérémonie organisée vendredi aux Invalides, à Paris, la mère de l'homme tué dans l'attentat a rappelé que son fils \"a été assassiné parce qu'il était noir\", alors qu'il \"allait simplement travailler.\"",
-      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
+      "summary": "Le Français a décroché une troisième médaille d'or en trois épreuves individuelles lors des Mondiaux de natation en petit bassin de Pékin, samedi.",
+      "link": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "On a retracé l'itinéraire de la fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
-      "summary": "La diffusion d'une fausse conversation téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham provoque de vives tensions diplomatiques entre Paris, Londres et Moscou. Selon les informations de franceinfo, il s'ag…",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/on-a-retrace-l-itineraire-de-la-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8314863.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "Chine: plus d'une vingtaine de morts dans l'incendie d'un tunnel autoroutier dans l'est du pays",
+      "summary": "Un incendie dans un tunnel autoroutier dans l'est de la Chine a fait 26 morts, piégés par un camion en flammes, selon les médias d'État, le feu le plus meurtrier dans un tunnel routier depuis des années.",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261205-chine-une-vingtaine-de-morts-dans-l-incendie-d-un-tunnel-autoroutier-dans-l-est-du-pays",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En « colère », les pompiers professionnels manifestent devant les préfectures",
-      "summary": "Estimant que le gouvernement n’a pas répondu à leurs revendications, les pompiers professionnels ont participé à une nouvelle journée de mobilisation. Ils réclament des améliorations de leurs conditions de travail et plus de moyens.",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Ouganda : inquiétude après la disparition d'une militante",
+      "summary": "En Ouganda, les avocats de Praise Alokin Opoloje saisissent la justice. Cette militante de 27 ans n'a plus donné de nouvelles depuis son arrivée à l'aéroport d'Entebbe, le 25 novembre. Sa disparition survient dans un contexte d'inquiétude c…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-ouganda-inqui%C3%A9tude-apr%C3%A8s-la-disparition-d-une-militante",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Tunisie : le débat sur la congélation des ovocytes",
+      "summary": "En Tunisie, la congélation des ovocytes est autorisée par la loi depuis 2001, mais sous certaines conditions. Face au recul de l'âge du mariage, à la baisse de la fécondité et à l'augmentation du taux de divorce, gynécologues, médecins, fém…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261205-tunisie-le-d%C3%A9bat-sur-la-cong%C3%A9lation-des-ovocytes",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "2027: le jeu trouble de François Hollande",
+      "summary": "Il y a dix ans, presque jour pour jour, François Hollande prenait congé de ses ambitions présidentielles et actait sa non-candidature à l'élection présidentielle de 2017. Dix ans plus tard, il le confesse volontiers : « C'est son plus grand…",
+      "link": "https://www.rfi.fr/fr/podcasts/politique-le-choix-de-la-semaine/20261205-2027-le-jeu-trouble-de-fran%C3%A7ois-hollande",
       "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique",
-      "summary": "Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au cours des prochains mois.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Climat : l’agence maritime de l’ONU repousse son projet mondial de décarbonation du secteur maritime",
-      "summary": "Depuis l’an dernier, le dossier se trouve dans l’impasse diplomatique. Le président du Comité de la protection du milieu marin de l’Organisation maritime internationale a annoncé le report à octobre 2027 de la session extraordinaire nécessa…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/04/climat-l-agence-maritime-de-l-onu-repousse-son-projet-mondial-de-decarbonation-du-secteur-maritime_6818251_3234.html",
-      "published": "Il y a 7 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
-      "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit dans la Constitution depuis 2005, vise à prévenir des dommages irréversibles sur l’enviro…",
-      "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
-      "published": "Il y a 11 h"
+      "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
+      "summary": "Après une fréquentation «plutôt exceptionnelle» l’an dernier, la station de ski réouvre ce samedi. Elle a étendu cet été son réseau de canons à neige, malgré l’avis défavorable d’une enquête publique. On vous explique.",
+      "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
+      "published": "Il y a 8 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »",
+      "summary": "Les chaleurs et les assecs record de l’été ont engendré des épisodes de mortalité inquiétante de poissons dans toute la France. Scientifiques et pêcheurs appellent à mieux protéger les rivières face au changement climatique.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
+      "summary": "Le ministre du logement a réuni en visioconférence, vendredi 4 décembre, les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée …",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
+      "published": "Il y a 17 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En « colère », les pompiers professionnels manifestent devant les préfectures",
+      "summary": "Estimant que le gouvernement n’a pas répondu à leurs revendications, les pompiers professionnels ont participé à une nouvelle journée de mobilisation. Ils réclament des améliorations de leurs conditions de travail et plus de moyens.",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/04/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures_6818261_3224.html",
+      "published": "Il y a 22 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Au GIEC, le blocage reste total sur le calendrier de publication des rapports phares sur le réchauffement climatique",
+      "summary": "Réunis lors d’une session extraordinaire, les pays membres de cet organe onusien sont parvenus à adopter, vendredi 4 décembre, un budget permettant la poursuite des activités du groupe d’experts au cours des prochains mois.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/04/au-giec-le-blocage-reste-total-sur-le-calendrier-de-publication-des-rapports-phares-sur-le-rechauffement-climatique_6818259_3244.html",
+      "published": "Il y a 22 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Longtemps en danger d’extinction, le rorqual boréal refait surface",
-      "summary": "Ce grand mammifère marin passe de la catégorie «en danger» à «vulnérable» dans la liste rouge mondiale, actualisée jeudi par l’Union internationale pour la conservation de la nature. Les rorquals boréaux ont vu leur population tripler en ci…",
-      "link": "https://vert.eco/biodiversite/longtemps-en-danger-dextinction-le-rorqual-boreal-refait-surface/",
-      "published": "Il y a 11 h"
+      "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
+      "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit dans la Constitution depuis 2005, vise à prévenir des dommages irréversibles sur l’enviro…",
+      "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
+      "published": "Il y a 1 j"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Je n’ai jamais pu me résoudre à voir ces terres disparaître» : à Nîmes, le combat victorieux d’un paysan face à la bétonisation",
-      "summary": "Dans la capitale gardoise, un projet d’«écoquartier» menaçait 40 hectares de terres agricoles. Pendant quatorze ans, Henry Jonquet, agriculteur, a résisté. Cette mobilisation, conjuguée à un changement de majorité municipale, a fini par pay…",
-      "link": "https://vert.eco/rapports-de-force/je-nai-jamais-pu-me-resoudre-a-voir-ces-terres-disparaitre-a-nimes-le-combat-victorieux-dun-paysan-face-a-la-betonisation/",
-      "published": "Il y a 16 h"
+      "title": "Longtemps en danger d’extinction, le rorqual boréal refait surface",
+      "summary": "Ce grand mammifère marin passe de la catégorie «en danger» à «vulnérable» dans la liste rouge mondiale, actualisée jeudi par l’Union internationale pour la conservation de la nature. Les rorquals boréaux ont vu leur population tripler en ci…",
+      "link": "https://vert.eco/biodiversite/longtemps-en-danger-dextinction-le-rorqual-boreal-refait-surface/",
+      "published": "Il y a 1 j"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Elle préfigure l’avenir» : 2026 sera l’année la plus chaude jamais mesurée en France",
-      "summary": "Avec 15°C en moyenne, ce sera l’année la plus bouillante jamais enregistrée depuis 1900, révèle Météo-France ce jeudi. Ces onze derniers mois marquent de multiples records de températures et de surfaces brûlées par les incendies. Vert fait …",
-      "link": "https://vert.eco/climat/elle-prefigure-lavenir-2026-sera-lannee-la-plus-chaude-jamais-mesuree-en-france/",
+      "title": "«Je n’ai jamais pu me résoudre à voir ces terres disparaître» : à Nîmes, le combat victorieux d’un paysan face à la bétonisation",
+      "summary": "Dans la capitale gardoise, un projet d’«écoquartier» menaçait 40 hectares de terres agricoles. Pendant quatorze ans, Henry Jonquet, agriculteur, a résisté. Cette mobilisation, conjuguée à un changement de majorité municipale, a fini par pay…",
+      "link": "https://vert.eco/rapports-de-force/je-nai-jamais-pu-me-resoudre-a-voir-ces-terres-disparaitre-a-nimes-le-combat-victorieux-dun-paysan-face-a-la-betonisation/",
       "published": "Il y a 1 j"
     },
     {
@@ -209,7 +209,7 @@
       "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
       "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
       "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
       "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
       "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-2",
@@ -229,7 +229,7 @@
       "title": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose",
       "summary": "Vous connaissiez peut-être David Lisnard pour sa gestion étrange du Covid à Cannes où il est maire depuis 2014 – il avait fait pulvériser de l’eau de Javel dans les rues, contre l’avis des autorités sanitaires – ou encore pour sa propositio…",
       "link": "https://bonpote.com/david-lisnard-du-racisme-a-lanti-science-il-se-passe-toujours-quelque-chose/",
-      "published": "Il y a 3 j"
+      "published": "Il y a 4 j"
     },
     {
       "id": "bonpote-3",
@@ -239,7 +239,7 @@
       "title": "Budget 2027 : avec le RN, les ultra-riches peuvent dormir tranquilles",
       "summary": "Le Rassemblement national (RN) continue de voter en faveur des ultra-riches, contre les droits des femmes et l’environnement, et pour la réduction des moyens de plusieurs agences publiques. C’était déjà le constat de notre enquête, Le RN co…",
       "link": "https://bonpote.com/budget-2027-avec-le-rn-les-ultra-riches-peuvent-dormir-tranquilles/",
-      "published": "Il y a 4 j"
+      "published": "Il y a 5 j"
     }
   ]
 }
