@@ -1,64 +1,24 @@
 {
-  "updated_at": "2026-12-06T14:16:30.047057Z",
+  "updated_at": "2026-12-06T22:18:35.460162Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie",
-      "summary": "Le ministre français des Affaires étrangères Jean-Noël Barrot a démenti dimanche les allégations relayées \"dans la presse russe\" selon lesquelles les Européens auraient \"l'objectif de faire un blocus sur Kaliningrad\". Les tensions vont croi…",
-      "link": "https://www.france24.com/fr/europe/20261206-europe-pas-intention-r%C3%A9aliser-blocus-kaliningrad-assure-barrot-lituanie-france",
-      "published": "Il y a 13 min"
+      "title": "Nitzan Horowitz : \"Gadi Eisenkot a fait le nécessaire, c'est un moment historique pour Israël\"",
+      "summary": "Edition spéciale consacrée à l'annonce par Gadi Eisenkot de la formation d'un gouvernement \"d'urgence\" minoritaire en Israël, en remplacement du gouvernement sortant dirigé par Benyamin Netanyahou. Avec l'invité d'Au Cœur de l'info, le jour…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "franceinfo-0",
+      "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
-      "summary": "Le candidat Horizons a admis traverser un trou d'air, tout en minimisant l'importance des intentions de vote à cinq mois du scrutin, et en martelant sa détermination à poursuivre sa campagne.",
-      "link": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 18 min"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
-      "summary": "C’est l’un des sujets de préoccupation dans le monde, et logiquement l’un des dossiers évoqués au Forum de Doha, rendez-vous diplomatique réunissant des dirigeants du monde entier. L’ouverture du détroit d’Ormuz est l’un des objectifs de la…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
-      "summary": "Les Européens n'ont pas l'intention d'isoler l'exclave russe de Kaliningrad et ne nourrissent aucune ambition territoriale sur le continent, a déclaré, dimanche 6 décembre 2026, en Lituanie le chef de la diplomatie française. Jean-Noël Barr…",
-      "link": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
-      "summary": "Le convoi de la dirigeante d'opposition Maria Corina Machado a été caillassé samedi 5 décembre durant un déplacement dans l'ouest du Venezuela pour réclamer des élections libres dès 2027, la présidente Delcy Rodriguez appelant à la fin de l…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
-      "summary": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 décembre.",
-      "link": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
+      "title": "\"C'est notre président maintenant\" : en Haïti, Nayib Bukele acclamé par les habitants de Port-au-Prince après l'envoi de soldats salvadoriens face aux gangs",
+      "summary": "À Port-au-Prince en Haïti, des soldats salvadoriens patrouillent dans des quartiers longtemps contrôlés par les gangs armés. Envoyés par le président Nayib Bukele, ils permettent à certains habitants de rentrer chez eux, mais la menace crim…",
+      "link": "https://www.franceinfo.fr/monde/c-est-notre-president-maintenant-en-haiti-nayib-bukele-acclame-par-les-habitants-de-port-au-prince-apres-l-envoi-de-soldats-salvadoriens-face-aux-gangs_8317491.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -66,19 +26,29 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
-      "summary": "La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze.",
-      "link": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
+      "title": "En Israël, le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour remplacer Benyamin Nétanyahou",
+      "summary": "L'ancien général dispose d'un délai maximum de sept jours pour obtenir un vote de confiance de la Knesset, l'Assemblée israélienne. S'il l'obtient, il deviendra le quinzième premier ministre de l'Etat d'Israël et succédera à Benyamin Nétany…",
+      "link": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
     },
     {
-      "id": "rfi-2",
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "En Gambie, le président Adama Barrow rempile pour un troisième mandat",
+      "summary": "Le président sortant gambien, Adama Barrow, 61 ans, a été réélu avec 39 % des voix pour un troisième mandat, à l'issue de l'élection présidentielle. Le président de la commission électorale a officialisé sa victoire dimanche. Adama Barrow d…",
+      "link": "https://www.france24.com/fr/afrique/20261206-en-gambie-le-pr%C3%A9sident-adama-barrow-rempile-pour-un-troisi%C3%A8me-mandat",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
-      "summary": "L'Organisation mondiale de la santé (OMS) a averti, dimanche 6 décembre, que l'escalade de la violence en République démocratique du Congo rendait « presque impossible » la lutte contre l'épidémie d'Ebola qui fait rage dans le pays.",
-      "link": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+      "title": "Israël: le centriste Gadi Eisenkot annonce être en mesure de former un gouvernement pour évincer Benyamin Netanyahu",
+      "summary": "À trois heures de la fin du délai qui lui a été accordé, Gadi Eisenkot, le rival centriste de Benjamin Netanyahu, a annoncé dimanche 6 décembre au président israélien qu'il était en mesure de former le prochain gouvernement. Il dit qu'il so…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-le-centriste-gadi-eisenkot-annonce-%C3%AAtre-en-mesure-de-former-un-gouvernement",
       "published": "Il y a 2 h"
     },
     {
@@ -86,19 +56,9 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
-      "summary": "Elle a décroché un César pour son premier film, \"Papicha\", en 2020. Depuis, elle n'a pas cessé de filmer des femmes libres qui, chacune à leur manière, ont trouvé dans l'art un espace de résistance. Dans \"Malika\", elle retrace le destin hor…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
-      "summary": "L'Estonie organise actuellement l'entraînement militaire \"PIKNE\". Un millier de soldats de l'Otan sont déployés en terrain civil et dans les zones habitées jusqu'au 11 décembre. Des Français, des Britanniques et des Estoniens de la Ligue de…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
+      "title": "🔴 Israël : Gadi Eisenkot annonce être en mesure de former un gouvernement",
+      "summary": "",
+      "link": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
       "published": "Il y a 2 h"
     },
     {
@@ -106,30 +66,100 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
-      "summary": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets enviro…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+      "title": "Laurence Tubiana : « Si Lana Nusseibeh obtient le poste de secrétaire générale de l’ONU, nous perdrons dix années de plus dans la lutte contre le changement climatique »",
+      "summary": "Alors que la candidature controversée de l’Emiratie est de nouveau envisagée, la diplomate et économiste appelle la France, dans une tribune au « Monde », à ne pas la soutenir, pour des raisons tenant autant à la lutte contre le changement …",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/06/laurence-tubiana-si-lana-nusseibeh-obtient-le-poste-de-secretaire-generale-de-l-onu-nous-perdrons-dix-annees-de-plus-dans-la-lutte-contre-le-changement-climatique_6818855_3232.html",
       "published": "Il y a 3 h"
     },
     {
-      "id": "franceinfo-3",
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "\"On ira jusqu'au bout\" : au meeting de Roussel, les communistes font bloc derrière leur candidat",
+      "summary": "Fabien Roussel a lancé dimanche sa campagne présidentielle en terrain conquis à Avion, dans le bassin minier du Pas-de-Calais. Accueilli par une foule en liesse, le candidat communiste a écarté toute alliance avec les Insoumis, malgré des s…",
+      "link": "https://www.france24.com/fr/france/20261206-on-ira-jusqu-au-bout-au-meeting-de-roussel-les-communistes-font-bloc-derri%C3%A8re-leur-candidat",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
-      "summary": "Le réseau était actif depuis plusieurs années, et a engrangé plus de six millions d'euros entre 2021 et 2025.",
-      "link": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html#xtor=RSS-3-[lestitres]",
+      "title": "Pour son premier grand meeting à Paris, Raphaël Glucksmann \"donne de l'énergie\" à ses soutiens et espère lancer sa campagne présidentielle",
+      "summary": "Le candidat Place publique et du Parti socialiste a réuni, selon sa campage, 12 000 personnes à La Villette, dimanche. Dans la salle, des militants convaincus par son positionnement, mais qui voulaient le voir \"convaincant sur scène\" pour c…",
+      "link": "https://www.franceinfo.fr/elections/reportage-ca-donne-de-l-energie-raphael-glucksmann-pour-son-premier-grand-meeting-a-paris-remobilise-ses-soutiens-et-espere-lancer-sa-campagne_8317170.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Présidentielle en Gambie: le sortant Adama Barrow réélu pour un troisième mandat",
+      "summary": "Le président sortant Adama Barrow a été déclaré vainqueur de la présidentielle de 2026 en Gambie, a annoncé dimanche 6 décembre la commission électorale indépendante. Recueillant 39 % des voix au cours du vote de samedi 5 décembre, il a été…",
+      "link": "https://www.rfi.fr/fr/afrique/20261206-pr%C3%A9sidentielle-en-gambie-le-sortant-adama-barrow-r%C3%A9%C3%A9lu-pour-un-troisi%C3%A8me-mandat",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Marine Le Pen, qui a rencontré Giorgia Meloni à Rome, promet une \"alliance\" avec l'Italie et l'Espagne pour \"une grande réforme politique\" de l'Union européenne",
+      "summary": "La candidate du RN à la présidentielle dit voir dans l'UE une \"organisation technocratique (...) égarée politiquement entre le principe de précaution et la logique de la décroissance\".",
+      "link": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "France: 40 ans après la mort de Malik Oussekine, Paris rend hommage à l’étudiant «victime du racisme»",
-      "summary": "Quarante ans après la mort de Malik Oussekine, le maire PS de Paris Emmanuel Grégoire rend hommage dimanche 6 décembre à ce jeune étudiant français d'origine algérienne tué par des policiers en marge de manifestations étudiantes, pour « hon…",
-      "link": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
-      "published": "Il y a 7 h"
+      "title": "États-Unis: à rebours de Trump, le directeur de la CIA affirme que la Russie n'est pas près de mettre fin à la guerre en Ukraine",
+      "summary": "À rebours des positions du président étatsunien Donald Trump et de ses émissaires pour la paix sur la situation en Ukraine, le directeur de la CIA a estimé dans une interview samedi 5 décembre que Vladimir Poutine n'envisage pas une issue d…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261206-%C3%A9tats-unis-%C3%A0-rebours-de-trump-le-directeur-de-la-cia-affirme-que-la-russie-n-est-pas-pr%C3%A8s-de-mettre-fin-%C3%A0-la-guerre-en-ukraine",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le foie gras, bénéficiaire inattendu du dégel post-Brexit entre le Royaume-Uni et l’Union européenne",
+      "summary": "Les contrôles de douane introduits par le Brexit et la promesse du gouvernement d’interdire les ventes de foie gras au Royaume-Uni en avaient fait une denrée rare. Mais le nouvel accord sanitaire conclu entre Londres et Bruxelles supprime c…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Arabie saoudite: l’iconique tour Al Faisaliah à Riyad touchée par un projectile houthi, une centrale électrique attaquée",
+      "summary": "La tour Al Faisaliah, un des emblèmes de la capitale Riyad, a été touchée dimanche 6 décembre par un objet non identifié, selon des témoins, une information confirmée par la coalition menée par l'Arabie saoudite, qui a confirmé qu'une « tou…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261206-arabie-saoudite-au-lendemain-d-une-alerte-des-houthis-l-iconique-tour-al-faisaliah-de-riyad-touch%C3%A9e-par-un-projectile",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "JO d’hiver 2030 : des associations de défense de l’environnement demandent l’annulation de la carte des sites retenus pour les épreuves",
+      "summary": "Le Collectif citoyen JOP 2030, Mountain Wilderness, France Nature Environnement Auvergne-Rhône-Alpes et France Nature Environnement Provence-Alpes-Côte d’Azur ont déposé, samedi, un recours devant la cour administrative d’appel de Marseille…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/06/jo-d-hiver-2030-des-associations-de-defense-de-l-environnement-demandent-l-annulation-de-la-carte-des-sites-retenus-pour-les-epreuves_6818832_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+      "summary": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets enviro…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+      "published": "Il y a 11 h"
     },
     {
       "id": "vert-0",
@@ -139,37 +169,7 @@
       "title": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
       "summary": "Certains jouets contiennent des substances nocives pour la santé des enfants : perturbateurs endocriniens ou PFAS. Vert vous aide à vous y retrouver parmi les matières, les labels et les marques pour faire les bons choix.",
       "link": "https://vert.eco/label-vert/peluches-en-laine-jeux-en-bois-label-ce-comment-choisir-des-jouets-sans-produits-toxiques-pour-les-enfants/",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
-      "summary": "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chron…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Plongée dans les entrailles des tortues de mer : un photographe documente l’ampleur de la pollution des océans",
-      "summary": "Le photographe Samuel Bollendorff a répertorié les déchets plastiques retrouvés dans le ventre des tortues de l’île de La Réunion. Un sinistre tableau de la pollution des océans et de ses conséquences sur la faune marine.",
-      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/plongee-dans-les-entrailles-des-tortues-de-mer-un-photographe-documente-l-ampleur-de-la-pollution-des-oceans_6818769_4500055.html",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
-      "summary": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
-      "link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
-      "published": "Il y a 19 h"
+      "published": "Il y a 16 h"
     },
     {
       "id": "vert-1",
