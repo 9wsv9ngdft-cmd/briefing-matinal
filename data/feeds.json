@@ -1,34 +1,44 @@
 {
-  "updated_at": "2026-12-05T22:13:56.983954Z",
+  "updated_at": "2026-12-06T14:16:30.047057Z",
   "items": [
     {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "Présidentielle en France: en meeting au Havre, Jean-Luc Mélenchon s'attaque aux polémiques et à David Lisnard",
-      "summary": "En meeting samedi 5 décembre au Havre, le candidat des Insoumis Jean-Luc Mélenchon a balayé les polémiques du moment et s'est attaqué pour la première fois à David Lisnard, candidat de la droite en pleine ascension dans les sondages. Il a c…",
-      "link": "https://www.rfi.fr/fr/france/20261205-pr%C3%A9sidentielle-en-france-en-meeting-au-havre-jean-luc-m%C3%A9lenchon-s-attaque-aux-pol%C3%A9miques-et-%C3%A0-david-lisnard",
-      "published": "Il y a 24 min"
+      "title": "L'Europe n'a pas l'intention de réaliser le blocus de Kaliningrad, assure Barrot en Lituanie",
+      "summary": "Le ministre français des Affaires étrangères Jean-Noël Barrot a démenti dimanche les allégations relayées \"dans la presse russe\" selon lesquelles les Européens auraient \"l'objectif de faire un blocus sur Kaliningrad\". Les tensions vont croi…",
+      "link": "https://www.france24.com/fr/europe/20261206-europe-pas-intention-r%C3%A9aliser-blocus-kaliningrad-assure-barrot-lituanie-france",
+      "published": "Il y a 13 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Présidentielle 2027 : \"Une campagne, c'est difficile, et je traverse des sondages qui ne sont pas très bons\", reconnaît Edouard Philippe",
+      "summary": "Le candidat Horizons a admis traverser un trou d'air, tout en minimisant l'importance des intentions de vote à cinq mois du scrutin, et en martelant sa détermination à poursuivre sa campagne.",
+      "link": "https://www.franceinfo.fr/elections/presidentielle-2027-suivez-la-journee-du-dimanche-6-decembre-marquee-par-les-meetings-de-raphael-glucksmann-a-paris-et-de-fabien-roussel-a-avion_8316843.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 18 min"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Présidentielle en Gambie: après un vote dans le calme et marqué par l’affluence, place au décompte",
-      "summary": "Les Gambiens étaient appelés aux urnes samedi 5 décembre pour désigner leur président pour cinq ans. Ils devaient choisir entre sept candidats, dont le président sortant Adama Barrow, qui brigue un troisième mandat, mais aussi notamment Ous…",
-      "link": "https://www.rfi.fr/fr/afrique/20261205-pr%C3%A9sidentielle-en-gambie-apr%C3%A8s-un-vote-dans-le-calme-et-marqu%C3%A9-par-l-affluence-place-au-d%C3%A9compte",
-      "published": "Il y a 45 min"
+      "title": "Forum de Doha: «Ni guerre ni paix» dans le détroit d'Ormuz",
+      "summary": "C’est l’un des sujets de préoccupation dans le monde, et logiquement l’un des dossiers évoqués au Forum de Doha, rendez-vous diplomatique réunissant des dirigeants du monde entier. L’ouverture du détroit d’Ormuz est l’un des objectifs de la…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261206-forum-de-doha-ni-guerre-ni-paix-dans-le-d%C3%A9troit-d-ormuz",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Paul Gogo : \"Poutine s'est beaucoup servi de la réécriture de l'Histoire pour asseoir son pouvoir\"",
-      "summary": "Vladimir Poutine accroît la pression tant sur Kiev que sur ses soutiens européens, et menace désormais les pays baltes. La population russe, elle, baigne dans la propagande distillée par les chaînes d'info officielles, tandis que les derniè…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+      "title": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
+      "summary": "Les Européens n'ont pas l'intention d'isoler l'exclave russe de Kaliningrad et ne nourrissent aucune ambition territoriale sur le continent, a déclaré, dimanche 6 décembre 2026, en Lituanie le chef de la diplomatie française. Jean-Noël Barr…",
+      "link": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
       "published": "Il y a 1 h"
     },
     {
@@ -36,29 +46,39 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Royaume-Uni : trois migrants sont morts en deux jours, lors de tentatives de traversées de la Manche",
-      "summary": "Deux hommes ont été retrouvés morts après avoir tenté de rallier le Royaume-Uni à l'aide d'une petite embarcation, a fait savoir la police britannique, au lendemain du décès d'une fillette.",
-      "link": "https://www.france24.com/fr/france/20261205-royaume-uni-trois-migrants-sont-morts-en-deux-jours-lors-de-tentatives-de-travers%C3%A9es-de-la-manche",
+      "title": "Venezuela : le convoi de l'opposante Machado caillassé, Rodriguez appelle au calme",
+      "summary": "Le convoi de la dirigeante d'opposition Maria Corina Machado a été caillassé samedi 5 décembre durant un déplacement dans l'ouest du Venezuela pour réclamer des élections libres dès 2027, la présidente Delcy Rodriguez appelant à la fin de l…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-venezuela-le-convoi-de-l-opposante-machado-caillass%C3%A9-rodriguez-appelle-au-calme",
       "published": "Il y a 1 h"
     },
     {
-      "id": "franceinfo-3",
+      "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
-      "summary": "Un an après le succès planétaire de son loup, Intermarché lance un deuxième épisode publicitaire dans lequel apparaît un louveteau. Entre produits dérivés et retombées commerciales, l'enseigne entend prolonger le phénomène qui a cumulé un m…",
-      "link": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html#xtor=RSS-3-[lestitres]",
+      "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+      "summary": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 décembre.",
+      "link": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Portés par Léon Marchand et Maxime Grousset, les nageurs français décrochent le bronze sur 4x100 mètres 4 nages lors des Mondiaux de natation",
+      "summary": "La délégation française repart de Chine avec six médailles, dont quatre en or, une en argent et donc une en bronze.",
+      "link": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/emmenes-par-leon-marchand-les-nageurs-francais-decrochent-le-bronze-sur-4x100-metres-4-nages-lors-des-mondiaux-de-natation_8316996.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
     },
     {
-      "id": "rfi-0",
+      "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
-      "summary": "L'auteur d'un attentat mortel contre des soldats étatsuniens sur une base militaire du Texas en 2009 a été exécuté samedi 5 décembre par fusillade d'un peloton d'exécution, une première pour l'armée étatsunienne depuis 1945. L'homme a été e…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood",
+      "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+      "summary": "L'Organisation mondiale de la santé (OMS) a averti, dimanche 6 décembre, que l'escalade de la violence en République démocratique du Congo rendait « presque impossible » la lutte contre l'épidémie d'Ebola qui fait rage dans le pays.",
+      "link": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
       "published": "Il y a 2 h"
     },
     {
@@ -66,9 +86,9 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Attentat de Fort Hood en 2009 : le tueur a été fusillé au Texas, une première depuis 1961",
-      "summary": "",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261205-attentat-terroriste-de-fort-hood-en-2009-le-tueur-sur-le-point-d-%C3%AAtre-fusill%C3%A9-au-texas",
+      "title": "Après \"Papicha\" et \"Houria\", Mounia Meddour est de retour avec \"Malika\"",
+      "summary": "Elle a décroché un César pour son premier film, \"Papicha\", en 2020. Depuis, elle n'a pas cessé de filmer des femmes libres qui, chacune à leur manière, ont trouvé dans l'art un espace de résistance. Dans \"Malika\", elle retrace le destin hor…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-apr%C3%A8s-papicha-et-houria-mounia-meddour-est-de-retour-avec-malika",
       "published": "Il y a 2 h"
     },
     {
@@ -76,19 +96,29 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Présidentielle 2027 : au Havre, Jean-Luc Mélenchon appelle à \"élargir\" sa base électorale",
-      "summary": "Lors d'un meeting au Havre samedi, le leader de la France insoumise et candidat à l'élection présidentielle, a appelé à élargir la base électorale du parti pour s'assurer une place au second tour, alors que David Lisnard le talonne dans les…",
-      "link": "https://www.france24.com/fr/europe/20261205-pr%C3%A9sidentielle-2027-au-havre-jean-luc-m%C3%A9lenchon-appelle-%C3%A0-%C3%A9largir-sa-base-%C3%A9lectorale",
-      "published": "Il y a 3 h"
+      "title": "Estonie : l'Otan s'entraîne à faire face à une éventuelle guerre avec la Russie",
+      "summary": "L'Estonie organise actuellement l'entraînement militaire \"PIKNE\". Un millier de soldats de l'Otan sont déployés en terrain civil et dans les zones habitées jusqu'au 11 décembre. Des Français, des Britanniques et des Estoniens de la Ligue de…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-estonie-l-otan-s-entra%C3%AEne-%C3%A0-faire-face-%C3%A0-une-%C3%A9ventuelle-guerre-avec-la-russie",
+      "published": "Il y a 2 h"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
-      "summary": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
-      "link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
+      "title": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+      "summary": "L’initiative lancée par l’ingénieur spécialiste des thématiques climatiques et énergétiques en est à mi-parcours. En février, les 150 citoyens tirés au sort décideront des propositions qu’ils souhaitent mettre en avant sur des sujets enviro…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Un réseau d'escroqueries à l'assurance démantelé, sept personnes interpellées dans le sud de la France et en région parisienne",
+      "summary": "Le réseau était actif depuis plusieurs années, et a engrangé plus de six millions d'euros entre 2021 et 2025.",
+      "link": "https://www.franceinfo.fr/faits-divers/un-reseau-d-escroqueries-a-l-assurance-demantele-sept-personnes-interpellees-dans-le-sud-de-la-france-et-en-region-parisienne_8224597.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 3 h"
     },
     {
@@ -96,89 +126,59 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Liban: le chef du Hezbollah hausse le ton contre le gouvernement et appelle à «un combat pour l'existence»",
-      "summary": "Le chef du Hezbollah a prononcé samedi 5 décembre Naïm Qassem s'est exprimé samedi 5 décembre pour la première fois depuis le début du mouvement de protestation contre les mesures judiciaires prises contre des membres de son parti en début …",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261205-liban-le-chef-du-hezbollah-hausse-le-ton-contre-le-gouvernement-et-appelle-%C3%A0-un-combat-pour-l-existence",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Il faut s'ouvrir sans se dénaturer\" : au Havre, les partisans de Jean-Luc Mélenchon espèrent que le ralliement s'imposera largement à gauche avant la présidentielle",
-      "summary": "Après avoir reçu le soutien des députés communistes et du parti Génération.s, La France insoumise a conclu un protocole d'accord avec Les Ecologistes. De premiers mouvements qui en appellent d'autres d'ici au premier tour, veulent croire le…",
-      "link": "https://www.franceinfo.fr/elections/il-faut-s-ouvrir-sans-se-denaturer-au-havre-les-partisans-de-jean-luc-melenchon-esperent-que-le-ralliement-s-imposera-largement-a-gauche-avant-la-presidentielle_8316252.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Des frappes russes font au moins huit morts en Ukraine",
-      "summary": "Le président ukrainien Volodymyr Zelensky a évoqué des frappes effectuées à l'aide de drones et de missiles qui ont visé plusieurs régions d'Ukraine.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-font-au-moins-huit-morts-en-ukraine_8316234.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "L’île de Bora Bora parie sur l’énergie thermique des mers pour atteindre sa souveraineté énergétique",
-      "summary": "Le maire de l’île polynésienne vise la construction d’un OTEC, un système de production d’électricité à partir de l’eau froide des profondeurs, d’ici à 2032. Ce système permettrait d’assurer 40 % de la production électrique locale, en compl…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/05/l-ile-de-bora-bora-parie-sur-l-energie-thermique-des-mers-pour-atteindre-sa-souverainete-energetique_6818578_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
-      "summary": "Le Français a décroché une troisième médaille d'or en trois épreuves individuelles lors des Mondiaux de natation en petit bassin de Pékin, samedi.",
-      "link": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
+      "title": "France: 40 ans après la mort de Malik Oussekine, Paris rend hommage à l’étudiant «victime du racisme»",
+      "summary": "Quarante ans après la mort de Malik Oussekine, le maire PS de Paris Emmanuel Grégoire rend hommage dimanche 6 décembre à ce jeune étudiant français d'origine algérienne tué par des policiers en marge de manifestations étudiantes, pour « hon…",
+      "link": "https://www.rfi.fr/fr/france/20261206-france-40-ans-apr%C3%A8s-la-mort-de-malik-oussekine-paris-rend-hommage-%C3%A0-l-%C3%A9tudiant-victime-du-racisme",
+      "published": "Il y a 7 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
-      "summary": "Après une fréquentation «plutôt exceptionnelle» l’an dernier, la station de ski réouvre ce samedi. Elle a étendu cet été son réseau de canons à neige, malgré l’avis défavorable d’une enquête publique. On vous explique.",
-      "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
-      "published": "Il y a 16 h"
+      "title": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
+      "summary": "Certains jouets contiennent des substances nocives pour la santé des enfants : perturbateurs endocriniens ou PFAS. Vert vous aide à vous y retrouver parmi les matières, les labels et les marques pour faire les bons choix.",
+      "link": "https://vert.eco/label-vert/peluches-en-laine-jeux-en-bois-label-ce-comment-choisir-des-jouets-sans-produits-toxiques-pour-les-enfants/",
+      "published": "Il y a 8 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Présidentielle 2027 : « La question climatique a disparu du débat politique, beaucoup de candidats préfèrent regarder ailleurs »",
+      "summary": "Alors que le réchauffement et l’effondrement de la biodiversité s’accélèrent, les prétendants à l’Elysée devraient marteler leurs solutions, mais ils ont choisi de faire l’impasse, jugeant qu’ils n’ont rien à y gagner, estime, dans sa chron…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/06/presidentielle-2027-la-question-climatique-a-disparu-du-debat-politique-beaucoup-de-candidats-preferent-regarder-ailleurs_6818771_3232.html",
+      "published": "Il y a 9 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "La faune aquatique meurtrie par un été de sécheresse et de canicule : « Il y a eu énormément de casse »",
-      "summary": "Les chaleurs et les assecs record de l’été ont engendré des épisodes de mortalité inquiétante de poissons dans toute la France. Scientifiques et pêcheurs appellent à mieux protéger les rivières face au changement climatique.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html",
-      "published": "Il y a 17 h"
+      "title": "Plongée dans les entrailles des tortues de mer : un photographe documente l’ampleur de la pollution des océans",
+      "summary": "Le photographe Samuel Bollendorff a répertorié les déchets plastiques retrouvés dans le ventre des tortues de l’île de La Réunion. Un sinistre tableau de la pollution des océans et de ses conséquences sur la faune marine.",
+      "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/06/plongee-dans-les-entrailles-des-tortues-de-mer-un-photographe-documente-l-ampleur-de-la-pollution-des-oceans_6818769_4500055.html",
+      "published": "Il y a 9 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Les élus girondins tentent de peser sur l’issue du projet de loi logement",
-      "summary": "Le ministre du logement a réuni en visioconférence, vendredi 4 décembre, les maires et parlementaires des régions sinistrées par les incendies. Selon les élus, le texte pourrait être à nouveau inscrit dès la semaine prochaine à l’Assemblée …",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/04/les-elus-girondins-tentent-de-peser-sur-l-issue-du-projet-de-loi-logement_6818302_3224.html",
-      "published": "Il y a 1 j"
+      "title": "Le retour en force des discours climatosceptiques fragilise les métiers du développement durable : « Les entreprises qui n’étaient pas gagnées à la cause ont vite retourné leur veste »",
+      "summary": "Après quelques années de recrutement soutenu, le marché de l’emploi lié à la RSE, la responsabilité sociétale des entreprises, s’est retourné. Pour les professionnels du secteur, la désillusion est à la hauteur des espoirs suscités.",
+      "link": "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html",
+      "published": "Il y a 19 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
-      "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit dans la Constitution depuis 2005, vise à prévenir des dommages irréversibles sur l’enviro…",
-      "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
+      "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
+      "summary": "Après une fréquentation «plutôt exceptionnelle» l’an dernier, la station de ski réouvre ce samedi. Elle a étendu cet été son réseau de canons à neige, malgré l’avis défavorable d’une enquête publique. On vous explique.",
+      "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,20 +186,20 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Longtemps en danger d’extinction, le rorqual boréal refait surface",
-      "summary": "Ce grand mammifère marin passe de la catégorie «en danger» à «vulnérable» dans la liste rouge mondiale, actualisée jeudi par l’Union internationale pour la conservation de la nature. Les rorquals boréaux ont vu leur population tripler en ci…",
-      "link": "https://vert.eco/biodiversite/longtemps-en-danger-dextinction-le-rorqual-boreal-refait-surface/",
-      "published": "Il y a 1 j"
+      "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
+      "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit dans la Constitution depuis 2005, vise à prévenir des dommages irréversibles sur l’enviro…",
+      "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
+      "published": "Il y a 2 j"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Je n’ai jamais pu me résoudre à voir ces terres disparaître» : à Nîmes, le combat victorieux d’un paysan face à la bétonisation",
-      "summary": "Dans la capitale gardoise, un projet d’«écoquartier» menaçait 40 hectares de terres agricoles. Pendant quatorze ans, Henry Jonquet, agriculteur, a résisté. Cette mobilisation, conjuguée à un changement de majorité municipale, a fini par pay…",
-      "link": "https://vert.eco/rapports-de-force/je-nai-jamais-pu-me-resoudre-a-voir-ces-terres-disparaitre-a-nimes-le-combat-victorieux-dun-paysan-face-a-la-betonisation/",
-      "published": "Il y a 1 j"
+      "title": "Longtemps en danger d’extinction, le rorqual boréal refait surface",
+      "summary": "Ce grand mammifère marin passe de la catégorie «en danger» à «vulnérable» dans la liste rouge mondiale, actualisée jeudi par l’Union internationale pour la conservation de la nature. Les rorquals boréaux ont vu leur population tripler en ci…",
+      "link": "https://vert.eco/biodiversite/longtemps-en-danger-dextinction-le-rorqual-boreal-refait-surface/",
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-0",
@@ -209,7 +209,7 @@
       "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
       "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
       "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
       "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
       "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
-      "published": "Il y a 3 j"
+      "published": "Il y a 4 j"
     },
     {
       "id": "bonpote-2",
@@ -229,7 +229,7 @@
       "title": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose",
       "summary": "Vous connaissiez peut-être David Lisnard pour sa gestion étrange du Covid à Cannes où il est maire depuis 2014 – il avait fait pulvériser de l’eau de Javel dans les rues, contre l’avis des autorités sanitaires – ou encore pour sa propositio…",
       "link": "https://bonpote.com/david-lisnard-du-racisme-a-lanti-science-il-se-passe-toujours-quelque-chose/",
-      "published": "Il y a 4 j"
+      "published": "Il y a 5 j"
     },
     {
       "id": "bonpote-3",
@@ -239,7 +239,7 @@
       "title": "Budget 2027 : avec le RN, les ultra-riches peuvent dormir tranquilles",
       "summary": "Le Rassemblement national (RN) continue de voter en faveur des ultra-riches, contre les droits des femmes et l’environnement, et pour la réduction des moyens de plusieurs agences publiques. C’était déjà le constat de notre enquête, Le RN co…",
       "link": "https://bonpote.com/budget-2027-avec-le-rn-les-ultra-riches-peuvent-dormir-tranquilles/",
-      "published": "Il y a 5 j"
+      "published": "Il y a 6 j"
     }
   ]
 }
