@@ -1,54 +1,34 @@
 {
-  "updated_at": "2026-12-08T05:35:14.538515Z",
+  "updated_at": "2026-12-08T19:25:18.987679Z",
   "items": [
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Comment on a transformé les restes de la cantine en super engrais",
-      "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent pour le climat et la biodiversité. A Toulon, des biodéchets récoltés dans des écoles enrichissent les sols de vignobles après avoir été transformés par …",
-      "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/08/comment-on-a-transforme-les-restes-de-la-cantine-en-super-engrais_6819395_6125299.html",
-      "published": "Il y a 34 min"
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
+      "summary": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
+      "link": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
-      "summary": "Emmanuel Macron doit annoncer la construction de huit nouveaux grands réacteurs nucléaires EPR. L'occasion de se pencher sur les différents programmes présidentiels en matière d'énergie nucléaire.",
-      "link": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 37 min"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "La ville de Tokyo, qui a connu trente-sept jours consécutifs de pluie, a enregistré un pic de précipitations en 2026",
-      "summary": "Rien qu’au mois de septembre, la capitale nippone a reçu près de 70 cm de pluie, soit trois fois plus que la moyenne. Mais l’année au Japon a aussi été marquée par des épisodes de fortes chaleurs.",
-      "link": "https://www.lemonde.fr/climat/article/2026/12/08/la-ville-de-tokyo-qui-a-connu-trente-sept-jours-consecutifs-de-pluie-a-enregistre-un-pic-de-precipitations-en-2026_6819388_1652612.html",
-      "published": "Il y a 38 min"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
-      "summary": "L’exposition aux contaminants alimentaires issus des procédés de transformation ou des emballages, est associée à un risque accru de maladies chroniques comme l’hypertension ou le diabète de type 2, selon une étude française.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
+      "title": "Ce que l'on sait de la mort de Margaux Tinel, dont le petit ami gendarme a été remis en liberté à l'issue de sa garde à vue",
+      "summary": "La jeune femme de 25 ans a été tuée d'une balle dans le thorax, avec l'arme de service de son compagnon en août dernier, alors qu'elle lui avait annoncé qu'elle souhaitait le quitter. Ses parents ne croient pas à l'hypothèse d'un suicide, a…",
+      "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-margaux-tinel-dont-le-petit-ami-gendarme-a-ete-remis-en-liberte-a-l-issue-de-sa-garde-a-vue_8319942.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
-      "id": "lemonde_planete-3",
+      "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Sécheresse en France : va-t-on manquer d’eau ?",
-      "summary": "Le pays connaît une sécheresse historique dont les conséquences se font encore sentir au cœur de l’automne. Les écosystèmes et les activités humaines ont été mis à rude épreuve. Dans ce podcast, Léa Sanchez, spécialiste de l’eau au « Monde …",
-      "link": "https://www.lemonde.fr/podcasts/article/2026/12/08/secheresse-en-france-va-t-on-manquer-d-eau_6819323_5463015.html",
+      "title": "Marineland d’Antibes : un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du parc animalier, qui juge le projet « non viable »",
+      "summary": "Le San Paolo Dolphin Refuge, établi à 4 kilomètres au large de Tarente, dans les Pouilles, propose plusieurs bassins naturels et un laboratoire flottant. Le transfert des dauphins, initialement prévu dans un parc espagnol à Valence, est tou…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
       "published": "Il y a 1 h"
     },
     {
@@ -56,169 +36,189 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
-      "summary": "Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Uk…",
-      "link": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+      "title": "Côte d'Ivoire : à Abidjan, la vie brisée des déguerpis",
+      "summary": "À Abidjan, les \"déguerpis\", les habitants des quartiers démolis en juin 2026, sont encore bien souvent sans solution de relogement. N’ayant nulle part où aller, ils vivent dans les débris de leur ancien logement ou occupent des écoles, comm…",
+      "link": "https://www.france24.com/fr/afrique/20261208-c%C3%B4te-d-ivoire-%C3%A0-abidjan-la-vie-bris%C3%A9e-des-d%C3%A9guerpis",
       "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
-      "summary": "Toute l'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l'extrême-droite a réalisé un score historique lors des élec…",
-      "link": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
-      "summary": "Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu'au 17 décembre pour des soupçons de « corruption d…",
-      "link": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Syrie : 2 ans après Assad, qu'est-ce qui a vraiment changé ?",
-      "summary": "Le 8 décembre 2024, après treize ans de guerre civile, une coalition de groupes armés entre dans la capitale, Damas. Le président Assad fuit alors en Russie. L’homme qui a mené l’offensive, Ahmed al-Charaa, devient quelques semaines plus ta…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
-      "summary": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes dev…",
-      "link": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "En images : la Nasa dévoile les premiers clichés de son télescope Roman, qui cartographie le cosmos",
-      "summary": "La Nasa a publié lundi les premières images spectaculaires capturées par son nouveau télescope spatial Nancy Grace Roman, destiné à réaliser une cartographie du cosmos avec l'ambition de découvrir des milliers d'exoplanètes et des dizaines …",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartographie-le-cosmos",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
-      "summary": "Le président du Rassemblement national a affirmé que le parti trancherait \"dans les toutes prochaines heures\" sa position si Sébastien Lecornu utilisait le 49.3 pour faire adopter un texte budgétaire, mais a laissé entendre qu'il ne censure…",
-      "link": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le parquet de Grenoble rouvre l'enquête préliminaire sur la mort de Morgane, une jeune femme de 28 ans qui avait appelé le Samu, affirme l'avocat de ses parents",
-      "summary": "Malgré ses appels au 15, Morgane a succombé à une embolie pulmonaire chez elle après avoir été mise en attente, en avril. Ses parents avaient révélé l'affaire lundi matin et annoncé une plainte contre X pour homicide involontaire.",
-      "link": "https://www.franceinfo.fr/sante/hopital/le-parquet-de-grenoble-rouvre-l-enquete-preliminaire-sur-la-mort-d-une-jeune-femme-de-28-ans-qui-avait-appele-le-samu-affirme-l-avocat-de-ses-parents_8318880.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
-      "summary": "Le 8 décembre 2024, Bachar el-Assad fuyait la Syrie, trouvait refuge à Moscou, marquant la fin d'un régime qu'il dirigeait depuis 1970. Contrairement à son prédécesseur ostracisé, le nouveau président Ahmed al-Charaa est aujourd’hui un chef…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable",
-      "published": "Il y a 11 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
-      "summary": "Parmi les mesures annoncées, le gouvernement a notamment mis en avant la création de 60 000 places dans l'enseignement supérieur à la rentrée 2028.",
-      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 12 h"
+      "title": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
+      "summary": "L'élu insoumis du Vaucluse estime qu'il n'est \"responsable de rien\" dans la mort du militant d'extrême droite à Lyon, en février 2026. Du centre à l'extrême droite, les appels à la démission se multiplient après plusieurs révélations sur se…",
+      "link": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "rfi-2",
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
+      "summary": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par des médias internationaux.",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-de-fausses-images-illustrant-les-vraies-frappes-des-houthis-%C3%A0-riyad-circulent-sur-les-r%C3%A9seaux-sociaux",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
+      "summary": "Deux ans jour pour jour après la chute du régime de Bachar al-Assad, notre correspondante en Syrie, Dana Alboz, s’est rendue dans plusieurs quartiers de la banlieue de Damas. Ici, les habitants tentent de reconstruire leurs logements par le…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-en-banlieue-de-damas-des-destructions-encore-trop-pr%C3%A9sentes",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
+      "summary": "Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La situation des nappes phréatiques toujours dégradée",
+      "summary": "Selon le bureau de recherches géologiques et minières, 60 % des points d’observation sont sous la normale. Des pluies excédentaires seront nécessaires tout l’hiver pour retrouver des niveaux proches de la normale, estime-t-il.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/08/la-situation-des-nappes-phreatiques-toujours-degradee_6819529_3244.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Neige et verglas : quatre départements du nord-est de la France seront placés en vigilance orange mercredi",
+      "summary": "L’événement commencera mercredi matin en Haute-Marne, en Meurthe-et-Moselle et en Haute-Saône, où 1 à 3 centimètres de neige sont possibles. Il pourrait en tomber jusqu’à 5 dans les Vosges, également concernées par la vigilance.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/08/neige-et-verglas-quatre-departements-du-nord-est-de-la-france-seront-places-en-vigilance-orange-mercredi_6819528_3244.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Mouvement lycéen en France: le gouvernement annonce 60 000 nouvelles places d'étudiants et 100 000 nouveaux boursiers",
-      "summary": "En réponse à la mobilisation des lycéens et des étudiants qui secouent le pays depuis septembre, le Premier ministre Sébastien Lecornu a annoncé lundi 7 décembre la création de 60 000 places supplémentaires pour les étudiants, dont 30 000 d…",
-      "link": "https://www.rfi.fr/fr/france/20261207-mouvement-lyc%C3%A9en-en-france-le-gouvernement-annonce-60-000-nouvelles-places-d-%C3%A9tudiants-et-100-000-nouveaux-boursiers",
-      "published": "Il y a 12 h"
+      "title": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
+      "summary": "Faute de compromis à l'Assemblée, le Premier ministre a engagé ce mardi 8 décembre la responsabilité du gouvernement sur le budget de la Sécurité sociale pour 2027. Socialistes d'un côté, insoumis, écologistes et communistes de l'autre, ont…",
+      "link": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
+      "published": "Il y a 2 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Stopper une machine à tuer» : dans le Gard, près de 150 manifestants bloquent l’usine du géant des pesticides Syngenta",
-      "summary": "Agricultrices et agriculteurs, malades, activistes… Ce lundi matin, près de 150 personnes ont bloqué l'usine gardoise du premier fabricant mondial de pesticides. Une manifestation qui s’inscrit dans une campagne d’actions plurielles contre …",
-      "link": "https://vert.eco/rapports-de-force/stopper-une-machine-a-tuer-dans-le-gard-pres-de-150-manifestants-bloquent-lusine-du-geant-des-pesticides-syngenta/",
-      "published": "Il y a 13 h"
+      "title": "Présidentielle 2027 : La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d’euros",
+      "summary": "En vue de l’élection présidentielle de 2027, le mouvement de Jean-Luc Mélenchon publie ce mardi son plan d’investissement pour réparer les écosystèmes détruits ou dégradés. À contre-pied de la feuille de route présentée par le gouvernement …",
+      "link": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Nucléaire : Emmanuel Macron lance le nouveau programme et désigne les sites de huit EPR2 supplémentaires",
+      "summary": "Après avoir reçu le feu vert de Bruxelles, Emmanuel Macron a donné le coup d'envoi de la construction de six réacteurs EPR2 et désigné les sites de huit unités supplémentaires. Si la plupart des candidats à la présidentielle soutiennent l'a…",
+      "link": "https://www.rfi.fr/fr/environnement/20261208-nucl%C3%A9aire-emmanuel-macron-lance-le-nouveau-programme-et-d%C3%A9signe-les-sites-de-huit-epr2-suppl%C3%A9mentaires",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+      "summary": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va déposer une motion de censu…",
+      "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+      "summary": "Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus. Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Cre…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
+      "summary": "Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Allemagne: l'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945",
+      "summary": "Ulrich Siegmund, tête ​de liste du parti d'extrême droite Alternative pour ​l'Allemagne (AfD), est parvenu à obtenir la majorité absolue lors du second tour de scrutin au ​Parlement ‌de Saxe-Anhalt pour devenir ministre-président ⁠de ce lan…",
+      "link": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945",
+      "published": "Il y a 7 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
-      "summary": "Il y a deux mois, le gouvernement indonésien avait promis de mettre un terme à la déforestation dans le district de Merauke, au sud-ouest de la Papouasie. Le défrichement continue pourtant sur des milliers d’hectares. Sur place, les habitan…",
-      "link": "https://vert.eco/rapports-de-force/en-indonesie-ils-se-battent-contre-le-plus-grand-projet-de-deforestation-au-monde-nous-sommes-un-pilier-de-la-lutte-contre-le-changement-climatique/",
-      "published": "Il y a 1 j"
+      "title": "Serge Zaka, agroclimatologue menacé de mort : «Je suis juste une personne qui parle de tomates et de cornichons»",
+      "summary": "Sous protection policière depuis un an, le scientifique subit de nouvelles menaces de mort depuis la publication d’un communiqué de la Coordination rurale. Le syndicat agricole, dont certains membres sont proches de l’extrême droite, dénonç…",
+      "link": "https://vert.eco/chaleurs-actuelles/serge-zaka-agroclimatologue-menace-de-mort-je-suis-juste-une-personne-qui-parle-de-tomates-et-de-cornichons/",
+      "published": "Il y a 8 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Peluches en laine, jeux en bois, label CE… Comment choisir des jouets sans produits toxiques pour les enfants",
-      "summary": "Certains jouets contiennent des substances nocives pour la santé des enfants : perturbateurs endocriniens ou PFAS. Vert vous aide à vous y retrouver parmi les matières, les labels et les marques pour faire les bons choix.",
-      "link": "https://vert.eco/label-vert/peluches-en-laine-jeux-en-bois-label-ce-comment-choisir-des-jouets-sans-produits-toxiques-pour-les-enfants/",
-      "published": "Il y a 1 j"
+      "title": "Qu’avons-nous fait de votre argent ? Vert présente son bilan pour 2026",
+      "summary": "Nous vous révélons en exclusivité les coulisses financières de votre média dans un exercice de transparence totale. Vous le verrez peu ailleurs mais cela nous paraît absolument indispensable que vous sachiez comment nous utilisons l’argent …",
+      "link": "https://vert.eco/vert-vous-parle/quavons-nous-fait-de-votre-argent-vert-presente-son-bilan-pour-2026/",
+      "published": "Il y a 8 h"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«C’est la course à l’or blanc» : dans les Hautes-Alpes, Serre-Chevalier poursuit l’installation de canons à neige, malgré un avis défavorable",
-      "summary": "Après une fréquentation «plutôt exceptionnelle» l’an dernier, la station de ski réouvre ce samedi. Elle a étendu cet été son réseau de canons à neige, malgré l’avis défavorable d’une enquête publique. On vous explique.",
-      "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
-      "published": "Il y a 2 j"
+      "title": "Immersion à la prison de Bois-d’Arcy avec des détenus qui reconditionnent les jouets de Noël : «On leur fait confiance»",
+      "summary": "Alors que 100 000 tonnes de jouets finissent à la poubelle chaque année en France, l’entreprise Yoti mise sur leur reconditionnement… en prison. Vert s’est glissé dans l’un de ces ateliers, dans un centre pénitentiaire d’Île-de-France.",
+      "link": "https://vert.eco/label-vert/immersion-a-la-prison-de-bois-darcy-avec-des-detenus-qui-reconditionnent-les-jouets-de-noel-on-leur-fait-confiance/",
+      "published": "Il y a 9 h"
     },
     {
       "id": "bonpote-0",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
-      "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
-      "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
-      "published": "Il y a 4 j"
+      "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
+      "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
+      "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
+      "published": "Il y a 11 h"
     },
     {
       "id": "bonpote-1",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
-      "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
-      "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
+      "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
+      "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
+      "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
       "published": "Il y a 5 j"
     },
     {
@@ -226,9 +226,9 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose",
-      "summary": "Vous connaissiez peut-être David Lisnard pour sa gestion étrange du Covid à Cannes où il est maire depuis 2014 – il avait fait pulvériser de l’eau de Javel dans les rues, contre l’avis des autorités sanitaires – ou encore pour sa propositio…",
-      "link": "https://bonpote.com/david-lisnard-du-racisme-a-lanti-science-il-se-passe-toujours-quelque-chose/",
+      "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
+      "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
+      "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
       "published": "Il y a 6 j"
     },
     {
@@ -236,9 +236,9 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Budget 2027 : avec le RN, les ultra-riches peuvent dormir tranquilles",
-      "summary": "Le Rassemblement national (RN) continue de voter en faveur des ultra-riches, contre les droits des femmes et l’environnement, et pour la réduction des moyens de plusieurs agences publiques. C’était déjà le constat de notre enquête, Le RN co…",
-      "link": "https://bonpote.com/budget-2027-avec-le-rn-les-ultra-riches-peuvent-dormir-tranquilles/",
+      "title": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose",
+      "summary": "Vous connaissiez peut-être David Lisnard pour sa gestion étrange du Covid à Cannes où il est maire depuis 2014 – il avait fait pulvériser de l’eau de Javel dans les rues, contre l’avis des autorités sanitaires – ou encore pour sa propositio…",
+      "link": "https://bonpote.com/david-lisnard-du-racisme-a-lanti-science-il-se-passe-toujours-quelque-chose/",
       "published": "Il y a 7 j"
     }
   ]
