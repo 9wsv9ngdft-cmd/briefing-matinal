@@ -1,94 +1,74 @@
 {
-  "updated_at": "2026-12-07T16:46:21.834691Z",
+  "updated_at": "2026-12-08T05:35:14.538515Z",
   "items": [
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Comment on a transformé les restes de la cantine en super engrais",
+      "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent pour le climat et la biodiversité. A Toulon, des biodéchets récoltés dans des écoles enrichissent les sols de vignobles après avoir été transformés par …",
+      "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/08/comment-on-a-transforme-les-restes-de-la-cantine-en-super-engrais_6819395_6125299.html",
+      "published": "Il y a 34 min"
+    },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Ce que l'on sait de la mort de Morgane, 28 ans, victime d'une embolie pulmonaire après un appel au Samu de l'Isère",
-      "summary": "Les parents d'une étudiante grenobloise ont déposé plainte contre X pour homicide involontaire pour comprendre pourquoi son appel de détresse aux urgences n'a pas donné lieu à une intervention plus rapide.",
-      "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-morgane-28-ans-victime-d-une-embolie-pulmonaire-apres-un-appel-au-samu-de-l-isere_8318460.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 16 min"
+      "title": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+      "summary": "Emmanuel Macron doit annoncer la construction de huit nouveaux grands réacteurs nucléaires EPR. L'occasion de se pencher sur les différents programmes présidentiels en matière d'énergie nucléaire.",
+      "link": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 37 min"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La ville de Tokyo, qui a connu trente-sept jours consécutifs de pluie, a enregistré un pic de précipitations en 2026",
+      "summary": "Rien qu’au mois de septembre, la capitale nippone a reçu près de 70 cm de pluie, soit trois fois plus que la moyenne. Mais l’année au Japon a aussi été marquée par des épisodes de fortes chaleurs.",
+      "link": "https://www.lemonde.fr/climat/article/2026/12/08/la-ville-de-tokyo-qui-a-connu-trente-sept-jours-consecutifs-de-pluie-a-enregistre-un-pic-de-precipitations-en-2026_6819388_1652612.html",
+      "published": "Il y a 38 min"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
+      "summary": "L’exposition aux contaminants alimentaires issus des procédés de transformation ou des emballages, est associée à un risque accru de maladies chroniques comme l’hypertension ou le diabète de type 2, selon une étude française.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Sécheresse en France : va-t-on manquer d’eau ?",
+      "summary": "Le pays connaît une sécheresse historique dont les conséquences se font encore sentir au cœur de l’automne. Les écosystèmes et les activités humaines ont été mis à rude épreuve. Dans ce podcast, Léa Sanchez, spécialiste de l’eau au « Monde …",
+      "link": "https://www.lemonde.fr/podcasts/article/2026/12/08/secheresse-en-france-va-t-on-manquer-d-eau_6819323_5463015.html",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Enquête sur la \"Dame de Sotchi\"",
-      "summary": "Star sur internet, Nathalie Yamb a trouvé un filon : le panafricanisme militant. Une souveraineté... sous le joug des Russes. Nathalie Yamb s’est elle même surnommée la \"Dame de Sotchi\". Des positions pro-russes qui lui valent des sanctions…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/le-rendez-vous-afrique/20261207-enqu%C3%AAte-sur-la-dame-de-sotchi",
-      "published": "Il y a 16 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "La Chine mise sur 100 000 robots humanoïdes pour transformer le quotidien",
-      "summary": "La Chine prévoit de fabriquer jusqu'à 100 000 robots humanoïdes en 2026. Pour Pékin, leur développement est devenu une priorité nationale, avec l'objectif de les faire travailler dans l'industrie mais aussi d'en faire, à terme, des assistan…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-la-chine-mise-sur-100-000-robots-humano%C3%AFdes-pour-transformer-le-quotidien",
-      "published": "Il y a 19 min"
+      "title": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+      "summary": "Le président américain Donald Trump, confronté à la menace d’une paralysie budgétaire faute d’accord au Congrès sur le financement de l’administration fédérale d’ici vendredi, a encore brandi lundi la menace d’une réduction de l’aide à l’Uk…",
+      "link": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+      "published": "Il y a 1 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Législatives en Chypre du Nord: la victoire des pro-réunification relance l'espoir de négociations",
-      "summary": "L’opposition favorable à la réunification de l'île s'est imposée lors des élections législatives en République turque de Chypre du Nord. Une victoire qui renforce le président modéré Tufan Erhürman et pourrait favoriser une reprise du dialo…",
-      "link": "https://www.rfi.fr/fr/europe/20261207-l%C3%A9gislatives-en-chypre-du-nord-la-victoire-des-pro-r%C3%A9unification-relance-l-espoir-de-n%C3%A9gociations",
-      "published": "Il y a 19 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Le chef de la CIA contredit Trump sur la situation militaire en Ukraine",
-      "summary": "Selon le chef de la CIA, Vladimir Poutine aurait assuré que les Ukrainiens \"tomberaient cet hiver\", une analyse qui diverge de celle présentée par Donald Trump. Les explications de notre correspondant Matthieu Mabin depuis Washington.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-le-chef-de-la-cia-contredit-trump-sur-la-situation-militaire-en-ukraine",
-      "published": "Il y a 27 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Notre-Dame : six vitraux controversés dévoilés en présence de Macron",
-      "summary": "Deux ans jour pour jour après la réouverture de Notre-Dame, Emmanuel Macron et l'archevêque de Paris ont dévoilé ce lundi six nouveaux vitraux contemporains. Leur installation continue toutefois de susciter la controverse : une pétition opp…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261207-notre-dame-six-vitraux-controvers%C3%A9s-d%C3%A9voil%C3%A9s-en-pr%C3%A9sence-de-macron",
-      "published": "Il y a 30 min"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"La justice n'a pas fait son travail\" : après la mort de Francis Heaulme, le meurtre de Jean-Joseph Clément restera sans réponse pénale, regrette sa fille",
-      "summary": "Le \"routard du crime\", Francis Heaulme, est mort lundi à 67 ans en détention, avant d'avoir pu comparaître pour un douzième meurtre dont il était accusé, celui de Jean-Joseph Clément, commis en 1989 dans le Vaucluse.",
-      "link": "https://www.franceinfo.fr/societe/justice/francis-heaulme/la-justice-n-a-pas-fait-son-travail-apres-la-mort-de-francis-heaulme-le-meurtre-de-jean-joseph-clement-restera-sans-reponse-penale_8318430.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 35 min"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Des annonces encourageantes\" mais \"insuffisantes\", juge l'Union étudiante après la conférence de presse de Sébastien Lecornu",
-      "summary": "\"La mobilisation doit continuer à exister\", défend Sabrine Kharbach, porte-parole de l'Union étudiante, lundi sur franceinfo, alors que le syndicat étudiant la Fage appelle de son côté à mettre fin à la mobilisation.",
-      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/des-annonces-encourageantes-mais-insuffisantes-juge-l-union-etudiante-apres-la-conference-de-presse-de-sebastien-lecornu_8318550.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 54 min"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Procès Bolloré: qui est Michel Bosio, l'homme qui a giflé le milliardaire à son arrivée au tribunal de Paris?",
-      "summary": "Le milliardaire français Vincent Bolloré a été giflé à son arrivée au procès qui s'est ouvert lundi 7 décembre à Paris. L'homme d'affaires est soupçonné d'avoir corrompu le président du Togo entre 2009 et 2011 en échange de contrats portuai…",
-      "link": "https://www.rfi.fr/fr/france/20261207-proc%C3%A8s-bollor%C3%A9-qui-est-michel-bosio-l-homme-qui-a-gifl%C3%A9-le-milliardaire-%C3%A0-son-arriv%C3%A9e-au-tribunal-de-paris",
+      "title": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
+      "summary": "Toute l'Allemagne a les yeux rivés sur Magdebourg, la capitale du petit Land de Saxe-Anhalt ce mardi 8 décembre 2026. Le parlement doit élire le chef du gouvernement de ce Land où l'extrême-droite a réalisé un score historique lors des élec…",
+      "link": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
       "published": "Il y a 2 h"
     },
     {
@@ -96,83 +76,113 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Israël: les délicates tractations de Gadi Eisenkot pour élargir son gouvernement minoritaire",
-      "summary": "Le gouvernement d’urgence de Gadi Eisenkot devrait être soumis au vote de la Knesset, sans doute pas avant jeudi 10 décembre. Gadi Eisenkot serait donc Premier ministre et il a encore quelques jours pour continuer à négocier avec les ultra-…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261207-isra%C3%ABl-les-d%C3%A9licates-tractations-de-gadi-eisenkot-pour-%C3%A9largir-son-gouvernement-minoritaire",
+      "title": "Procès Bolloré: un premier jour «mouvementé», la défense plaide la nullité de la procédure",
+      "summary": "Le procès des affaires africaines de Vincent Bolloré et de deux anciens cadres de son groupe s'est ouvert ce lundi 7 décembre 2026 à Paris. Le milliardaire ultraconservateur comparait jusqu'au 17 décembre pour des soupçons de « corruption d…",
+      "link": "https://www.rfi.fr/fr/france/20261208-proc%C3%A8s-bollor%C3%A9-apr%C3%A8s-un-d%C3%A9marrage-mouvement%C3%A9-la-d%C3%A9fense-plaide-la-nullit%C3%A9-de-la-proc%C3%A9dure",
       "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Syrie : 2 ans après Assad, qu'est-ce qui a vraiment changé ?",
+      "summary": "Le 8 décembre 2024, après treize ans de guerre civile, une coalition de groupes armés entre dans la capitale, Damas. Le président Assad fuit alors en Russie. L’homme qui a mené l’offensive, Ahmed al-Charaa, devient quelques semaines plus ta…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261207-syrie-2-ans-apr%C3%A8s-assad-qu-est-ce-qui-a-vraiment-chang%C3%A9",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
+      "summary": "Les réseaux sociaux qui proposent \"un fil infini\" ou des fonctionnalités \"persuasives\" incitant à rester connecté seront interdits aux moins de 16 ans à partir du 26 mai 2027, a annoncé lundi le gouvernement britannique. Les plateformes dev…",
+      "link": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "En images : la Nasa dévoile les premiers clichés de son télescope Roman, qui cartographie le cosmos",
+      "summary": "La Nasa a publié lundi les premières images spectaculaires capturées par son nouveau télescope spatial Nancy Grace Roman, destiné à réaliser une cartographie du cosmos avec l'ambition de découvrir des milliers d'exoplanètes et des dizaines …",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartographie-le-cosmos",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le RN votera contre le budget mais \"ne fera pas le choix du désordre\" en cas de motion de censure, déclare Jordan Bardella au \"20 Heures\" de France 2",
+      "summary": "Le président du Rassemblement national a affirmé que le parti trancherait \"dans les toutes prochaines heures\" sa position si Sébastien Lecornu utilisait le 49.3 pour faire adopter un texte budgétaire, mais a laissé entendre qu'il ne censure…",
+      "link": "https://www.franceinfo.fr/economie/budget/le-rn-votera-contre-le-budget-mais-ne-fera-pas-le-choix-du-desordre-en-cas-de-motion-de-censure-declare-jordan-bardella-au-20-heures-de-france-2_8318922.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le parquet de Grenoble rouvre l'enquête préliminaire sur la mort de Morgane, une jeune femme de 28 ans qui avait appelé le Samu, affirme l'avocat de ses parents",
+      "summary": "Malgré ses appels au 15, Morgane a succombé à une embolie pulmonaire chez elle après avoir été mise en attente, en avril. Ses parents avaient révélé l'affaire lundi matin et annoncé une plainte contre X pour homicide involontaire.",
+      "link": "https://www.franceinfo.fr/sante/hopital/le-parquet-de-grenoble-rouvre-l-enquete-preliminaire-sur-la-mort-d-une-jeune-femme-de-28-ans-qui-avait-appele-le-samu-affirme-l-avocat-de-ses-parents_8318880.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Chute de Bachar el-Assad: deux ans plus tard, la place de la Syrie à l’international n’est plus disputée",
+      "summary": "Le 8 décembre 2024, Bachar el-Assad fuyait la Syrie, trouvait refuge à Moscou, marquant la fin d'un régime qu'il dirigeait depuis 1970. Contrairement à son prédécesseur ostracisé, le nouveau président Ahmed al-Charaa est aujourd’hui un chef…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261207-forum-de-doha-la-diplomatie-du-pr%C3%A9sident-ahmed-al-charaa-pour-refaire-de-la-syrie-un-%C3%A9tat-fr%C3%A9quentable",
+      "published": "Il y a 11 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Présidentielle 2027 : \"La presse se déchaînera contre moi, c'est certain\", assure Jean-Luc Mélenchon, qui propose de créer \"un vrai conseil de déontologie\"",
-      "summary": "Le candidat de LFI était interrogé lundi, à l'instar d'autres prétendants à l'Elysée, par l'Association de la presse présidentielle sur sa conception de la liberté des journalistes et du pluralisme dans les médias.",
-      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Dans le Gard, des militants s’introduisent dans une usine de pesticides pour dénoncer le projet européen Omnibus X et la loi d’urgence agricole",
-      "summary": "Une centaine de militants, parmi lesquels des agriculteurs et des malades du sud-est de la France, ont bloqué l’accès du site avec des tracteurs, lundi, avant de s’y introduire pour épandre du « purin d’orties sur les ordinateurs ».",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/07/dans-le-gard-des-militants-s-introduisent-dans-une-usine-de-pesticides-pour-denoncer-le-projet-europeen-omnibus-x-et-la-loi-d-urgence-agricole_6819112_3224.html",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
-      "summary": "Les factures d’électricité et de gaz des entreprises britanniques sont parmi les plus élevées au monde. Cela les oblige à reporter des investissements et à licencier du personnel. Certaines songent à la délocalisation.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Canicule : Monique Barbut annonce que le gouvernement veut investir 50 milliards d’euros pour faire face à la montée des températures et aux incendies",
-      "summary": "Ecoles, hôpitaux, logements, transports, forêts : la ministre de la transition écologique esquisse dans « Le Parisien » les contours d’un plan sur cinq ans pour adapter la France à la montée des températures.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/07/canicule-monique-barbut-annonce-que-le-gouvernement-va-investir-50-milliards-d-euros-pour-faire-face-a-la-montee-des-temperatures-et-aux-incendies_6819083_3244.html",
-      "published": "Il y a 9 h"
+      "title": "Places dans l'enseignement supérieur, revalorisation des bourses, emplois du temps allégés… Ce qu'il faut retenir de la nouvelle réponse du gouvernement aux revendications des lycéens",
+      "summary": "Parmi les mesures annoncées, le gouvernement a notamment mis en avant la création de 60 000 places dans l'enseignement supérieur à la rentrée 2028.",
+      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/places-dans-l-enseignement-superieur-revalorisation-des-bourses-emplois-du-temps-alleges-ce-qu-il-faut-retenir-de-la-nouvelle-reponse-du-gouvernement-aux-revendications-des-lyceens_8318031.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 12 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Vincent Bolloré comparaît devant la justice française pour des soupçons de corruption au Togo",
-      "summary": "Le procès du milliardaire français Vincent Bolloré et de deux cadres de son groupe s’est ouvert ce lundi 7 décembre devant le tribunal correctionnel de Paris. L’homme d’affaires de 74 ans est notamment soupçonné d'avoir corrompu, entre 2009…",
-      "link": "https://www.rfi.fr/fr/france/20261207-vincent-bollor%C3%A9-comparait-devant-la-justice-fran%C3%A7aise-pour-des-soup%C3%A7ons-de-corruption-au-togo",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Dix-huit idées de cadeaux de Noël qui durent toute la vie (ou presque)",
-      "summary": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/07/dix-huit-idees-de-cadeaux-de-noel-qui-durent-toute-la-vie-ou-presque_6819068_3244.html",
-      "published": "Il y a 11 h"
+      "title": "Mouvement lycéen en France: le gouvernement annonce 60 000 nouvelles places d'étudiants et 100 000 nouveaux boursiers",
+      "summary": "En réponse à la mobilisation des lycéens et des étudiants qui secouent le pays depuis septembre, le Premier ministre Sébastien Lecornu a annoncé lundi 7 décembre la création de 60 000 places supplémentaires pour les étudiants, dont 30 000 d…",
+      "link": "https://www.rfi.fr/fr/france/20261207-mouvement-lyc%C3%A9en-en-france-le-gouvernement-annonce-60-000-nouvelles-places-d-%C3%A9tudiants-et-100-000-nouveaux-boursiers",
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
-      "summary": "Il y a deux mois, le gouvernement indonésien avait promis de mettre un terme à la déforestation dans le district de Merauke, au sud-ouest de la Papouasie. Le défrichement continue pourtant sur des milliers d’hectares. Sur place, les habitan…",
-      "link": "https://vert.eco/rapports-de-force/en-indonesie-ils-se-battent-contre-le-plus-grand-projet-de-deforestation-au-monde-nous-sommes-un-pilier-de-la-lutte-contre-le-changement-climatique/",
-      "published": "Il y a 11 h"
+      "title": "«Stopper une machine à tuer» : dans le Gard, près de 150 manifestants bloquent l’usine du géant des pesticides Syngenta",
+      "summary": "Agricultrices et agriculteurs, malades, activistes… Ce lundi matin, près de 150 personnes ont bloqué l'usine gardoise du premier fabricant mondial de pesticides. Une manifestation qui s’inscrit dans une campagne d’actions plurielles contre …",
+      "link": "https://vert.eco/rapports-de-force/stopper-une-machine-a-tuer-dans-le-gard-pres-de-150-manifestants-bloquent-lusine-du-geant-des-pesticides-syngenta/",
+      "published": "Il y a 13 h"
     },
     {
       "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "En Indonésie, ils se battent contre le plus grand projet de déforestation au monde : «Nous sommes un pilier de la lutte contre le changement climatique»",
+      "summary": "Il y a deux mois, le gouvernement indonésien avait promis de mettre un terme à la déforestation dans le district de Merauke, au sud-ouest de la Papouasie. Le défrichement continue pourtant sur des milliers d’hectares. Sur place, les habitan…",
+      "link": "https://vert.eco/rapports-de-force/en-indonesie-ils-se-battent-contre-le-plus-grand-projet-de-deforestation-au-monde-nous-sommes-un-pilier-de-la-lutte-contre-le-changement-climatique/",
+      "published": "Il y a 1 j"
+    },
+    {
+      "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
@@ -182,7 +192,7 @@
       "published": "Il y a 1 j"
     },
     {
-      "id": "vert-2",
+      "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
@@ -190,16 +200,6 @@
       "summary": "Après une fréquentation «plutôt exceptionnelle» l’an dernier, la station de ski réouvre ce samedi. Elle a étendu cet été son réseau de canons à neige, malgré l’avis défavorable d’une enquête publique. On vous explique.",
       "link": "https://vert.eco/climat/cest-la-course-a-lor-blanc-dans-les-hautes-alpes-serre-chevalier-poursuit-linstallation-de-canons-a-neige-malgre-un-avis-defavorable/",
       "published": "Il y a 2 j"
-    },
-    {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Marine Le Pen, David Lisnard et Bruno Retailleau… Ces candidats à la présidentielle qui veulent en finir avec le principe de précaution",
-      "summary": "Ces candidat·es de droite et d'extrême droite veulent supprimer le principe de précaution en cas d'accession au pouvoir en 2027. Ce mécanisme, inscrit dans la Constitution depuis 2005, vise à prévenir des dommages irréversibles sur l’enviro…",
-      "link": "https://vert.eco/politique/marine-le-pen-david-lisnard-et-bruno-retailleau-ces-candidats-a-la-presidentielle-qui-veulent-en-finir-avec-le-principe-de-precaution/",
-      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-0",
