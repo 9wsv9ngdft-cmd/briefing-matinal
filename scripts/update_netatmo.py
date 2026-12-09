@@ -29,8 +29,9 @@ DEFAULT_LAT = 48.8245
 DEFAULT_LON = 2.2734
 DEFAULT_REF_STATION = "xx:xx:xx:xx:xx:xx"
 
-SEARCH_HALF_SIDE_DEG = 0.03  # environ 3 km autour du centre pour la recherche
-RADII_KM = (1.5, 3.0)  # on élargit si la première couronne a trop peu de stations
+MAX_RADIUS_KM = 3.0  # stations envoyées à la page (le rayon se règle dans le radar)
+DEFAULT_RADIUS_KM = 0.5  # rayon par défaut de la médiane
+RADII_KM = (0.5, 0.75, 1.0, 1.5, 2.0, 3.0)  # on élargit si trop peu de stations
 MIN_STATIONS = 3
 MAX_AGE_S = 3600  # on ignore les mesures de plus d'une heure
 
@@ -58,12 +59,15 @@ def refresh_access_token(client_id: str, client_secret: str, refresh_token: str)
 
 
 def get_public_data(access_token: str, lat: float, lon: float) -> list[dict]:
+    # Carré d'environ 2 × 4 km autour du centre (1° de latitude ≈ 111 km)
+    half_lat = (MAX_RADIUS_KM + 1) / 111.0
+    half_lon = (MAX_RADIUS_KM + 1) / (111.0 * math.cos(math.radians(lat)))
     params = urllib.parse.urlencode(
         {
-            "lat_ne": lat + SEARCH_HALF_SIDE_DEG,
-            "lon_ne": lon + SEARCH_HALF_SIDE_DEG,
-            "lat_sw": lat - SEARCH_HALF_SIDE_DEG,
-            "lon_sw": lon - SEARCH_HALF_SIDE_DEG,
+            "lat_ne": lat + half_lat,
+            "lon_ne": lon + half_lon,
+            "lat_sw": lat - half_lat,
+            "lon_sw": lon - half_lon,
             "required_data": "temperature",
             "filter": "true",
         }
@@ -126,12 +130,18 @@ def build_payload(stations_raw: list[dict], center_lat: float, center_lon: float
         center_lat, center_lon = ref["lat"], ref["lon"]
     ref_found = ref is not None or any(r.get("_id") == ref_id for r in stations_raw)
 
+    for s in stations:
+        s["d"] = round(distance_km(center_lat, center_lon, s["lat"], s["lon"]), 3)
+    in_range = sorted((s for s in stations if s["d"] <= MAX_RADIUS_KM), key=lambda s: s["d"])
+    if not in_range:
+        return None
+
     for radius in RADII_KM:
-        near = [s for s in stations if distance_km(center_lat, center_lon, s["lat"], s["lon"]) <= radius]
+        near = [s for s in in_range if s["d"] <= radius]
         if len(near) >= MIN_STATIONS:
             break
-    else:
-        return None
+    if not near:
+        near = in_range
 
     temps = [s["temperature"] for s in near]
     return {
@@ -143,6 +153,19 @@ def build_payload(stations_raw: list[dict], center_lat: float, center_lon: float
         "temperature": {"median": median_or_none(temps), "min": min(temps), "max": max(temps)},
         "humidity": median_or_none([s["humidity"] for s in near if "humidity" in s]),
         "rain_60min": median_or_none([s["rain_60min"] for s in near if "rain_60min" in s]),
+        # Toutes les stations jusqu'à 3 km, pour le radar (sans leur identifiant)
+        "max_radius_km": MAX_RADIUS_KM,
+        "station_list": [
+            {
+                "lat": round(s["lat"], 4),
+                "lon": round(s["lon"], 4),
+                "d": s["d"],
+                "t": s["temperature"],
+                **({"h": s["humidity"]} if "humidity" in s else {}),
+                **({"ref": True} if s["id"] == ref_id else {}),
+            }
+            for s in in_range
+        ],
     }
 
 

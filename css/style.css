@@ -1247,3 +1247,80 @@ html, body {
     flex: 1 1 100%;
   }
 }
+
+/* --- RADAR DU QUARTIER --- */
+.radar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.radar-svg {
+  width: min(240px, 58vw);
+  height: auto;
+  flex-shrink: 0;
+}
+
+.radar-bg { fill: var(--surface-subtle); stroke: var(--border); }
+.radar-ring { fill: none; stroke: var(--border); stroke-dasharray: 3 4; }
+.radar-zone { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.radar-axis { stroke: var(--border); stroke-width: 1; }
+.radar-north { font-size: 10px; font-weight: 700; fill: var(--text-muted); text-anchor: middle; }
+.radar-label { font-size: 10px; font-weight: 700; fill: var(--accent); }
+
+.radar-side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0;
+  flex: 1;
+}
+
+.radar-summary {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.radar-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.radar-slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.radar-scale {
+  display: flex;
+  justify-content: space-between;
+}
+
+.radar-side .field-hint {
+  margin: 0;
+}
+
+.radar-legend .lg {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.radar-legend .lg.cold { background: hsl(215, 75%, 48%); }
+.radar-legend .lg.warm { background: hsl(5, 80%, 48%); }
+
+@media (max-width: 520px) {
+  .radar-wrap {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .radar-svg {
+    width: min(260px, 80vw);
+    align-self: center;
+  }
+}

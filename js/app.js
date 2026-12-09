@@ -16,7 +16,8 @@
     { id: "word", label: "Carte Mot rare / Énigme" },
     { id: "podcasts", label: "Carte Podcasts du matin" },
     { id: "live", label: "Carte Direct TV" },
-    { id: "netatmo", label: "Température du quartier (Netatmo)" }
+    { id: "netatmo", label: "Température du quartier (Netatmo)" },
+    { id: "radar", label: "Carte Radar du quartier" }
   ];
 
   // Directs TV : chaque chaîne propose plusieurs façons de l'ouvrir.
@@ -66,6 +67,7 @@
     lon: 2.2734,
     seineStation: "F700000103",
     vigilanceDept: "92",
+    netatmoRadius: 0.5,
     newsSpeed: 5000,
     lines: ["M12", "RER C", "T2", "Bus 123"],
     transportUrl: "",
@@ -84,7 +86,8 @@
       word: true,
       podcasts: true,
       live: true,
-      netatmo: true
+      netatmo: true,
+      radar: true
     },
     sources: {
       franceinfo: true,
@@ -253,12 +256,48 @@
     renderEphemeris(w.sunrise, w.sunset, w.sunriseDate, w.sunsetDate);
   }
 
+  // Rayons proposés par le curseur du radar (en km)
+  const RADAR_STEPS = [0.2, 0.3, 0.5, 0.75, 1, 1.5, 2, 3];
+
+  const median = (arr) => {
+    const v = [...arr].sort((a, b) => a - b);
+    const m = Math.floor(v.length / 2);
+    return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2;
+  };
+
+  const formatKm = (km) => (km < 1 ? `${Math.round(km * 1000)} m` : `${String(km).replace(".", ",")} km`);
+
+  // Médiane sur le rayon choisi dans le radar (à partir de la liste des stations)
+  function neighborhoodStats() {
+    const n = config.modules.netatmo ? state.netatmo : null;
+    if (!n) return null;
+    if (!n.stationList.length) return n;
+    const radius = config.netatmoRadius;
+    const inside = n.stationList.filter((s) => s.d <= radius);
+    if (!inside.length) return { ...n, empty: true, stations: 0, radiusKm: radius };
+    const temps = inside.map((s) => s.t);
+    const hums = inside.filter((s) => typeof s.h === "number").map((s) => s.h);
+    const med = Math.round(median(temps) * 10) / 10;
+    return {
+      ...n,
+      temp: Math.round(med),
+      exact: med,
+      min: Math.min(...temps),
+      max: Math.max(...temps),
+      humidity: hums.length ? median(hums) : n.humidity,
+      stations: inside.length,
+      radiusKm: radius
+    };
+  }
+
   // Température affichée : médiane Netatmo du quartier si disponible, sinon Open-Meteo
   function renderLocalTemp() {
     const tempEl = document.getElementById("weather-temp");
     const srcEl = document.getElementById("weather-source");
-    const n = config.modules.netatmo ? state.netatmo : null;
+    const raw = neighborhoodStats();
+    const n = raw && !raw.empty ? raw : null;
     const w = state.weather;
+    renderRadar();
 
     if (n) {
       tempEl.textContent = `${n.temp}°`;
@@ -269,7 +308,7 @@
       if (typeof n.rain60 === "number" && n.rain60 > 0) extras.push(`pluie ${fr(n.rain60)} mm/h`);
       const forecast = w ? ` · prévision ${w.temp}°` : "";
       srcEl.textContent =
-        `🌡️ Quartier : médiane de ${n.stations} stations Netatmo (${fr(n.min)}° à ${fr(n.max)}°)` +
+        `🌡️ Quartier (${formatKm(n.radiusKm)}) : médiane de ${n.stations} station${n.stations > 1 ? "s" : ""} Netatmo (${fr(n.min)}° à ${fr(n.max)}°)` +
         `${extras.length ? ", " + extras.join(", ") : ""}, ${ageLabel}${forecast}`;
       srcEl.classList.remove("hidden");
     } else if (w) {
@@ -277,6 +316,74 @@
       srcEl.textContent = "🌡️ Température Open-Meteo (stations du quartier indisponibles)";
       srcEl.classList.toggle("hidden", !config.modules.netatmo);
     }
+  }
+
+  // --- RADAR DU QUARTIER (mini-carte des stations Netatmo) ---
+  function renderRadar() {
+    const card = document.getElementById("module-radar");
+    if (!card) return;
+    const n = config.modules.netatmo ? state.netatmo : null;
+    const list = n ? n.stationList : [];
+    const show = config.modules.radar && list.length > 0;
+    card.classList.toggle("hidden", !show);
+    if (!show) return;
+
+    const radius = config.netatmoRadius;
+    const stats = neighborhoodStats();
+    const slider = document.getElementById("radar-radius");
+    slider.value = String(Math.max(0, RADAR_STEPS.indexOf(radius)));
+
+    // Projection simple autour du centre : x vers l'est, y vers le nord, en km
+    const lat0 = n.center ? n.center.lat : config.lat;
+    const lon0 = n.center ? n.center.lon : config.lon;
+    const kx = 111.32 * Math.cos((lat0 * Math.PI) / 180);
+    const ky = 110.57;
+    const size = 240;
+    const c = size / 2;
+    const view = radius * 1.35; // le cercle occupe ~75 % du radar
+    const scale = (c - 6) / view;
+
+    const ref = stats && !stats.empty ? stats.exact : null;
+    const colorFor = (t) => {
+      if (ref === null) return "var(--accent)";
+      const diff = Math.max(-3, Math.min(3, t - ref)) / 3; // -1 (plus froid) à +1 (plus chaud)
+      if (diff >= 0) return `hsl(${Math.round(35 - diff * 35)}, 80%, ${Math.round(55 - diff * 10)}%)`;
+      return `hsl(${Math.round(200 + -diff * 20)}, 75%, ${Math.round(55 + diff * 10)}%)`;
+    };
+
+    const dots = list
+      .map((s) => {
+        const x = c + (s.lon - lon0) * kx * scale;
+        const y = c - (s.lat - lat0) * ky * scale;
+        if (Math.hypot(x - c, y - c) > c - 2) return "";
+        const inside = s.d <= radius;
+        const label = `${String(s.t).replace(".", ",")}° à ${formatKm(Math.round(s.d * 100) / 100)}`;
+        return inside
+          ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${s.ref ? 6 : 5}" fill="${colorFor(s.t)}" stroke="${s.ref ? "var(--text-main)" : "white"}" stroke-width="${s.ref ? 2 : 1}"><title>${label}</title></circle>`
+          : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3" fill="var(--text-muted)" opacity="0.35"><title>${label}</title></circle>`;
+      })
+      .join("");
+
+    const rPx = radius * scale;
+    document.getElementById("radar-svg").innerHTML = `
+      <circle cx="${c}" cy="${c}" r="${c - 1}" class="radar-bg" />
+      <circle cx="${c}" cy="${c}" r="${(rPx / 2).toFixed(1)}" class="radar-ring" />
+      <circle cx="${c}" cy="${c}" r="${rPx.toFixed(1)}" class="radar-zone" />
+      <line x1="${c}" y1="6" x2="${c}" y2="${size - 6}" class="radar-axis" />
+      <line x1="6" y1="${c}" x2="${size - 6}" y2="${c}" class="radar-axis" />
+      <text x="${c}" y="16" class="radar-north">N</text>
+      ${dots}
+      <circle cx="${c}" cy="${c}" r="2.5" fill="var(--text-main)" />
+      <text x="${(c + rPx * 0.71 + 3).toFixed(1)}" y="${(c - rPx * 0.71 - 3).toFixed(1)}" class="radar-label">${formatKm(radius)}</text>`;
+
+    const fr = (v) => String(v).replace(".", ",");
+    document.getElementById("radar-summary").textContent =
+      stats && !stats.empty
+        ? `Rayon ${formatKm(radius)} · médiane ${fr(stats.exact)}° sur ${stats.stations} station${stats.stations > 1 ? "s" : ""}`
+        : `Rayon ${formatKm(radius)} · aucune station, élargis le cercle`;
+    const closeCount = list.filter((s) => s.d <= radius).length;
+    document.getElementById("radar-hint").textContent =
+      closeCount > 0 && closeCount < 3 ? "Peu de stations : la médiane est moins fiable." : `${list.length} stations dans un rayon de ${formatKm(n.maxRadiusKm)}.`;
   }
 
   // --- DIRECT TV : CHOIX DE L'APPLICATION ---
@@ -893,6 +1000,7 @@
     toggleEl("module-word", config.modules.word);
     toggleEl("module-podcasts", config.modules.podcasts);
     toggleEl("module-live", config.modules.live);
+    toggleEl("module-radar", config.modules.radar);
     renderLocalTemp();
 
     document.querySelectorAll(".theme-chip").forEach((btn) => {
@@ -1182,6 +1290,13 @@
       state.riddleRevealed = false;
       renderCultureCard();
     });
+
+    // Radar : rayon de la médiane
+    document.getElementById("radar-radius").addEventListener("input", (e) => {
+      config.netatmoRadius = RADAR_STEPS[Number(e.target.value)] ?? DEFAULT_CONFIG.netatmoRadius;
+      renderLocalTemp();
+    });
+    document.getElementById("radar-radius").addEventListener("change", saveConfig);
 
     // Direct TV
     document.getElementById("live-list").addEventListener("click", (e) => {

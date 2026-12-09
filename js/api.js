@@ -466,6 +466,8 @@ window.BriefingAPI = (() => {
         stations: data.stations,
         radiusKm: data.radius_km,
         center: data.center || null,
+        stationList: Array.isArray(data.station_list) ? data.station_list : [],
+        maxRadiusKm: data.max_radius_km || 3,
         ageMin
       };
     } catch {

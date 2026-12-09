@@ -50,7 +50,7 @@ Puis ouvrez `http://localhost:8080` dans Safari. Le serveur local récupère dir
 
 ## Température du quartier (Netatmo)
 
-Le briefing affiche la **médiane des stations Netatmo voisines** (stations publiques des particuliers, dans un rayon de 1,5 km, élargi à 3 km si besoin, autour de la station `xx:xx:xx:xx:xx:xx`). Si ces données manquent ou datent de plus de 3 h, il reprend la température Open-Meteo.
+Le briefing affiche la **médiane des stations Netatmo voisines** (stations publiques des particuliers, autour de la station `xx:xx:xx:xx:xx:xx`). La carte **Radar du quartier** montre ces stations sur une mini-carte. Son curseur règle le rayon de la médiane, de 200 m à 3 km (500 m par défaut), et le choix est mémorisé. Si ces données manquent ou datent de plus de 3 h, il reprend la température Open-Meteo.
 
 La GitHub Action calcule ces données toutes les 30 min le matin, puis toutes les 2 h, et les écrit dans `data/netatmo.json`. Il faut d'abord la configurer une fois :
 
