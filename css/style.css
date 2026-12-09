@@ -1084,7 +1084,7 @@ html, body {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .bento-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .bento-wide {
     grid-column: span 1;
@@ -1217,4 +1217,33 @@ html, body {
 
 .live-cancel {
   align-self: stretch;
+}
+
+/* Évite que les cartes dépassent de l'écran sur iPhone */
+.bento-card,
+.agenda-form .input-text {
+  min-width: 0;
+}
+.app-shell {
+  overflow-x: clip;
+}
+
+/* Détails des perturbations et statut inconnu */
+.line-detail {
+  font-size: 0.75rem;
+  opacity: 0.85;
+}
+.line-status.unknown {
+  background: var(--surface-subtle);
+  color: var(--text-muted);
+}
+
+/* Bandeau d'alerte : le badge passe au-dessus du texte sur petit écran */
+@media (max-width: 520px) {
+  .alert-item {
+    flex-wrap: wrap;
+  }
+  .alert-item > span:last-child {
+    flex: 1 1 100%;
+  }
 }

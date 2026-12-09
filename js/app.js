@@ -7,6 +7,8 @@
     { id: "transport", label: "Pastille Transports" },
     { id: "seine", label: "Pastille Niveau de la Seine" },
     { id: "air", label: "Pastille Qualité de l'air" },
+    { id: "pollen", label: "Pastille Pollens" },
+    { id: "vigilance", label: "Alerte vigilance Météo-France" },
     { id: "countdown", label: "Pastille Jours fériés & Zone C" },
     { id: "news", label: "Fil d'actualités (5s)" },
     { id: "agenda", label: "Carte Agenda & Rappels" },
@@ -63,6 +65,7 @@
     lat: 48.8245,
     lon: 2.2734,
     seineStation: "F700000103",
+    vigilanceDept: "92",
     newsSpeed: 5000,
     lines: ["M12", "RER C", "T2", "Bus 123"],
     transportUrl: "",
@@ -72,6 +75,8 @@
       transport: true,
       seine: true,
       air: true,
+      pollen: true,
+      vigilance: true,
       countdown: true,
       news: true,
       agenda: true,
@@ -103,6 +108,8 @@
     netatmo: null,
     liveChoice: null,
     air: null,
+    pollen: null,
+    vigilance: null,
     seine: null,
     calendar: null,
     transport: null,
@@ -347,6 +354,21 @@
       });
     }
 
+    const vigi = config.modules.vigilance && !config.sim.weather ? state.vigilance : null;
+    if (vigi && (vigi.today.color >= 2 || (vigi.tomorrow && vigi.tomorrow.color >= 2))) {
+      const describe = (p) =>
+        p.phenomena.length ? p.phenomena.map((ph) => ph.label.toLowerCase()).join(", ") : "phénomène non précisé";
+      const parts = [];
+      if (vigi.today.color >= 2) parts.push(`aujourd'hui vigilance ${vigi.today.colorLabel} (${describe(vigi.today)})`);
+      if (vigi.tomorrow && vigi.tomorrow.color >= 2) parts.push(`demain vigilance ${vigi.tomorrow.colorLabel} (${describe(vigi.tomorrow)})`);
+      const worst = Math.max(vigi.today.color, vigi.tomorrow ? vigi.tomorrow.color : 1);
+      alerts.unshift({
+        level: worst >= 3 ? "alert" : "warn",
+        tag: `Vigilance Météo-France · ${vigi.dept}`,
+        text: parts.join(" ; ").replace(/^./, (c) => c.toUpperCase()) + "."
+      });
+    }
+
     const seine = getEffectiveSeine();
     if (seine && seine.status !== "ok") {
       alerts.push({
@@ -395,10 +417,10 @@
 
   function getEffectiveTransport() {
     const base = state.transport || {
-      globalStatus: "ok",
-      globalLabel: "Tout roule",
+      globalStatus: "unknown",
+      globalLabel: "…",
       sourceNote: "",
-      lines: config.lines.map((n) => ({ name: n, status: "ok", label: "Trafic normal", note: "Fluide" }))
+      lines: config.lines.map((n) => ({ name: n, status: "unknown", label: "…", note: "Chargement" }))
     };
     if (!config.sim.transport) return base;
     return {
@@ -426,6 +448,8 @@
     } else if (status === "warn") {
       pill.classList.add("status-warn");
       dot.classList.add("dot-warn");
+    } else if (status === "unknown") {
+      dot.classList.add("dot-neutral");
     } else {
       dot.classList.add("dot-ok");
     }
@@ -449,6 +473,12 @@
     if (state.air) {
       document.getElementById("val-air").textContent = `${state.air.label} (${state.air.aqi})`;
       setPillStatus("pill-air", "dot-air", state.air.status);
+    }
+
+    // Pollens
+    if (state.pollen) {
+      document.getElementById("val-pollen").textContent = state.pollen.label;
+      setPillStatus("pill-pollen", "dot-pollen", state.pollen.status);
     }
 
     // Compte à rebours
@@ -524,6 +554,7 @@
                   <span class="line-status ${l.status}">${escapeHtml(l.label)}</span>
                 </div>
                 <span class="line-note">${escapeHtml(l.note)}</span>
+                ${(l.details || []).filter((d) => d && d !== l.note).slice(0, 2).map((d) => `<span class="line-note line-detail">${escapeHtml(d)}</span>`).join("")}
               </div>`
             )
             .join("")}
@@ -568,6 +599,27 @@
           <div class="metric-box"><small>Dioxyde d'azote (NO₂)</small><strong>${a.no2} µg/m³</strong></div>
           <div class="metric-box"><small>Ozone (O₃)</small><strong>${a.o3} µg/m³</strong></div>
         </div>
+      `;
+    } else if (panel === "pollen") {
+      const p = state.pollen;
+      if (!p) {
+        drawer.innerHTML = `<p class="card-text">Données pollens indisponibles.</p>`;
+        return;
+      }
+      drawer.innerHTML = `
+        <div class="drawer-header-inline">
+          <h4>Pollens aujourd'hui (maximum de la journée)</h4>
+          <a class="text-link" href="https://www.pollens.fr/" target="_blank" rel="noopener noreferrer">RNSA ↗</a>
+        </div>
+        <div class="air-metrics">
+          ${p.items
+            .map(
+              (i) => `
+              <div class="metric-box"><small>${escapeHtml(i.label)}</small><strong>${escapeHtml(i.levelLabel)}</strong><small>${i.max} grains/m³</small></div>`
+            )
+            .join("")}
+        </div>
+        <p class="field-hint" style="margin-top:0.6rem;margin-bottom:0;">Prévision Open-Meteo (modèle européen CAMS). Les niveaux sont indicatifs.</p>
       `;
     } else if (panel === "countdown") {
       const c = state.calendar;
@@ -833,6 +885,7 @@
     toggleEl("pill-transport", config.modules.transport);
     toggleEl("pill-seine", config.modules.seine);
     toggleEl("pill-air", config.modules.air);
+    toggleEl("pill-pollen", config.modules.pollen);
     toggleEl("pill-countdown", config.modules.countdown);
     toggleEl("module-news", config.modules.news);
     toggleEl("module-agenda", config.modules.agenda);
@@ -872,6 +925,7 @@
     document.getElementById("setting-lat").value = config.lat;
     document.getElementById("setting-lon").value = config.lon;
     document.getElementById("setting-seine-station").value = config.seineStation;
+    document.getElementById("setting-vigilance-dept").value = config.vigilanceDept;
     document.getElementById("setting-lines").value = config.lines.join(", ");
     document.getElementById("setting-transport-url").value = config.transportUrl || "";
     document.getElementById("sim-weather").checked = config.sim.weather;
@@ -917,6 +971,22 @@
         })
         .catch(() => {
           state.air = { aqi: 24, label: "Correct", status: "ok", pm25: "--", pm10: "--", no2: "--", o3: "--" };
+        }),
+
+      BriefingAPI.getPollen(config.lat, config.lon)
+        .then((p) => {
+          state.pollen = p;
+        })
+        .catch(() => {
+          state.pollen = null;
+        }),
+
+      BriefingAPI.getVigilance(config.vigilanceDept)
+        .then((v) => {
+          state.vigilance = v;
+        })
+        .catch(() => {
+          state.vigilance = null;
         }),
 
       BriefingAPI.getSeineLevel(config.seineStation)
@@ -1179,10 +1249,12 @@
       config.lat = Number(document.getElementById("setting-lat").value) || DEFAULT_CONFIG.lat;
       config.lon = Number(document.getElementById("setting-lon").value) || DEFAULT_CONFIG.lon;
       config.seineStation = document.getElementById("setting-seine-station").value;
+      config.vigilanceDept =
+        document.getElementById("setting-vigilance-dept").value.trim().toUpperCase() || DEFAULT_CONFIG.vigilanceDept;
       saveConfig();
       syncAll();
     };
-    ["setting-city", "setting-lat", "setting-lon", "setting-seine-station"].forEach((id) => {
+    ["setting-city", "setting-lat", "setting-lon", "setting-seine-station", "setting-vigilance-dept"].forEach((id) => {
       document.getElementById(id).addEventListener("change", saveGeo);
     });
 

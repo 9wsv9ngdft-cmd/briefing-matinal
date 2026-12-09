@@ -18,3 +18,11 @@
 - **Piste avancée** (à étudier) : lire le direct directement dans la page. C'est moins sûr, car le flux peut être protégé ou bloqué hors du site officiel.
 - **Choix de l'application** : quand on touche « Regarder franceinfo » (ou une autre chaîne ou un autre contenu ajouté plus tard), le briefing ne choisit pas lui-même. Il **demande quelle application ouvrir**, avec une petite liste comme l'appli franceinfo, l'appli france.tv ou le site dans Safari. On pourrait proposer « Se souvenir de mon choix », modifiable ensuite dans les réglages.
 - **À vérifier** : quelles applications iOS acceptent d'être ouvertes directement sur le direct, et par quel lien.
+
+## 3. Lot du 9 décembre 2026 ✅
+
+- Cartes qui dépassaient sur iPhone : corrigé.
+- Transports en temps réel (API PRIM d'Île-de-France Mobilités) : codé, il reste à ajouter la clé `PRIM_API_KEY`.
+- Vraie vigilance Météo-France : codée, il reste à ajouter le secret `METEOFRANCE_APP_ID`.
+- Pollens du jour (Open-Meteo) : codé.
+- Écouter mon briefing (lecture à voix haute) : écarté pour l'instant.

@@ -72,9 +72,9 @@
     <section class="pills-section" aria-label="Indicateurs rapides">
       <div class="pills-row" id="pills-row">
         <button class="pill" id="pill-transport" type="button" data-panel="transport" aria-expanded="false">
-          <span class="pill-dot dot-ok" id="dot-transport"></span>
+          <span class="pill-dot dot-neutral" id="dot-transport"></span>
           <span class="pill-label">Transports</span>
-          <strong class="pill-value" id="val-transport">Tout roule</strong>
+          <strong class="pill-value" id="val-transport">…</strong>
           <span class="pill-chevron" aria-hidden="true">▾</span>
         </button>
 
@@ -89,6 +89,13 @@
           <span class="pill-dot dot-ok" id="dot-air"></span>
           <span class="pill-label">Air</span>
           <strong class="pill-value" id="val-air">--</strong>
+          <span class="pill-chevron" aria-hidden="true">▾</span>
+        </button>
+
+        <button class="pill" id="pill-pollen" type="button" data-panel="pollen" aria-expanded="false">
+          <span class="pill-dot dot-neutral" id="dot-pollen"></span>
+          <span class="pill-label">Pollens</span>
+          <strong class="pill-value" id="val-pollen">--</strong>
           <span class="pill-chevron" aria-hidden="true">▾</span>
         </button>
 
@@ -262,6 +269,10 @@
             <option value="F700000103">Paris-Austerlitz (référence)</option>
             <option value="F706000101">Suresnes (aval)</option>
           </select>
+        </label>
+        <label class="field-row">
+          <span>Département (vigilance Météo-France)</span>
+          <input type="text" id="setting-vigilance-dept" maxlength="3" placeholder="92" style="width:4.5rem;" />
         </label>
       </div>
 

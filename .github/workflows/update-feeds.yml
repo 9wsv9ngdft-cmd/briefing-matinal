@@ -1,4 +1,4 @@
-name: Mettre à jour les flux RSS et la météo du quartier
+name: Mettre à jour les données du briefing
 
 on:
   schedule:
@@ -30,6 +30,19 @@ jobs:
       - name: Rafraîchir data/feeds.json
         run: python3 scripts/update_feeds.py
 
+      - name: Rafraîchir data/transport.json (perturbations IDFM)
+        continue-on-error: true
+        env:
+          PRIM_API_KEY: ${{ secrets.PRIM_API_KEY }}
+        run: python3 scripts/update_transport.py
+
+      - name: Rafraîchir data/vigilance.json (Météo-France)
+        continue-on-error: true
+        env:
+          METEOFRANCE_APP_ID: ${{ secrets.METEOFRANCE_APP_ID }}
+          METEOFRANCE_API_KEY: ${{ secrets.METEOFRANCE_API_KEY }}
+        run: python3 scripts/update_vigilance.py
+
       - name: Rafraîchir data/netatmo.json (médiane des stations voisines)
         continue-on-error: true
         env:
@@ -59,7 +72,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/feeds.json
-          if [ -f data/netatmo.json ]; then git add data/netatmo.json; fi
+          for f in data/netatmo.json data/transport.json data/vigilance.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if ! git diff --cached --quiet; then
             git commit -m "chore: mise à jour automatique des données"
             git pull --rebase

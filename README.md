@@ -62,10 +62,33 @@ La GitHub Action calcule ces données toutes les 30 min le matin, puis toutes le
    - `NETATMO_CLIENT_SECRET`
    - `NETATMO_REFRESH_TOKEN`
    - `GH_PAT` (le jeton GitHub de l'étape 3)
-5. Lance l'Action à la main (**Actions → Mettre à jour les flux RSS et la météo du quartier → Run workflow**) pour vérifier.
+5. Lance l'Action à la main (**Actions → Mettre à jour les données du briefing → Run workflow**) pour vérifier.
 
 Sans ces secrets, l'étape Netatmo est simplement ignorée.
 
 ## Direct TV
 
 La carte « Direct TV » permet de lancer franceinfo. La première fois, le briefing demande **quelle appli ouvrir** : l'appli ou le site franceinfo, france.tv ou YouTube. La case « Se souvenir de mon choix » évite que la question revienne, et **Réglages → Direct TV** permet d'oublier ce choix. Pour ajouter une autre chaîne, complète la liste `LIVE_CHANNELS` en haut de `js/app.js`.
+
+## Transports en temps réel (Île-de-France Mobilités)
+
+La pastille Transports affiche les perturbations en cours sur tes lignes favorites (Réglages → Transports favoris, par ex. `M12, RER C, T2, Bus 123`). La GitHub Action récupère les messages d'info trafic de l'API PRIM et les écrit dans `data/transport.json`.
+
+1. Crée un compte gratuit sur [prim.iledefrance-mobilites.fr](https://prim.iledefrance-mobilites.fr/).
+2. Dans ton espace, génère un **jeton d'API**, puis abonne-toi à l'API **« Messages Info Trafic – requête globale »** (disruptions_bulk).
+3. Ajoute le secret `PRIM_API_KEY` dans **Settings → Secrets and variables → Actions**.
+
+Sans clé (ou si les données datent de plus de 3 h), la pastille affiche « Inconnu » au lieu d'un faux « Tout roule ».
+
+## Vigilance Météo-France
+
+Le bandeau d'alerte affiche la vraie vigilance Météo-France (jaune, orange ou rouge) pour aujourd'hui et demain, dans le département choisi dans les réglages (92 par défaut). Le simulateur des réglages reste disponible pour tester.
+
+1. Crée un compte sur [portail-api.meteofrance.fr](https://portail-api.meteofrance.fr/).
+2. Abonne-toi à l'API **« Données Publiques Vigilance »**.
+3. Dans **Mes API → Générer un token**, choisis **OAuth2** et copie l'**Application ID** (une longue chaîne en base64).
+4. Ajoute-le dans le secret `METEOFRANCE_APP_ID`. Si tu préfères une clé d'API (onglet *API Key*), mets-la plutôt dans `METEOFRANCE_API_KEY`.
+
+## Pollens
+
+La pastille Pollens affiche le pollen le plus présent aujourd'hui (bouleau, aulne, graminées, armoise, ambroisie, olivier). Les données viennent d'Open-Meteo (modèle européen CAMS), sans clé. En hiver, elle indique le plus souvent « Aucun ».

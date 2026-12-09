@@ -280,27 +280,170 @@ window.BriefingAPI = (() => {
     return await fetchJson(`./data/feeds.json?t=${Math.floor(Date.now() / 60000)}`);
   }
 
-  // 7. Transports (endpoint personnel optionnel ou état local propre)
+  // 7. Transports : endpoint personnel optionnel, sinon perturbations IDFM (PRIM)
+  // récupérées par la GitHub Action dans ./data/transport.json
+  const IDFM_LINE_IDS = {
+    "metro:1": "C01371", "metro:2": "C01372", "metro:3": "C01373", "metro:3bis": "C01386",
+    "metro:4": "C01374", "metro:5": "C01375", "metro:6": "C01376", "metro:7": "C01377",
+    "metro:7bis": "C01387", "metro:8": "C01378", "metro:9": "C01379", "metro:10": "C01380",
+    "metro:11": "C01381", "metro:12": "C01382", "metro:13": "C01383", "metro:14": "C01384",
+    "rer:A": "C01742", "rer:B": "C01743", "rer:C": "C01727", "rer:D": "C01728", "rer:E": "C01729"
+  };
+
+  const MODE_PATTERNS = {
+    metro: /metro|métro|subway/i,
+    rer: /rapid|rer/i,
+    tram: /tram/i,
+    bus: /bus/i,
+    train: /train|transilien|rail/i
+  };
+
+  // « M12 », « Métro 12 », « RER C », « T2 », « Bus 123 », « Transilien L » -> { mode, short }
+  function parseLineName(raw) {
+    const name = String(raw).trim();
+    let m;
+    if ((m = name.match(/^(?:m|m[ée]tro)\s*(\d+\s*bis|\d+)$/i))) return { mode: "metro", short: m[1].replace(/\s+/g, "").toLowerCase() };
+    if ((m = name.match(/^rer\s*([a-e])$/i))) return { mode: "rer", short: m[1].toUpperCase() };
+    if ((m = name.match(/^(?:t|tram)\s*(\d+\s*[ab]?)$/i))) return { mode: "tram", short: "T" + m[1].replace(/\s+/g, "").toLowerCase() };
+    if ((m = name.match(/^(?:bus|noctilien)\s*(\S+)$/i))) return { mode: "bus", short: m[1].toUpperCase() };
+    if ((m = name.match(/^(?:transilien|train|ligne)\s*([a-z])$/i))) return { mode: "train", short: m[1].toUpperCase() };
+    return { mode: null, short: name };
+  }
+
+  function findLine(entries, raw) {
+    const { mode, short } = parseLineName(raw);
+    const knownId = mode ? IDFM_LINE_IDS[`${mode}:${short}`] : null;
+    if (knownId) {
+      const byId = entries.find((e) => e.id === knownId);
+      if (byId) return byId;
+    }
+    const same = (a, b) => String(a || "").toLowerCase() === String(b || "").toLowerCase();
+    return entries.find((e) => {
+      if (!same(e.shortName, short) && !same(e.name, short) && !same(e.shortName, raw)) return false;
+      if (!mode || !e.mode) return true;
+      return MODE_PATTERNS[mode].test(e.mode);
+    }) || null;
+  }
+
+  const SEVERITY = {
+    BLOQUANTE: { status: "alert", label: "Interrompu" },
+    PERTURBEE: { status: "warn", label: "Perturbé" }
+  };
+
   async function getTransports(lines, customUrl) {
     if (customUrl && customUrl.trim()) {
       try {
         const data = await fetchJson(customUrl.trim(), 5000);
         if (data && Array.isArray(data.lines)) return data;
       } catch {
-        // Repli propre ci-dessous
+        // Repli ci-dessous
       }
     }
+
+    try {
+      const data = await fetchJson(`./data/transport.json?t=${Math.floor(Date.now() / 60000)}`, 6000);
+      const updated = new Date(data.updated_at);
+      const ageMin = Math.round((Date.now() - updated.getTime()) / 60000);
+      if (!Array.isArray(data.lines) || isNaN(updated) || ageMin > 180) throw new Error("Données trop anciennes");
+
+      const now = Date.now();
+      const activeNow = (d) => d.periods.some(([b, e]) => new Date(b).getTime() <= now && now <= new Date(e).getTime());
+      const rank = { alert: 2, warn: 1, ok: 0 };
+
+      const result = lines.map((name) => {
+        const entry = findLine(data.lines, name);
+        const msgs = entry ? entry.disruptions.map((id) => data.disruptions[id]).filter(Boolean).filter(activeNow) : [];
+        const worst = msgs
+          .map((d) => SEVERITY[d.severity] || { status: "ok", label: "Info" })
+          .sort((a, b) => rank[b.status] - rank[a.status])[0];
+        if (!worst) {
+          return { name, status: "ok", label: "Trafic normal", note: "Aucune perturbation signalée" };
+        }
+        const main = msgs.find((d) => (SEVERITY[d.severity] || {}).status === worst.status) || msgs[0];
+        return {
+          name,
+          status: worst.status,
+          label: worst.label,
+          note: main.title || main.message,
+          details: msgs.map((d) => d.message || d.title)
+        };
+      });
+
+      const worstAll = result.reduce((acc, l) => (rank[l.status] > rank[acc] ? l.status : acc), "ok");
+      const labels = { ok: "Tout roule", warn: "Perturbé", alert: "Interrompu" };
+      return {
+        globalStatus: worstAll,
+        globalLabel: labels[worstAll],
+        sourceNote: `Île-de-France Mobilités, mis à jour il y a ${Math.max(1, ageMin)} min.`,
+        lines: result
+      };
+    } catch {
+      return {
+        globalStatus: "unknown",
+        globalLabel: "Inconnu",
+        sourceNote: "État du trafic indisponible : configurez la clé PRIM (voir README) ou consultez l'info trafic IDFM.",
+        lines: lines.map((name) => ({ name, status: "unknown", label: "Inconnu", note: "Pas de données en temps réel" }))
+      };
+    }
+  }
+
+  // 9. Pollens du jour (Open-Meteo Air Quality, gratuit sans clé, Europe)
+  const POLLENS = [
+    { key: "birch_pollen", label: "Bouleau", thresholds: [10, 50, 200] },
+    { key: "alder_pollen", label: "Aulne", thresholds: [10, 50, 200] },
+    { key: "grass_pollen", label: "Graminées", thresholds: [5, 30, 100] },
+    { key: "mugwort_pollen", label: "Armoise", thresholds: [5, 20, 50] },
+    { key: "ragweed_pollen", label: "Ambroisie", thresholds: [3, 10, 30] },
+    { key: "olive_pollen", label: "Olivier", thresholds: [10, 50, 200] }
+  ];
+  const POLLEN_LEVELS = ["Nul", "Faible", "Moyen", "Élevé", "Très élevé"];
+
+  async function getPollen(lat, lon) {
+    const url =
+      `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${encodeURIComponent(lat)}&longitude=${encodeURIComponent(lon)}` +
+      `&hourly=${POLLENS.map((p) => p.key).join(",")}&timezone=Europe%2FParis&forecast_days=1`;
+    const data = await fetchJson(url);
+    const items = POLLENS.map((p) => {
+      const values = (data.hourly?.[p.key] || []).filter((v) => typeof v === "number");
+      const max = values.length ? Math.max(...values) : 0;
+      let level = 0;
+      if (max >= 1) level = 1;
+      p.thresholds.forEach((t, i) => {
+        if (max >= t) level = i + 2;
+      });
+      return { label: p.label, max: Math.round(max), level, levelLabel: POLLEN_LEVELS[level] };
+    }).sort((a, b) => b.level - a.level || b.max - a.max);
+
+    const top = items[0];
+    const status = top.level >= 3 ? "alert" : top.level === 2 ? "warn" : "ok";
     return {
-      globalStatus: "ok",
-      globalLabel: "Tout roule",
-      sourceNote: "Statut local par défaut (branchez votre endpoint PRIM / Home Assistant dans les réglages pour le temps réel).",
-      lines: lines.map((name) => ({
-        name,
-        status: "ok",
-        label: "Trafic normal",
-        note: "Aucune perturbation signalée"
-      }))
+      level: top.level,
+      label: top.level === 0 ? "Aucun" : `${top.levelLabel} · ${top.label}`,
+      status,
+      items
     };
+  }
+
+  // 10. Vigilance Météo-France du département (./data/vigilance.json, via la GitHub Action)
+  const VIGI_COLORS = { 1: "verte", 2: "jaune", 3: "orange", 4: "rouge" };
+
+  async function getVigilance(dept) {
+    const data = await fetchJson(`./data/vigilance.json?t=${Math.floor(Date.now() / 60000)}`, 5000);
+    const updated = new Date(data.updated_at);
+    if (isNaN(updated) || Date.now() - updated.getTime() > 12 * 3600 * 1000) throw new Error("Vigilance trop ancienne");
+    const periods = (data.periods || []).map((p) => {
+      const d = p.depts?.[String(dept)] || { color: 1, phenomena: [] };
+      return {
+        echeance: p.echeance,
+        color: d.color,
+        colorLabel: VIGI_COLORS[d.color] || "verte",
+        phenomena: d.phenomena || []
+      };
+    });
+    const today = periods.find((p) => p.echeance === "J") || periods[0];
+    const tomorrow = periods.find((p) => p.echeance === "J1") || periods[1] || null;
+    if (!today) throw new Error("Vigilance vide");
+    return { dept: String(dept), today, tomorrow };
   }
 
   // 8. Température du quartier : médiane des stations Netatmo voisines,
@@ -331,6 +474,8 @@ window.BriefingAPI = (() => {
   }
 
   return {
+    getPollen,
+    getVigilance,
     getNeighborhoodTemp,
     getWeather,
     getAirQuality,
