@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-09T05:25:01.185423Z",
+  "updated_at": "2026-12-09T20:17:49.902425Z",
   "items": [
     {
-      "id": "franceinfo-3",
+      "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Une arme ou un cri de guerre\" : à Gaza, en Ukraine ou en France, comment l'eau s'est infiltrée dans les conflits",
-      "summary": "Les pays du monde entier sont réunis à Abou Dhabi, de mardi à jeudi, pour la conférence des Nations unies sur l'eau. L'enjeu est de taille, alors que le réchauffement climatique augmente le stress hydrique et, avec lui, le risque de conflit…",
-      "link": "https://www.franceinfo.fr/monde/onu/une-arme-ou-un-cri-de-guerre-a-gaza-en-ukraine-ou-en-france-comment-l-eau-s-est-infiltree-dans-les-conflits_8318337.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 17 min"
+      "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
+      "summary": "Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d'extermination d'Auschwitz.",
+      "link": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 10 min"
     },
     {
-      "id": "franceinfo-0",
+      "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes",
-      "summary": "L'étudiante de 28 ans a succombé à une embolie pulmonaire, malgré son coup de fil au 15. Le parquet de Grenoble, qui a rouvert une enquête, a ordonné une expertise pour déterminer si la jeune femme aurait pu être sauvée par une prise en cha…",
-      "link": "https://www.franceinfo.fr/sante/vous-faites-une-crise-d-angoisse-la-mort-de-morgane-malgre-son-appel-au-samu-souleve-a-nouveau-la-question-de-la-prise-en-charge-medicale-des-femmes_8319720.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 19 min"
+      "title": "\"Il ne s'est jamais justifié\" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",
+      "summary": "Julien, un homme de 25 ans, a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 23 min"
     },
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le chauffage au bois pollue aussi l’air à l’intérieur des logements",
-      "summary": "Une étude menée sur les équipements de chauffage au bois, publiée mercredi, montre qu’inserts et poêles à bûches émettent des particules fines à des niveaux parfois importants dans les habitations, et pas seulement à l’extérieur.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/09/le-chauffage-au-bois-pollue-aussi-l-air-a-l-interieur-des-logements_6819730_3244.html",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
+      "summary": "Ginette Kolinka, née le 4 février 1925 à Paris, s'est éteinte ce 9 décembre. Rescapée du camp nazi d’Auschwitz, elle a consacré les dernières décennies de sa vie à témoigner inlassablement de l'horreur de la Shoah, devenant une figure essen…",
+      "link": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
       "published": "Il y a 24 min"
     },
     {
@@ -36,199 +36,199 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
-      "summary": "Le ministère afghan de la Défense a annoncé mercredi avoir mené des frappes aériennes contre le Pakistan, \"en représailles au bombardement brutal de la province afghane de Nimroz\". L'attaque a ciblé un site lié aux services de renseignement…",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "La banquise arctique à son plus bas niveau, selon un rapport américain",
-      "summary": "La contraction de la banquise, largement due au changement climatique, s’accompagne de terres inhabituellement vertes et d’une acidification des eaux plus rapide qu’ailleurs en raison de l’absorption de quantités croissantes de dioxyde de c…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: deux rabbins nonagénaires tiennent la clé du futur gouvernement Eisenkot",
-      "summary": "Gadi Eisenkot accélère les négociations avec une partie des ultra-orthodoxes pour pouvoir soumettre rapidement un gouvernement au vote de la Knesset. Au cœur des tractations : l'exemption du service militaire pour les étudiants en religion.…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-deux-rabbins-nonag%C3%A9naires-tiennent-la-cl%C3%A9-du-futur-gouvernement-eisenkot",
-      "published": "Il y a 5 h"
+      "title": "🔴 La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+      "summary": "",
+      "link": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "published": "Il y a 29 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Mariage : la fin du devoir conjugal ?",
-      "summary": "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal. Ils doivent désormais définitivement voter le texte. L'examen à l'Assemblée nationale est prévu ce…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
-      "published": "Il y a 6 h"
+      "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+      "summary": "Rescapée du camp d'Auschwitz-Birkenau, Ginette Kolinka est morte mercredi à l'âge de 101 ans. L'une des dernières déportées juives de France parcourait inlassablement les écoles depuis une vingtaine d'années pour raconter son histoire aux p…",
+      "link": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+      "published": "Il y a 30 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Moyen-Orient en direct : affrontements à Beyrouth, avant une grève générale du Hezbollah",
-      "summary": "Les partisans du Hezbollah sont appelés à faire une grève générale et à manifester mercredi à travers le Liban, après que le président libanais eut promis de poursuivre la procédure judiciaire concernant des explosifs saisis. Mardi soir, ce…",
-      "link": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "En Allemagne, l'extrême droite à la tête d'une région: ce que change l'élection en Saxe-Anhalt",
-      "summary": "L'élection d'Ulrich Siegmund à la tête de la Saxe-Anhalt, mardi 8 décembre, a provoqué un choc en Allemagne. L'AfD peut désormais appliquer une partie de son programme radical. Le chancelier Friedrich Merz en sort fragilisé, tandis qu'à Mag…",
-      "link": "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
-      "published": "Il y a 6 h"
+      "title": "Liban : l'État peut-il tenir tête au Hezbollah ?",
+      "summary": "La tension reste forte au Liban. Des partisans du Hezbollah bloquent plusieurs axes routiers, notamment l’accès à l’aéroport de Beyrouth. L’armée a rouvert certaines routes. Ce bras de fer avec le gouvernement intervient après le renvoi en …",
+      "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261209-liban-l-%C3%A9tat-peut-il-tenir-t%C3%AAte-au-hezbollah",
+      "published": "Il y a 38 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Législatives au Cameroun : Maurice Kamto sera candidat à Yaoundé",
-      "summary": "Au Cameroun, Maurice Kamto, l’ancien président du Mouvement pour la renaissance du Cameroun sera candidat à l’élection législatives du 7 février 2027. Son parti avait boycotté les élections législatives et municipales de 2020, ce qui l’avai…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261208-l%C3%A9gislatives-au-cameroun-maurice-kamto-sera-candidat-%C3%A0-yaound%C3%A9",
-      "published": "Il y a 6 h"
+      "title": "Liban : quelle issue au bras de fer \"existentiel\" entre le Hezbollah et le gouvernement ?",
+      "summary": "La décision du pouvoir libanais de renvoyer devant la Cour de justice 13 personnes soupçonnées d'avoir acheminé en contrebande des explosifs pour le compte du Hezbollah a provoqué une vague de contestation, marquée par des manifestations et…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261209-liban-quelle-issue-au-bras-de-fer-existentiel-entre-le-hezbollah-et-le-gouvernement",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "franceinfo-1",
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
-      "summary": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va déposer une motion de censu…",
-      "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
-      "summary": "Le candidat du parti d'extrême droite AfD, Ulrich Siegmund, a été élu à la tête du land de Saxe-Anhalt, mardi 8 décembre. Une victoire historique qui suscite autant d'inquiétude chez ses opposants que d'enthousiasme chez ses partisans.",
-      "link": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP",
-      "summary": "Pour la construction des six premiers EPR2, EDF s’apprête à signer un contrat avec un consortium inédit formé de Bouygues, Vinci, Eiffage, Fayat et NGE, tous réunis dans un groupement d’intérêt économique.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/08/les-nouveaux-reacteurs-nucleaires-d-edf-un-jackpot-a-plusieurs-milliards-d-euros-pour-cinq-geants-francais-du-btp_6819551_3234.html",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Marineland d’Antibes : un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du parc animalier, qui juge le projet « non viable »",
-      "summary": "Le San Paolo Dolphin Refuge, établi à 4 kilomètres au large de Tarente, dans les Pouilles, propose plusieurs bassins naturels et un laboratoire flottant. Le transfert des dauphins, initialement prévu dans un parc espagnol à Valence, est tou…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
-      "published": "Il y a 11 h"
+      "title": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
+      "summary": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
+      "link": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
-      "summary": "Faute de compromis à l'Assemblée, le Premier ministre a engagé ce mardi 8 décembre la responsabilité du gouvernement sur le budget de la Sécurité sociale pour 2027. Socialistes d'un côté, insoumis, écologistes et communistes de l'autre, ont…",
-      "link": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
-      "published": "Il y a 12 h"
+      "title": "Ukraine: Rubio accuse Zelensky d'être «ingrat» après ses propos visant l'engagement des États-Unis",
+      "summary": "Le chef de la diplomatie américaine Marco Rubio a qualifié mercredi d'« ingrates » de récentes déclarations du président ukrainien Volodymyr Zelensky, s'interrogeant sur l'engagement américain par rapport à l'Ukraine après qu'il n'a pas été…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-ukraine-rubio-accuse-zelensky-d-%C3%AAtre-ingrat-apr%C3%A8s-ses-propos-visant-l-engagement-des-%C3%A9tats-unis",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Une étude révèle la mécanique de la percée de David Lisnard sur les réseaux sociaux",
+      "summary": "Après les différentes polémiques autour du candidat à la présidentielle sur l'éventuelle utilisation massive de bots ou une possible ingérence étrangère, l'agence d'analyse Agoratlas publie une étude sur le \"buzz Lisnard\" et l'organisation …",
+      "link": "https://www.franceinfo.fr/elections/presidentielle/la-candidature-de-david-lisnard-n-est-pas-particulierement-poussee-par-de-faux-comptes-sur-les-reseaux-sociaux-selon-une-etude_8322144.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
+      "summary": "Concernant les rénovations globales, l’enveloppe de subventions pour les maisons individuelles (872 millions d’euros) est presque réduite de moitié et ne pourra aider que 31 130 foyers modestes à rénover leur logement.",
+      "link": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
+      "summary": "Un consortium de médias, dont « Le Monde », a analysé des dizaines de milliers de publicités douteuses pour des produits miracles qui renvoient vers l’écosystème de Kilo.",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le coût des catastrophes naturelles en France estimé à 7,3 milliards d’euros en 2026, un « record » selon le ministre de l’économie",
+      "summary": "La sécheresse représenterait à elle seule 6 milliards d’euros, a précisé Roland Lescure, du fait du phénomène dévastateur de retrait-gonflement des argiles (RGA), qui fragilise les maisons.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/09/le-cout-des-catastrophes-naturelles-en-france-estime-a-7-3-milliards-d-euros-en-2026-un-record-selon-le-ministre-de-l-economie_6819812_3244.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Wesam Hamada, la mère de Hind Rajab: «Je ne veux pas qu’une autre mère éprouve la même chose que moi»",
+      "summary": "La mère de Hind Rajab, 5 ans, tuée par l’armée israélienne en 2024 dans la bande de Gaza était de passage à Paris cette semaine. Wesam Hamada fait partie des lauréats du Prix des « Ambassadeurs de la Conscience » décerné par l’organisation …",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261209-la-m%C3%A8re-de-hind-rajab-r%C3%A9compens%C3%A9e-par-amnesty-je-ne-veux-pas-qu-une-autre-m%C3%A8re-%C3%A9prouve-la-m%C3%AAme-chose-que-moi",
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Présidentielle 2027 : La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d’euros",
-      "summary": "En vue de l’élection présidentielle de 2027, le mouvement de Jean-Luc Mélenchon publie ce mardi son plan d’investissement pour réparer les écosystèmes détruits ou dégradés. À contre-pied de la feuille de route présentée par le gouvernement …",
-      "link": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
-      "published": "Il y a 12 h"
+      "title": "IA partout, écologie nulle part : l’impact environnemental des data centers, angle mort des candidats à la présidentielle",
+      "summary": "La plupart des candidat·es à la fonction suprême accordent une place importante à l’intelligence artificielle dans leurs programmes pour 2027, mais en minimisant presque systématiquement les conséquences environnementales de l’essor de cett…",
+      "link": "https://vert.eco/chaleurs-actuelles/ia-partout-ecologie-nulle-part-limpact-environnemental-des-data-centers-angle-mort-des-candidats-a-la-presidentielle/",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« La tourbe offre un exemple de non-transition écologique »",
+      "summary": "Cette matière organique, qu’on imagine obsolète, voit ses usages se reconfigurer. Dans sa chronique au « Monde », Jean-Baptiste Fressoz rappelle pourtant que, du fait de son exploitation, elle est aujourd’hui fortement émettrice nette de di…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/09/la-tourbe-offre-un-exemple-de-non-transition-ecologique_6819804_3232.html",
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Nucléaire : Emmanuel Macron lance le nouveau programme et désigne les sites de huit EPR2 supplémentaires",
-      "summary": "Après avoir reçu le feu vert de Bruxelles, Emmanuel Macron a donné le coup d'envoi de la construction de six réacteurs EPR2 et désigné les sites de huit unités supplémentaires. Si la plupart des candidats à la présidentielle soutiennent l'a…",
-      "link": "https://www.rfi.fr/fr/environnement/20261208-nucl%C3%A9aire-emmanuel-macron-lance-le-nouveau-programme-et-d%C3%A9signe-les-sites-de-huit-epr2-suppl%C3%A9mentaires",
-      "published": "Il y a 12 h"
+      "title": "Israël: Gadi Eisenkot scelle un accord de dernière minute avec Judaïsme unifié de la Torah",
+      "summary": "C’est la guerre des nerfs en Israël. Sur le fil, Gadi Eisenkot a réussi à signer un accord de coalition avec les ultra-orthodoxes du Judaïsme unifié de la Torah, un accord qui renforce le peut-être futur Premier ministre. Le vote de confian…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261209-isra%C3%ABl-gadi-eisenkot-scelle-un-accord-de-derni%C3%A8re-minute-avec-juda%C3%AFsme-unifi%C3%A9-de-la-torah",
+      "published": "Il y a 5 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Serge Zaka, agroclimatologue menacé de mort : «Je suis juste une personne qui parle de tomates et de cornichons»",
-      "summary": "Sous protection policière depuis un an, le scientifique subit de nouvelles menaces de mort depuis la publication d’un communiqué de la Coordination rurale. Le syndicat agricole, dont certains membres sont proches de l’extrême droite, dénonç…",
-      "link": "https://vert.eco/chaleurs-actuelles/serge-zaka-agroclimatologue-menace-de-mort-je-suis-juste-une-personne-qui-parle-de-tomates-et-de-cornichons/",
-      "published": "Il y a 18 h"
+      "title": "Sécheresse : l’état des nappes souterraines en France, mois par mois",
+      "summary": "Chaque mois, le Bureau des ressources géologiques et minières (BRGM) dresse le bilan de l’état des nappes d’eau souterraines de l’Hexagone. Découvrez si votre région est en proie à la sécheresse grâce à notre carte interactive.",
+      "link": "https://vert.eco/climat/secheresse-letat-des-nappes-souterraines-en-france-mois-par-mois/",
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Qu’avons-nous fait de votre argent ? Vert présente son bilan pour 2026",
-      "summary": "Nous vous révélons en exclusivité les coulisses financières de votre média dans un exercice de transparence totale. Vous le verrez peu ailleurs mais cela nous paraît absolument indispensable que vous sachiez comment nous utilisons l’argent …",
-      "link": "https://vert.eco/vert-vous-parle/quavons-nous-fait-de-votre-argent-vert-presente-son-bilan-pour-2026/",
-      "published": "Il y a 18 h"
+      "title": "«Trop chaud ! Le combat des Aînées pour le climat» : le docu qui retrace la bataille judiciaire historique de retraitées suisses",
+      "summary": "Dans son documentaire, en salles ce mercredi, le réalisateur Benjamin Weiss raconte le long parcours judiciaire de retraitées suisses qui ont attaqué leur gouvernement pour «inaction climatique». Un récit inspirant.",
+      "link": "https://vert.eco/culture/trop-chaud-le-combat-des-ainees-pour-le-climat-le-docu-qui-retrace-la-bataille-judiciaire-historique-de-retraitees-suisses/",
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Immersion à la prison de Bois-d’Arcy avec des détenus qui reconditionnent les jouets de Noël : «On leur fait confiance»",
-      "summary": "Alors que 100 000 tonnes de jouets finissent à la poubelle chaque année en France, l’entreprise Yoti mise sur leur reconditionnement… en prison. Vert s’est glissé dans l’un de ces ateliers, dans un centre pénitentiaire d’Île-de-France.",
-      "link": "https://vert.eco/label-vert/immersion-a-la-prison-de-bois-darcy-avec-des-detenus-qui-reconditionnent-les-jouets-de-noel-on-leur-fait-confiance/",
-      "published": "Il y a 19 h"
+      "title": "Notre sélection des cadeaux de l’empire Bolloré à ne pas mettre sous le sapin",
+      "summary": "Faire des cadeaux de Noël, oui ; mais si possible sans verser un centime au milliardaire d’extrême droite. Parce que son empire s’étend bien au-delà de quelques médias réactionnaires, Vert vous aide à y voir plus clair.",
+      "link": "https://vert.eco/chaleurs-actuelles/notre-selection-des-cadeaux-de-lempire-bollore-a-ne-pas-mettre-sous-le-sapin/",
+      "published": "Il y a 10 h"
     },
     {
       "id": "bonpote-0",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
-      "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
-      "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
-      "published": "Il y a 21 h"
+      "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
+      "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
+      "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
+      "published": "Il y a 12 h"
     },
     {
       "id": "bonpote-1",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
-      "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
-      "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
-      "published": "Il y a 5 j"
+      "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
+      "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
+      "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-2",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
-      "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
-      "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
+      "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
+      "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
+      "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
       "published": "Il y a 6 j"
     },
     {
@@ -236,9 +236,9 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "David Lisnard : du racisme à l’anti-science, il se passe toujours quelque chose",
-      "summary": "Vous connaissiez peut-être David Lisnard pour sa gestion étrange du Covid à Cannes où il est maire depuis 2014 – il avait fait pulvériser de l’eau de Javel dans les rues, contre l’avis des autorités sanitaires – ou encore pour sa propositio…",
-      "link": "https://bonpote.com/david-lisnard-du-racisme-a-lanti-science-il-se-passe-toujours-quelque-chose/",
+      "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
+      "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
+      "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
       "published": "Il y a 7 j"
     }
   ]
