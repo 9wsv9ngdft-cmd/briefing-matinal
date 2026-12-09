@@ -49,6 +49,7 @@ jobs:
           NETATMO_CLIENT_ID: ${{ secrets.NETATMO_CLIENT_ID }}
           NETATMO_CLIENT_SECRET: ${{ secrets.NETATMO_CLIENT_SECRET }}
           NETATMO_REFRESH_TOKEN: ${{ secrets.NETATMO_REFRESH_TOKEN }}
+          NETATMO_REF_STATION: ${{ secrets.NETATMO_REF_STATION }}
           NETATMO_NEW_REFRESH_FILE: ${{ runner.temp }}/netatmo_refresh_token
         run: python3 scripts/update_netatmo.py
 

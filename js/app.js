@@ -333,11 +333,7 @@
     const slider = document.getElementById("radar-radius");
     slider.value = String(Math.max(0, RADAR_STEPS.indexOf(radius)));
 
-    // Projection simple autour du centre : x vers l'est, y vers le nord, en km
-    const lat0 = n.center ? n.center.lat : config.lat;
-    const lon0 = n.center ? n.center.lon : config.lon;
-    const kx = 111.32 * Math.cos((lat0 * Math.PI) / 180);
-    const ky = 110.57;
+    // Positions relatives au centre fournies par l'Action : x vers l'est, y vers le nord, en km
     const size = 240;
     const c = size / 2;
     const view = radius * 1.35; // le cercle occupe ~75 % du radar
@@ -353,13 +349,13 @@
 
     const dots = list
       .map((s) => {
-        const x = c + (s.lon - lon0) * kx * scale;
-        const y = c - (s.lat - lat0) * ky * scale;
+        const x = c + s.x * scale;
+        const y = c - s.y * scale;
         if (Math.hypot(x - c, y - c) > c - 2) return "";
         const inside = s.d <= radius;
         const label = `${String(s.t).replace(".", ",")}° à ${formatKm(Math.round(s.d * 100) / 100)}`;
         return inside
-          ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${s.ref ? 6 : 5}" fill="${colorFor(s.t)}" stroke="${s.ref ? "var(--text-main)" : "white"}" stroke-width="${s.ref ? 2 : 1}"><title>${label}</title></circle>`
+          ? `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="${colorFor(s.t)}" stroke="white" stroke-width="1"><title>${label}</title></circle>`
           : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3" fill="var(--text-muted)" opacity="0.35"><title>${label}</title></circle>`;
       })
       .join("");

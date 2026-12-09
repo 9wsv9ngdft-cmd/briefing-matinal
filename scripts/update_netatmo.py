@@ -8,7 +8,10 @@ Variables d'environnement :
   NETATMO_CLIENT_ID, NETATMO_CLIENT_SECRET, NETATMO_REFRESH_TOKEN  (obligatoires)
   NETATMO_NEW_REFRESH_FILE  fichier (hors dépôt) où écrire le nouveau refresh token s'il a changé
   NETATMO_LAT, NETATMO_LON  centre de recherche par défaut (Issy-les-Moulineaux)
-  NETATMO_REF_STATION       station qui sert de point de repère pour centrer la zone
+  NETATMO_REF_STATION       station qui sert de point de repère pour centrer la zone (secret, facultatif)
+
+Confidentialité : le fichier produit est public (GitHub Pages). Il ne contient ni identifiant de station
+ni coordonnées GPS : seulement des positions relatives au centre, arrondies à 100 m.
 """
 
 import json
@@ -27,12 +30,12 @@ PUBLIC_URL = "https://api.netatmo.com/api/getpublicdata"
 
 DEFAULT_LAT = 48.8245
 DEFAULT_LON = 2.2734
-DEFAULT_REF_STATION = "xx:xx:xx:xx:xx:xx"
 
 MAX_RADIUS_KM = 3.0  # stations envoyées à la page (le rayon se règle dans le radar)
 DEFAULT_RADIUS_KM = 0.5  # rayon par défaut de la médiane
 RADII_KM = (0.5, 0.75, 1.0, 1.5, 2.0, 3.0)  # on élargit si trop peu de stations
 MIN_STATIONS = 3
+GRID_KM = 0.1  # positions publiées arrondies à 100 m
 MAX_AGE_S = 3600  # on ignore les mesures de plus d'une heure
 
 OUT_PATH = Path(__file__).resolve().parent.parent / "data" / "netatmo.json"
@@ -120,7 +123,7 @@ def build_payload(stations_raw: list[dict], center_lat: float, center_lon: float
     now = time.time()
     stations = [s for s in (extract_station(r, now) for r in stations_raw) if s]
 
-    ref = next((s for s in stations if s["id"] == ref_id), None)
+    ref = next((s for s in stations if ref_id and s["id"] == ref_id), None)
     if ref is None:
         ref_raw = next((r for r in stations_raw if r.get("_id") == ref_id), None)
         loc = ((ref_raw or {}).get("place") or {}).get("location") or []
@@ -128,7 +131,6 @@ def build_payload(stations_raw: list[dict], center_lat: float, center_lon: float
             center_lon, center_lat = loc
     else:
         center_lat, center_lon = ref["lat"], ref["lon"]
-    ref_found = ref is not None or any(r.get("_id") == ref_id for r in stations_raw)
 
     for s in stations:
         s["d"] = round(distance_km(center_lat, center_lon, s["lat"], s["lon"]), 3)
@@ -147,26 +149,29 @@ def build_payload(stations_raw: list[dict], center_lat: float, center_lon: float
     return {
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
         "source": "Netatmo (stations publiques)",
-        "center": {"lat": round(center_lat, 4), "lon": round(center_lon, 4), "ref_station_found": ref_found},
         "radius_km": radius,
         "stations": len(near),
         "temperature": {"median": median_or_none(temps), "min": min(temps), "max": max(temps)},
         "humidity": median_or_none([s["humidity"] for s in near if "humidity" in s]),
         "rain_60min": median_or_none([s["rain_60min"] for s in near if "rain_60min" in s]),
-        # Toutes les stations jusqu'à 3 km, pour le radar (sans leur identifiant)
+        # Stations jusqu'à 3 km pour le radar : position relative au centre (x vers l'est, y vers le nord,
+        # en km, arrondie à 100 m), sans identifiant ni coordonnées GPS
         "max_radius_km": MAX_RADIUS_KM,
-        "station_list": [
-            {
-                "lat": round(s["lat"], 4),
-                "lon": round(s["lon"], 4),
-                "d": s["d"],
-                "t": s["temperature"],
-                **({"h": s["humidity"]} if "humidity" in s else {}),
-                **({"ref": True} if s["id"] == ref_id else {}),
-            }
-            for s in in_range
-        ],
+        "station_list": [relative(s, center_lat, center_lon) for s in in_range],
     }
+
+
+def snap(v: float) -> float:
+    return round(round(v / GRID_KM) * GRID_KM, 1)
+
+
+def relative(s: dict, lat0: float, lon0: float) -> dict:
+    x = (s["lon"] - lon0) * 111.32 * math.cos(math.radians(lat0))
+    y = (s["lat"] - lat0) * 110.57
+    out = {"x": snap(x), "y": snap(y), "d": round(round(s["d"] / 0.05) * 0.05, 2), "t": s["temperature"]}
+    if "humidity" in s:
+        out["h"] = s["humidity"]
+    return out
 
 
 def main() -> int:
@@ -179,7 +184,7 @@ def main() -> int:
 
     lat = float(os.environ.get("NETATMO_LAT") or DEFAULT_LAT)
     lon = float(os.environ.get("NETATMO_LON") or DEFAULT_LON)
-    ref_id = (os.environ.get("NETATMO_REF_STATION") or DEFAULT_REF_STATION).lower()
+    ref_id = os.environ.get("NETATMO_REF_STATION", "").strip().lower()
 
     try:
         access_token, new_refresh = refresh_access_token(client_id, client_secret, refresh_token)

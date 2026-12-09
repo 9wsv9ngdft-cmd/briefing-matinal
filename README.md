@@ -50,7 +50,7 @@ Puis ouvrez `http://localhost:8080` dans Safari. Le serveur local récupère dir
 
 ## Température du quartier (Netatmo)
 
-Le briefing affiche la **médiane des stations Netatmo voisines** (stations publiques des particuliers, autour de la station `xx:xx:xx:xx:xx:xx`). La carte **Radar du quartier** montre ces stations sur une mini-carte. Son curseur règle le rayon de la médiane, de 200 m à 3 km (500 m par défaut), et le choix est mémorisé. Si ces données manquent ou datent de plus de 3 h, il reprend la température Open-Meteo.
+Le briefing affiche la **médiane des stations Netatmo voisines** (stations publiques des particuliers, autour d'une station de référence). La carte **Radar du quartier** montre ces stations sur une mini-carte. Son curseur règle le rayon de la médiane, de 200 m à 3 km (500 m par défaut), et le choix est mémorisé. Si ces données manquent ou datent de plus de 3 h, il reprend la température Open-Meteo.
 
 La GitHub Action calcule ces données toutes les 30 min le matin, puis toutes les 2 h, et les écrit dans `data/netatmo.json`. Il faut d'abord la configurer une fois :
 
@@ -62,6 +62,9 @@ La GitHub Action calcule ces données toutes les 30 min le matin, puis toutes le
    - `NETATMO_CLIENT_SECRET`
    - `NETATMO_REFRESH_TOKEN`
    - `GH_PAT` (le jeton GitHub de l'étape 3)
+   - `NETATMO_REF_STATION` (facultatif) : l'identifiant de la station qui sert de centre, au format `70:ee:50:xx:xx:xx`. Il est rangé en secret pour ne pas apparaître dans ce dépôt public. Sans lui, le centre est celui d'Issy-les-Moulineaux.
+
+Confidentialité : `data/netatmo.json` est public, mais il ne contient ni identifiant de station ni coordonnées GPS. Il ne donne que des positions relatives au centre, arrondies à 100 m.
 5. Lance l'Action à la main (**Actions → Mettre à jour les données du briefing → Run workflow**) pour vérifier.
 
 Sans ces secrets, l'étape Netatmo est simplement ignorée.
