@@ -14,3 +14,5 @@
 - **Quoi** : un bouton « 📺 franceinfo en direct » dans le briefing.
 - **Piste simple** : un lien vers le direct sur francetvinfo.fr (« Direct TV »). Sur iPhone, il pourra ouvrir l'appli franceinfo si elle est installée.
 - **Piste avancée** (à étudier) : lire le direct directement dans la page. C'est moins sûr, car le flux peut être protégé ou bloqué hors du site officiel.
+- **Choix de l'application** : quand on touche « Regarder franceinfo » (ou une autre chaîne ou un autre contenu ajouté plus tard), le briefing ne choisit pas lui-même. Il **demande quelle application ouvrir**, avec une petite liste comme l'appli franceinfo, l'appli france.tv ou le site dans Safari. On pourrait proposer « Se souvenir de mon choix », modifiable ensuite dans les réglages.
+- **À vérifier** : quelles applications iOS acceptent d'être ouvertes directement sur le direct, et par quel lien.
