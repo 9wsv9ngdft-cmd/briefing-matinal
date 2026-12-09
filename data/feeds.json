@@ -1,115 +1,155 @@
 {
-  "updated_at": "2026-12-08T19:25:18.987679Z",
+  "updated_at": "2026-12-09T05:25:01.185423Z",
   "items": [
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
-      "summary": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
-      "link": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Ce que l'on sait de la mort de Margaux Tinel, dont le petit ami gendarme a été remis en liberté à l'issue de sa garde à vue",
-      "summary": "La jeune femme de 25 ans a été tuée d'une balle dans le thorax, avec l'arme de service de son compagnon en août dernier, alors qu'elle lui avait annoncé qu'elle souhaitait le quitter. Ses parents ne croient pas à l'hypothèse d'un suicide, a…",
-      "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-mort-de-margaux-tinel-dont-le-petit-ami-gendarme-a-ete-remis-en-liberte-a-l-issue-de-sa-garde-a-vue_8319942.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "\"Une arme ou un cri de guerre\" : à Gaza, en Ukraine ou en France, comment l'eau s'est infiltrée dans les conflits",
+      "summary": "Les pays du monde entier sont réunis à Abou Dhabi, de mardi à jeudi, pour la conférence des Nations unies sur l'eau. L'enjeu est de taille, alors que le réchauffement climatique augmente le stress hydrique et, avec lui, le risque de conflit…",
+      "link": "https://www.franceinfo.fr/monde/onu/une-arme-ou-un-cri-de-guerre-a-gaza-en-ukraine-ou-en-france-comment-l-eau-s-est-infiltree-dans-les-conflits_8318337.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 17 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Vous faites une crise d'angoisse ?\" : la mort de Morgane malgré son appel au Samu soulève à nouveau la question de la prise en charge médicale des femmes",
+      "summary": "L'étudiante de 28 ans a succombé à une embolie pulmonaire, malgré son coup de fil au 15. Le parquet de Grenoble, qui a rouvert une enquête, a ordonné une expertise pour déterminer si la jeune femme aurait pu être sauvée par une prise en cha…",
+      "link": "https://www.franceinfo.fr/sante/vous-faites-une-crise-d-angoisse-la-mort-de-morgane-malgre-son-appel-au-samu-souleve-a-nouveau-la-question-de-la-prise-en-charge-medicale-des-femmes_8319720.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 19 min"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Marineland d’Antibes : un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du parc animalier, qui juge le projet « non viable »",
-      "summary": "Le San Paolo Dolphin Refuge, établi à 4 kilomètres au large de Tarente, dans les Pouilles, propose plusieurs bassins naturels et un laboratoire flottant. Le transfert des dauphins, initialement prévu dans un parc espagnol à Valence, est tou…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
-      "published": "Il y a 1 h"
+      "title": "Le chauffage au bois pollue aussi l’air à l’intérieur des logements",
+      "summary": "Une étude menée sur les équipements de chauffage au bois, publiée mercredi, montre qu’inserts et poêles à bûches émettent des particules fines à des niveaux parfois importants dans les habitations, et pas seulement à l’extérieur.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/09/le-chauffage-au-bois-pollue-aussi-l-air-a-l-interieur-des-logements_6819730_3244.html",
+      "published": "Il y a 24 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Côte d'Ivoire : à Abidjan, la vie brisée des déguerpis",
-      "summary": "À Abidjan, les \"déguerpis\", les habitants des quartiers démolis en juin 2026, sont encore bien souvent sans solution de relogement. N’ayant nulle part où aller, ils vivent dans les débris de leur ancien logement ou occupent des écoles, comm…",
-      "link": "https://www.france24.com/fr/afrique/20261208-c%C3%B4te-d-ivoire-%C3%A0-abidjan-la-vie-bris%C3%A9e-des-d%C3%A9guerpis",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Mort de Quentin Deranque : on vous explique la polémique visant le député LFI Raphaël Arnault, après la révélation de messages qui relancent les appels à sa démission",
-      "summary": "L'élu insoumis du Vaucluse estime qu'il n'est \"responsable de rien\" dans la mort du militant d'extrême droite à Lyon, en février 2026. Du centre à l'extrême droite, les appels à la démission se multiplient après plusieurs révélations sur se…",
-      "link": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-on-vous-explique-la-polemique-visant-le-depute-lfi-raphael-arnault-apres-la-revelation-de-messages-qui-relancent-les-appels-a-sa-demission_8320266.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "De fausses images illustrant les vraies frappes des Houthis à Riyad circulent sur les réseaux sociaux",
-      "summary": "Suite aux attaques commises par les Houthis à Riyad, en Arabie Saoudite, le 3 et 6 décembre, de fausses vidéos, parfois spectaculaires, ont circulé sur les réseaux sociaux et ont été reprises par des médias internationaux.",
-      "link": "https://www.france24.com/fr/moyen-orient/20261208-de-fausses-images-illustrant-les-vraies-frappes-des-houthis-%C3%A0-riyad-circulent-sur-les-r%C3%A9seaux-sociaux",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Syrie : en banlieue de Damas, des destructions encore trop présentes",
-      "summary": "Deux ans jour pour jour après la chute du régime de Bachar al-Assad, notre correspondante en Syrie, Dana Alboz, s’est rendue dans plusieurs quartiers de la banlieue de Damas. Ici, les habitants tentent de reconstruire leurs logements par le…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261208-syrie-en-banlieue-de-damas-des-destructions-encore-trop-pr%C3%A9sentes",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Israël : Eisenkot proche d'un accord avec les ultra-orthodoxes, malgré la grogne dans son camp",
-      "summary": "Alors qu'il se prépare à demander la confiance du Parlement israélien pour former un gouvernement minoritaire, Gadi Eisenkot a progressé mardi vers un accord de coalition avec un parti ultra-orthodoxe, alors que certains membres de son camp…",
-      "link": "https://www.france24.com/fr/moyen-orient/20261208-isra%C3%ABl-eisenkot-proche-accord-avec-ultra-orthodoxes-jut-malgr%C3%A9-grogne-dans-son-camp-netanyahu",
-      "published": "Il y a 1 h"
+      "title": "L'Afghanistan dit avoir lancé des frappes aériennes de représailles sur le Pakistan",
+      "summary": "Le ministère afghan de la Défense a annoncé mercredi avoir mené des frappes aériennes contre le Pakistan, \"en représailles au bombardement brutal de la province afghane de Nimroz\". L'attaque a ciblé un site lié aux services de renseignement…",
+      "link": "https://www.france24.com/fr/asie-pacifique/20261208-afghanistan-lance-frappes-aeriennes-sur-pakistan-defense-represailles-renseignements",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "La situation des nappes phréatiques toujours dégradée",
-      "summary": "Selon le bureau de recherches géologiques et minières, 60 % des points d’observation sont sous la normale. Des pluies excédentaires seront nécessaires tout l’hiver pour retrouver des niveaux proches de la normale, estime-t-il.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/08/la-situation-des-nappes-phreatiques-toujours-degradee_6819529_3244.html",
-      "published": "Il y a 2 h"
+      "title": "La banquise arctique à son plus bas niveau, selon un rapport américain",
+      "summary": "La contraction de la banquise, largement due au changement climatique, s’accompagne de terres inhabituellement vertes et d’une acidification des eaux plus rapide qu’ailleurs en raison de l’absorption de quantités croissantes de dioxyde de c…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/09/la-banquise-arctique-a-son-plus-bas-niveau-selon-un-rapport-americain_6819560_3244.html",
+      "published": "Il y a 5 h"
     },
     {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Neige et verglas : quatre départements du nord-est de la France seront placés en vigilance orange mercredi",
-      "summary": "L’événement commencera mercredi matin en Haute-Marne, en Meurthe-et-Moselle et en Haute-Saône, où 1 à 3 centimètres de neige sont possibles. Il pourrait en tomber jusqu’à 5 dans les Vosges, également concernées par la vigilance.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/08/neige-et-verglas-quatre-departements-du-nord-est-de-la-france-seront-places-en-vigilance-orange-mercredi_6819528_3244.html",
-      "published": "Il y a 2 h"
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Israël: deux rabbins nonagénaires tiennent la clé du futur gouvernement Eisenkot",
+      "summary": "Gadi Eisenkot accélère les négociations avec une partie des ultra-orthodoxes pour pouvoir soumettre rapidement un gouvernement au vote de la Knesset. Au cœur des tractations : l'exemption du service militaire pour les étudiants en religion.…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-deux-rabbins-nonag%C3%A9naires-tiennent-la-cl%C3%A9-du-futur-gouvernement-eisenkot",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Mariage : la fin du devoir conjugal ?",
+      "summary": "Le 26 novembre dernier, députés et sénateurs se sont accordés sur un texte de compromis en commission mixte paritaire sur le devoir conjugal. Ils doivent désormais définitivement voter le texte. L'examen à l'Assemblée nationale est prévu ce…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261208-mariage-la-fin-du-devoir-conjugal",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Moyen-Orient en direct : affrontements à Beyrouth, avant une grève générale du Hezbollah",
+      "summary": "Les partisans du Hezbollah sont appelés à faire une grève générale et à manifester mercredi à travers le Liban, après que le président libanais eut promis de poursuivre la procédure judiciaire concernant des explosifs saisis. Mardi soir, ce…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261208-moyen-orient-en-direct-colere-hezbollah-rue-liban-paralysie-greve-generale-arabie-saoudite-yemen-houthis-iran-israel",
+      "published": "Il y a 6 h"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
+      "title": "En Allemagne, l'extrême droite à la tête d'une région: ce que change l'élection en Saxe-Anhalt",
+      "summary": "L'élection d'Ulrich Siegmund à la tête de la Saxe-Anhalt, mardi 8 décembre, a provoqué un choc en Allemagne. L'AfD peut désormais appliquer une partie de son programme radical. Le chancelier Friedrich Merz en sort fragilisé, tandis qu'à Mag…",
+      "link": "https://www.rfi.fr/fr/europe/20261208-l-extr%C3%AAme-droite-aux-commandes-d-un-land-ce-que-change-l-%C3%A9lection-en-saxe-anhalt",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Législatives au Cameroun : Maurice Kamto sera candidat à Yaoundé",
+      "summary": "Au Cameroun, Maurice Kamto, l’ancien président du Mouvement pour la renaissance du Cameroun sera candidat à l’élection législatives du 7 février 2027. Son parti avait boycotté les élections législatives et municipales de 2020, ce qui l’avai…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261208-l%C3%A9gislatives-au-cameroun-maurice-kamto-sera-candidat-%C3%A0-yaound%C3%A9",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
+      "summary": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va déposer une motion de censu…",
+      "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"On avait dit 'plus jamais ça' et maintenant, ils sont là\" : en Allemagne, l'extrême droite accède au pouvoir en Saxe-Anhalt pour la première fois depuis 1945",
+      "summary": "Le candidat du parti d'extrême droite AfD, Ulrich Siegmund, a été élu à la tête du land de Saxe-Anhalt, mardi 8 décembre. Une victoire historique qui suscite autant d'inquiétude chez ses opposants que d'enthousiasme chez ses partisans.",
+      "link": "https://www.franceinfo.fr/monde/europe/allemagne/allemagne-l-extreme-droite-accede-au-pouvoir-en-saxe-anhalt-pour-la-premiere-fois-depuis-1945_8320689.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Les nouveaux réacteurs nucléaires d’EDF, un jackpot à plusieurs milliards d’euros pour cinq géants français du BTP",
+      "summary": "Pour la construction des six premiers EPR2, EDF s’apprête à signer un contrat avec un consortium inédit formé de Bouygues, Vinci, Eiffage, Fayat et NGE, tous réunis dans un groupement d’intérêt économique.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/08/les-nouveaux-reacteurs-nucleaires-d-edf-un-jackpot-a-plusieurs-milliards-d-euros-pour-cinq-geants-francais-du-btp_6819551_3234.html",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Marineland d’Antibes : un sanctuaire italien se dit prêt à accueillir les quatre derniers dauphins du parc animalier, qui juge le projet « non viable »",
+      "summary": "Le San Paolo Dolphin Refuge, établi à 4 kilomètres au large de Tarente, dans les Pouilles, propose plusieurs bassins naturels et un laboratoire flottant. Le transfert des dauphins, initialement prévu dans un parc espagnol à Valence, est tou…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/08/un-sanctuaire-italien-se-dit-pret-a-accueillir-les-quatre-derniers-dauphins-du-marineland-d-antibes-qui-juge-le-projet-non-viable_6819532_3244.html",
+      "published": "Il y a 11 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
       "title": "Budget de la Sécu : Sébastien Lecornu dégaine le 49.3, la gauche dépose deux motions de censure",
       "summary": "Faute de compromis à l'Assemblée, le Premier ministre a engagé ce mardi 8 décembre la responsabilité du gouvernement sur le budget de la Sécurité sociale pour 2027. Socialistes d'un côté, insoumis, écologistes et communistes de l'autre, ont…",
       "link": "https://www.rfi.fr/fr/france/20261208-budget-de-la-s%C3%A9cu-s%C3%A9bastien-lecornu-d%C3%A9gaine-le-49-3-la-gauche-d%C3%A9pose-deux-motions-de-censure",
-      "published": "Il y a 2 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-0",
@@ -119,57 +159,17 @@
       "title": "Présidentielle 2027 : La France insoumise dévoile son plan de restauration de la nature, à hauteur de 10 milliards d’euros",
       "summary": "En vue de l’élection présidentielle de 2027, le mouvement de Jean-Luc Mélenchon publie ce mardi son plan d’investissement pour réparer les écosystèmes détruits ou dégradés. À contre-pied de la feuille de route présentée par le gouvernement …",
       "link": "https://vert.eco/biodiversite/presidentielle-2027-la-france-insoumise-devoile-son-plan-de-restauration-de-la-nature-a-hauteur-de-10-milliards-deuros/",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Nucléaire : Emmanuel Macron lance le nouveau programme et désigne les sites de huit EPR2 supplémentaires",
-      "summary": "Après avoir reçu le feu vert de Bruxelles, Emmanuel Macron a donné le coup d'envoi de la construction de six réacteurs EPR2 et désigné les sites de huit unités supplémentaires. Si la plupart des candidats à la présidentielle soutiennent l'a…",
-      "link": "https://www.rfi.fr/fr/environnement/20261208-nucl%C3%A9aire-emmanuel-macron-lance-le-nouveau-programme-et-d%C3%A9signe-les-sites-de-huit-epr2-suppl%C3%A9mentaires",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Comment Sébastien Lecornu espère échapper à la censure sur le budget grâce à la mansuétude du RN",
-      "summary": "Alors que le Premier ministre déclenche le 49.3 pour faire adopter le budget de la Sécurité sociale, le contexte de la campagne présidentielle pousse le Rassemblement national à l'épargner. Le PS, de son côté, va déposer une motion de censu…",
-      "link": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
-      "summary": "Le président de la République a demandé à EDF de lancer la construction de huit réacteurs EPR2, en plus des six déjà prévus. Les quatre sites retenus sont ceux de Chinon (Indre-et-Loire), Nogent-sur-Seine (Aube), Le Blayais (Gironde) et Cre…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
-      "published": "Il y a 5 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Israël: Gadi Eisenkot confronté à des divisions dans son camp avant le vote de confiance",
-      "summary": "Toujours pas de date fixée pour le vote de confiance des députés israéliens. Gadi Eisenkot, qui pourrait devenir le prochain Premier ministre, a jusqu’au lundi 14 décembre pour solliciter la confiance du Parlement. Alors que les discussions…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261208-isra%C3%ABl-gadi-eisenkot-confront%C3%A9-%C3%A0-des-divisions-dans-son-camp-avant-le-vote-de-confiance",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Allemagne: l'extrême droite prend la tête de la région de Saxe-Anhalt, une première depuis 1945",
-      "summary": "Ulrich Siegmund, tête ​de liste du parti d'extrême droite Alternative pour ​l'Allemagne (AfD), est parvenu à obtenir la majorité absolue lors du second tour de scrutin au ​Parlement ‌de Saxe-Anhalt pour devenir ministre-président ⁠de ce lan…",
-      "link": "https://www.rfi.fr/fr/europe/20261208-allemagne-l-extr%C3%AAme-droite-prend-la-t%C3%AAte-de-la-r%C3%A9gion-de-saxe-anhalt-une-premi%C3%A8re-depuis-1945",
-      "published": "Il y a 7 h"
+      "title": "Nucléaire : Emmanuel Macron lance le nouveau programme et désigne les sites de huit EPR2 supplémentaires",
+      "summary": "Après avoir reçu le feu vert de Bruxelles, Emmanuel Macron a donné le coup d'envoi de la construction de six réacteurs EPR2 et désigné les sites de huit unités supplémentaires. Si la plupart des candidats à la présidentielle soutiennent l'a…",
+      "link": "https://www.rfi.fr/fr/environnement/20261208-nucl%C3%A9aire-emmanuel-macron-lance-le-nouveau-programme-et-d%C3%A9signe-les-sites-de-huit-epr2-suppl%C3%A9mentaires",
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-1",
@@ -179,7 +179,7 @@
       "title": "Serge Zaka, agroclimatologue menacé de mort : «Je suis juste une personne qui parle de tomates et de cornichons»",
       "summary": "Sous protection policière depuis un an, le scientifique subit de nouvelles menaces de mort depuis la publication d’un communiqué de la Coordination rurale. Le syndicat agricole, dont certains membres sont proches de l’extrême droite, dénonç…",
       "link": "https://vert.eco/chaleurs-actuelles/serge-zaka-agroclimatologue-menace-de-mort-je-suis-juste-une-personne-qui-parle-de-tomates-et-de-cornichons/",
-      "published": "Il y a 8 h"
+      "published": "Il y a 18 h"
     },
     {
       "id": "vert-2",
@@ -189,7 +189,7 @@
       "title": "Qu’avons-nous fait de votre argent ? Vert présente son bilan pour 2026",
       "summary": "Nous vous révélons en exclusivité les coulisses financières de votre média dans un exercice de transparence totale. Vous le verrez peu ailleurs mais cela nous paraît absolument indispensable que vous sachiez comment nous utilisons l’argent …",
       "link": "https://vert.eco/vert-vous-parle/quavons-nous-fait-de-votre-argent-vert-presente-son-bilan-pour-2026/",
-      "published": "Il y a 8 h"
+      "published": "Il y a 18 h"
     },
     {
       "id": "vert-3",
@@ -199,7 +199,7 @@
       "title": "Immersion à la prison de Bois-d’Arcy avec des détenus qui reconditionnent les jouets de Noël : «On leur fait confiance»",
       "summary": "Alors que 100 000 tonnes de jouets finissent à la poubelle chaque année en France, l’entreprise Yoti mise sur leur reconditionnement… en prison. Vert s’est glissé dans l’un de ces ateliers, dans un centre pénitentiaire d’Île-de-France.",
       "link": "https://vert.eco/label-vert/immersion-a-la-prison-de-bois-darcy-avec-des-detenus-qui-reconditionnent-les-jouets-de-noel-on-leur-fait-confiance/",
-      "published": "Il y a 9 h"
+      "published": "Il y a 19 h"
     },
     {
       "id": "bonpote-0",
@@ -209,7 +209,7 @@
       "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
       "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
       "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
-      "published": "Il y a 11 h"
+      "published": "Il y a 21 h"
     },
     {
       "id": "bonpote-1",
