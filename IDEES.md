@@ -1,6 +1,8 @@
-# Idées à ajouter (pas encore codées)
+# Idées
 
-## 1. Capteurs météo Netatmo du quartier
+> ✅ Les idées 1 et 2 sont codées depuis le 9 décembre 2026. La mise en place de Netatmo est décrite dans le README.
+
+## 1. Capteurs météo Netatmo du quartier ✅
 
 - **Quoi** : afficher la température (et éventuellement l'humidité, la pluie et le vent) mesurée par les stations Netatmo des particuliers autour d'Issy-les-Moulineaux. C'est plus local que la prévision Open-Meteo.
 - **Source** : API Netatmo, endpoint `GET https://api.netatmo.com/api/getpublicdata`, avec une zone GPS (`lat_ne`, `lon_ne`, `lat_sw`, `lon_sw`) et éventuellement `required_data=temperature`.
@@ -9,7 +11,7 @@
 - **Piste technique** : ne pas mettre le jeton dans la page, car elle est publique. Faire comme pour les flux RSS : la GitHub Action interroge Netatmo (jeton rangé dans les *Secrets* du dépôt) et écrit `data/netatmo.json`, que la page lit. L'affichage pourrait prendre la forme d'une pastille « 🌡️ Quartier ».
 - **À vérifier** : la taille de zone idéale, le nombre de stations disponibles, les limites d'appels et la rotation du refresh token.
 
-## 2. Lancer franceinfo TV (le direct)
+## 2. Lancer franceinfo TV (le direct) ✅
 
 - **Quoi** : un bouton « 📺 franceinfo en direct » dans le briefing.
 - **Piste simple** : un lien vers le direct sur francetvinfo.fr (« Direct TV »). Sur iPhone, il pourra ouvrir l'appli franceinfo si elle est installée.

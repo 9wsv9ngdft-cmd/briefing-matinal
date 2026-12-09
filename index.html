@@ -54,6 +54,7 @@
               <span class="weather-city" id="weather-city">Issy-les-Moulineaux</span>
             </div>
             <p class="weather-desc" id="weather-desc">Chargement de la météo…</p>
+            <p class="weather-source hidden" id="weather-source"></p>
           </div>
         </div>
         <div class="weather-advice">
@@ -177,6 +178,15 @@
         <div id="culture-content"></div>
       </article>
 
+      <!-- CARTE DIRECT TV -->
+      <article id="module-live" class="bento-card bento-wide">
+        <div class="card-head">
+          <h3>Direct TV</h3>
+          <span class="card-tag">Infos du matin</span>
+        </div>
+        <div id="live-list" class="live-list"></div>
+      </article>
+
       <!-- CARTE 4 : PODCASTS DU MATIN -->
       <article id="module-podcasts" class="bento-card bento-wide">
         <div class="card-head">
@@ -284,6 +294,14 @@
       </div>
 
       <div class="settings-group">
+        <h3>Direct TV</h3>
+        <p class="field-hint">Quand tu coches « Se souvenir de mon choix », le briefing ouvre directement cette appli la fois suivante.</p>
+        <div class="btn-row">
+          <button type="button" class="btn-secondary" id="btn-forget-live">Oublier mes choix d'appli</button>
+        </div>
+      </div>
+
+      <div class="settings-group">
         <h3>Sauvegarde &amp; Transfert</h3>
         <div class="btn-row">
           <button type="button" class="btn-secondary" id="btn-export-config">Exporter JSON</button>
@@ -296,6 +314,18 @@
       </div>
     </div>
   </aside>
+
+  <!-- CHOIX DE L'APPLICATION POUR UN DIRECT -->
+  <div id="live-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+  <div id="live-chooser" class="live-chooser hidden" role="dialog" aria-modal="true" aria-labelledby="live-chooser-title">
+    <h2 id="live-chooser-title">Regarder avec…</h2>
+    <div id="live-options" class="live-options"></div>
+    <label class="switch-row live-remember-row">
+      <span>Se souvenir de mon choix</span>
+      <input type="checkbox" id="live-remember" />
+    </label>
+    <button type="button" class="btn-secondary live-cancel" id="live-cancel">Annuler</button>
+  </div>
 
   <script src="./js/saints.js"></script>
   <script src="./js/culture-data.js"></script>

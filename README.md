@@ -45,3 +45,27 @@ python3 server_local.py
 ```
 
 Puis ouvrez `http://localhost:8080` dans Safari. Le serveur local récupère directement les flux RSS sans blocage CORS.
+
+---
+
+## Température du quartier (Netatmo)
+
+Le briefing affiche la **médiane des stations Netatmo voisines** (stations publiques des particuliers, dans un rayon de 1,5 km, élargi à 3 km si besoin, autour de la station `xx:xx:xx:xx:xx:xx`). Si ces données manquent ou datent de plus de 3 h, il reprend la température Open-Meteo.
+
+La GitHub Action calcule ces données toutes les 30 min le matin, puis toutes les 2 h, et les écrit dans `data/netatmo.json`. Il faut d'abord la configurer une fois :
+
+1. Sur [dev.netatmo.com](https://dev.netatmo.com/), connecte-toi avec ton compte Netatmo, puis **My apps → Create** pour créer une appli (le nom et la description sont libres).
+2. Dans la page de l'appli, note le **client ID** et le **client secret**. Avec le **Token generator**, coche le scope `read_station` et génère un jeton. Note le **refresh token**.
+3. Netatmo change de refresh token régulièrement, et l'Action doit pouvoir enregistrer le nouveau. Crée un [jeton GitHub « fine-grained »](https://github.com/settings/personal-access-tokens/new) limité au dépôt `briefing-matinal`, avec la permission **Secrets : Read and write**.
+4. Dans le dépôt, va dans **Settings → Secrets and variables → Actions → New repository secret** et ajoute :
+   - `NETATMO_CLIENT_ID`
+   - `NETATMO_CLIENT_SECRET`
+   - `NETATMO_REFRESH_TOKEN`
+   - `GH_PAT` (le jeton GitHub de l'étape 3)
+5. Lance l'Action à la main (**Actions → Mettre à jour les flux RSS et la météo du quartier → Run workflow**) pour vérifier.
+
+Sans ces secrets, l'étape Netatmo est simplement ignorée.
+
+## Direct TV
+
+La carte « Direct TV » permet de lancer franceinfo. La première fois, le briefing demande **quelle appli ouvrir** : l'appli ou le site franceinfo, france.tv ou YouTube. La case « Se souvenir de mon choix » évite que la question revienne, et **Réglages → Direct TV** permet d'oublier ce choix. Pour ajouter une autre chaîne, complète la liste `LIVE_CHANNELS` en haut de `js/app.js`.

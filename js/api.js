@@ -303,7 +303,35 @@ window.BriefingAPI = (() => {
     };
   }
 
+  // 8. Température du quartier : médiane des stations Netatmo voisines,
+  // calculée par la GitHub Action dans ./data/netatmo.json (null si absente ou trop ancienne)
+  async function getNeighborhoodTemp(maxAgeMinutes = 180) {
+    try {
+      const data = await fetchJson(`./data/netatmo.json?t=${Math.floor(Date.now() / 60000)}`, 5000);
+      const median = data?.temperature?.median;
+      const updated = data?.updated_at ? new Date(data.updated_at) : null;
+      if (typeof median !== "number" || !updated || isNaN(updated)) return null;
+      const ageMin = Math.round((Date.now() - updated.getTime()) / 60000);
+      if (ageMin > maxAgeMinutes) return null;
+      return {
+        temp: Math.round(median),
+        exact: median,
+        min: data.temperature.min,
+        max: data.temperature.max,
+        humidity: data.humidity,
+        rain60: data.rain_60min,
+        stations: data.stations,
+        radiusKm: data.radius_km,
+        center: data.center || null,
+        ageMin
+      };
+    } catch {
+      return null;
+    }
+  }
+
   return {
+    getNeighborhoodTemp,
     getWeather,
     getAirQuality,
     getSeineLevel,

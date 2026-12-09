@@ -1096,3 +1096,125 @@ html, body {
     font-size: 2.5rem;
   }
 }
+
+/* --- TEMPÉRATURE DU QUARTIER (NETATMO) --- */
+.weather-source {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  opacity: 0.9;
+}
+
+/* --- CARTE DIRECT TV --- */
+.live-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.live-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border-radius: 14px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--transition), border-color var(--transition);
+}
+
+.live-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.live-icon {
+  font-size: 1.5rem;
+}
+
+.live-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.live-text small {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.live-dot {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--alert);
+  white-space: nowrap;
+}
+
+/* Fenêtre « Regarder avec… » */
+.live-chooser {
+  position: fixed;
+  left: 50%;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(440px, 94vw);
+  padding: 1.1rem 1.1rem 1rem;
+  border-radius: 20px;
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+  color: var(--text-main);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+#live-backdrop {
+  z-index: 55;
+}
+
+.live-chooser h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.live-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.live-option {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 14px;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.live-option:hover,
+.live-option:focus-visible {
+  border-color: var(--accent);
+}
+
+.live-option small {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+
+.live-cancel {
+  align-self: stretch;
+}

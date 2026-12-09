@@ -12,7 +12,39 @@
     { id: "agenda", label: "Carte Agenda & Rappels" },
     { id: "history", label: "Carte « Ce jour-là »" },
     { id: "word", label: "Carte Mot rare / Énigme" },
-    { id: "podcasts", label: "Carte Podcasts du matin" }
+    { id: "podcasts", label: "Carte Podcasts du matin" },
+    { id: "live", label: "Carte Direct TV" },
+    { id: "netatmo", label: "Température du quartier (Netatmo)" }
+  ];
+
+  // Directs TV : chaque chaîne propose plusieurs façons de l'ouvrir.
+  // Le briefing demande laquelle utiliser (et peut s'en souvenir).
+  const LIVE_CHANNELS = [
+    {
+      id: "franceinfo",
+      label: "franceinfo",
+      icon: "📺",
+      options: [
+        {
+          id: "francetvinfo",
+          label: "Appli ou site franceinfo",
+          hint: "Ouvre l'appli franceinfo si elle est installée, sinon le site.",
+          url: "https://www.francetvinfo.fr/en-direct/tv.html"
+        },
+        {
+          id: "francetv",
+          label: "france.tv",
+          hint: "Ouvre l'appli france.tv si elle est installée, sinon le site.",
+          url: "https://www.france.tv/franceinfo/direct.html"
+        },
+        {
+          id: "youtube",
+          label: "YouTube",
+          hint: "Le direct franceinfo sur YouTube (appli YouTube si installée).",
+          url: "https://www.youtube.com/@franceinfo/live"
+        }
+      ]
+    }
   ];
 
   const ALL_SOURCES = [
@@ -34,6 +66,7 @@
     newsSpeed: 5000,
     lines: ["M12", "RER C", "T2", "Bus 123"],
     transportUrl: "",
+    liveApps: {},
     modules: {
       weather: true,
       transport: true,
@@ -44,7 +77,9 @@
       agenda: true,
       history: true,
       word: true,
-      podcasts: true
+      podcasts: true,
+      live: true,
+      netatmo: true
     },
     sources: {
       franceinfo: true,
@@ -65,6 +100,8 @@
   let config = loadConfig();
   let state = {
     weather: null,
+    netatmo: null,
+    liveChoice: null,
     air: null,
     seine: null,
     calendar: null,
@@ -97,7 +134,8 @@
         ...parsed,
         modules: { ...DEFAULT_CONFIG.modules, ...(parsed.modules || {}) },
         sources: { ...DEFAULT_CONFIG.sources, ...(parsed.sources || {}) },
-        sim: { ...DEFAULT_CONFIG.sim, ...(parsed.sim || {}) }
+        sim: { ...DEFAULT_CONFIG.sim, ...(parsed.sim || {}) },
+        liveApps: { ...(parsed.liveApps || {}) }
       };
     } catch {
       return structuredClone(DEFAULT_CONFIG);
@@ -185,8 +223,8 @@
 
   function renderWeather(w) {
     document.getElementById("weather-icon").textContent = w.icon;
-    document.getElementById("weather-temp").textContent = `${w.temp}°`;
     document.getElementById("weather-city").textContent = config.city;
+    renderLocalTemp();
     document.getElementById("weather-desc").textContent =
       `${w.label} · Ressenti ${w.feelsLike}° · Vent ${w.wind} km/h · UV max ${w.uvMax}`;
     document.getElementById("advice-outfit").textContent = computeOutfitAdvice(w);
@@ -206,6 +244,88 @@
       .join("");
 
     renderEphemeris(w.sunrise, w.sunset, w.sunriseDate, w.sunsetDate);
+  }
+
+  // Température affichée : médiane Netatmo du quartier si disponible, sinon Open-Meteo
+  function renderLocalTemp() {
+    const tempEl = document.getElementById("weather-temp");
+    const srcEl = document.getElementById("weather-source");
+    const n = config.modules.netatmo ? state.netatmo : null;
+    const w = state.weather;
+
+    if (n) {
+      tempEl.textContent = `${n.temp}°`;
+      const ageLabel = n.ageMin < 60 ? `il y a ${Math.max(1, n.ageMin)} min` : `il y a ${Math.round(n.ageMin / 60)} h`;
+      const fr = (v) => String(v).replace(".", ",");
+      const extras = [];
+      if (typeof n.humidity === "number") extras.push(`humidité ${Math.round(n.humidity)} %`);
+      if (typeof n.rain60 === "number" && n.rain60 > 0) extras.push(`pluie ${fr(n.rain60)} mm/h`);
+      const forecast = w ? ` · prévision ${w.temp}°` : "";
+      srcEl.textContent =
+        `🌡️ Quartier : médiane de ${n.stations} stations Netatmo (${fr(n.min)}° à ${fr(n.max)}°)` +
+        `${extras.length ? ", " + extras.join(", ") : ""}, ${ageLabel}${forecast}`;
+      srcEl.classList.remove("hidden");
+    } else if (w) {
+      tempEl.textContent = `${w.temp}°`;
+      srcEl.textContent = "🌡️ Température Open-Meteo (stations du quartier indisponibles)";
+      srcEl.classList.toggle("hidden", !config.modules.netatmo);
+    }
+  }
+
+  // --- DIRECT TV : CHOIX DE L'APPLICATION ---
+  function renderLiveCard() {
+    const el = document.getElementById("live-list");
+    if (!el) return;
+    el.innerHTML = LIVE_CHANNELS.map((ch) => {
+      const remembered = ch.options.find((o) => o.id === config.liveApps[ch.id]);
+      return `
+        <button type="button" class="live-btn" data-live="${ch.id}">
+          <span class="live-icon" aria-hidden="true">${ch.icon}</span>
+          <span class="live-text">
+            <strong>Regarder ${escapeHtml(ch.label)}</strong>
+            <small>${remembered ? `Avec ${escapeHtml(remembered.label)}` : "On te demandera quelle appli ouvrir"}</small>
+          </span>
+          <span class="live-dot" aria-hidden="true">● DIRECT</span>
+        </button>`;
+    }).join("");
+  }
+
+  function openLiveUrl(url) {
+    window.open(url, "_blank", "noopener");
+  }
+
+  function startLive(channelId) {
+    const ch = LIVE_CHANNELS.find((c) => c.id === channelId);
+    if (!ch) return;
+    const remembered = ch.options.find((o) => o.id === config.liveApps[ch.id]);
+    if (remembered) {
+      openLiveUrl(remembered.url);
+      return;
+    }
+    openLiveChooser(ch);
+  }
+
+  function openLiveChooser(ch) {
+    state.liveChoice = ch.id;
+    document.getElementById("live-chooser-title").textContent = `Regarder ${ch.label} avec…`;
+    document.getElementById("live-remember").checked = false;
+    document.getElementById("live-options").innerHTML = ch.options
+      .map(
+        (o) => `
+        <button type="button" class="live-option" data-live-option="${o.id}">
+          <strong>${escapeHtml(o.label)}</strong>
+          <small>${escapeHtml(o.hint)}</small>
+        </button>`
+      )
+      .join("");
+    document.getElementById("live-chooser").classList.remove("hidden");
+    document.getElementById("live-backdrop").classList.remove("hidden");
+  }
+
+  function closeLiveChooser() {
+    state.liveChoice = null;
+    document.getElementById("live-chooser").classList.add("hidden");
+    document.getElementById("live-backdrop").classList.add("hidden");
   }
 
   // --- ALERTES DYNAMIQUES ---
@@ -719,6 +839,8 @@
     toggleEl("module-history", config.modules.history);
     toggleEl("module-word", config.modules.word);
     toggleEl("module-podcasts", config.modules.podcasts);
+    toggleEl("module-live", config.modules.live);
+    renderLocalTemp();
 
     document.querySelectorAll(".theme-chip").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.themeChoice === config.theme);
@@ -755,6 +877,10 @@
     document.getElementById("sim-weather").checked = config.sim.weather;
     document.getElementById("sim-seine").checked = config.sim.seine;
     document.getElementById("sim-transport").checked = config.sim.transport;
+    const forgetBtn = document.getElementById("btn-forget-live");
+    const hasChoices = Object.keys(config.liveApps || {}).length > 0;
+    forgetBtn.textContent = hasChoices ? "Oublier mes choix d'appli" : "Aucun choix enregistré";
+    forgetBtn.disabled = !hasChoices;
   }
 
   function openSettings(open) {
@@ -769,6 +895,13 @@
     renderEphemeris();
 
     const tasks = [
+      BriefingAPI.getNeighborhoodTemp()
+        .then((n) => {
+          // On ignore la mesure si la ville réglée est loin de la zone Netatmo (plus de 5 km)
+          state.netatmo = n && (!n.center || distanceKm(config.lat, config.lon, n.center.lat, n.center.lon) <= 5) ? n : null;
+          renderLocalTemp();
+        }),
+
       BriefingAPI.getWeather(config.lat, config.lon)
         .then((w) => {
           state.weather = w;
@@ -836,6 +969,14 @@
     const nowStr = new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", minute: "2-digit" }).format(new Date());
     document.getElementById("last-sync").textContent = `Mis à jour à ${nowStr}`;
     btn.classList.remove("spinning");
+  }
+
+  function distanceKm(lat1, lon1, lat2, lon2) {
+    const rad = (d) => (d * Math.PI) / 180;
+    const a =
+      Math.sin(rad(lat2 - lat1) / 2) ** 2 +
+      Math.cos(rad(lat1)) * Math.cos(rad(lat2)) * Math.sin(rad(lon2 - lon1) / 2) ** 2;
+    return 2 * 6371 * Math.asin(Math.sqrt(a));
   }
 
   function escapeHtml(str) {
@@ -972,6 +1113,34 @@
       renderCultureCard();
     });
 
+    // Direct TV
+    document.getElementById("live-list").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-live]");
+      if (btn) startLive(btn.dataset.live);
+    });
+    document.getElementById("live-options").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-live-option]");
+      if (!btn || !state.liveChoice) return;
+      const ch = LIVE_CHANNELS.find((c) => c.id === state.liveChoice);
+      const opt = ch && ch.options.find((o) => o.id === btn.dataset.liveOption);
+      if (!opt) return;
+      if (document.getElementById("live-remember").checked) {
+        config.liveApps[ch.id] = opt.id;
+        saveConfig();
+        renderLiveCard();
+      }
+      closeLiveChooser();
+      openLiveUrl(opt.url);
+    });
+    document.getElementById("live-cancel").addEventListener("click", closeLiveChooser);
+    document.getElementById("live-backdrop").addEventListener("click", closeLiveChooser);
+    document.getElementById("btn-forget-live").addEventListener("click", () => {
+      config.liveApps = {};
+      saveConfig();
+      renderLiveCard();
+      document.getElementById("btn-forget-live").textContent = "C'est oublié ✓";
+    });
+
     // Réglages : thèmes
     document.getElementById("theme-picker").addEventListener("click", (e) => {
       const btn = e.target.closest(".theme-chip");
@@ -1068,9 +1237,11 @@
             ...parsed,
             modules: { ...DEFAULT_CONFIG.modules, ...(parsed.modules || {}) },
             sources: { ...DEFAULT_CONFIG.sources, ...(parsed.sources || {}) },
-            sim: { ...DEFAULT_CONFIG.sim, ...(parsed.sim || {}) }
+            sim: { ...DEFAULT_CONFIG.sim, ...(parsed.sim || {}) },
+            liveApps: { ...(parsed.liveApps || {}) }
           };
           saveConfig();
+          renderLiveCard();
           applyAppearanceAndModules();
           populateSettingsUI();
           syncAll();
@@ -1084,6 +1255,7 @@
     document.getElementById("btn-reset-config").addEventListener("click", () => {
       config = structuredClone(DEFAULT_CONFIG);
       saveConfig();
+      renderLiveCard();
       applyAppearanceAndModules();
       populateSettingsUI();
       syncAll();
@@ -1096,6 +1268,7 @@
     renderAgenda();
     renderCultureCard();
     renderPodcasts();
+    renderLiveCard();
     bindEvents();
     startNewsTicker();
     syncAll();
