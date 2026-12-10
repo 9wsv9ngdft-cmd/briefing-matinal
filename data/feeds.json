@@ -1,25 +1,45 @@
 {
-  "updated_at": "2026-12-10T19:13:22.361302Z",
+  "updated_at": "2026-12-10T20:42:16.363329Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "5 ans de guerre, quel cap pour Poutine ?",
-      "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
-      "published": "Il y a 17 min"
+      "title": "En direct : Gadi Eisenkot nouveau Premier ministre d'Israël avec 58 voix sur 120, Netanyahu évincé du pouvoir",
+      "summary": "",
+      "link": "https://www.france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
+      "published": "Il y a 26 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
+      "title": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
+      "summary": "À l’occasion de la disparition de Ginette Kolinka, rescapée de la Shoah, à l’âge de 101 ans, France 24 rediffuse cette vidéo réalisée en janvier 2025 par nos journalistes Stéphanie Trouillard et Claire Paccalin, qui avaient pu la rencontrer…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
+      "published": "Il y a 54 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "5 ans de guerre, quel cap pour Poutine ?",
+      "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
       "title": "5 ans de guerre, quel cap pour Poutine ?",
       "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
-      "published": "Il y a 18 min"
+      "published": "Il y a 1 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -29,37 +49,17 @@
       "title": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
       "summary": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeu…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
-      "published": "Il y a 24 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
-      "summary": "🇳🇬 Dangote Industries prévoit près de 68 milliards de dollars d’investissements en Afrique d’ici 2030. Jamais un tel investissement n'avait été annoncé pour le continent. Le groupe du milliardaire Aliko Dangote prépare un vaste plan d’expan…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-dangote-annonce-68-milliards-de-dollars-d-investissement-en-afrique-d-ici-2030",
-      "published": "Il y a 28 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
-      "summary": "La Commission Européenne a proposé d'interdire d'ici 12 ans l'élevage de poules pondeuses en cages. Un tiers des poules pondeuses sont toujours élevées en cage dans l'UE, avec des disparités importantes selon les pays. La Commission Europée…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
-      "published": "Il y a 40 min"
+      "published": "Il y a 1 h"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
-      "summary": "Sauf coup de théâtre, l'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, doit obtenir jeudi soir la confiance du Parlement et succéder à Benjamin Ne…",
+      "title": "Israël: Gadi Eisenkot est investi Premier ministre par la Knesset",
+      "summary": "L'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, a ​été investi jeudi par la Knesset à ​la ‌tête ⁠du 38e gouvernement israélien et a prêté serment…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -69,7 +69,7 @@
       "title": "La Chine découvre les nouveaux dilemmes de la décarbonation",
       "summary": "Grâce à une ambitieuse politique d’installation d’énergies renouvelables et au ralentissement de son économie, Pékin parvient à contenir ses émissions de gaz à effet de serre. Mais le premier émetteur de CO₂ de la planète ne crie pas victoi…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -79,7 +79,7 @@
       "title": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
       "summary": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme p…",
       "link": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-1",
@@ -89,7 +89,7 @@
       "title": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
       "summary": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
       "link": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-3",
@@ -99,27 +99,7 @@
       "title": "Gaza: cinq morts en lien avec les intempéries",
       "summary": "Les intempéries ont fait cinq morts jeudi 10 décembre à Gaza, dont un nouveau-né victime d'hypothermie et quatre autres personnes tuées dans des effondrements provoqués par de fortes pluies et des vents violents, ont annoncé le ministère de…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Présidentielle 2027 : Teddy Riner assure que sa \"priorité\" est \"de protéger la paix\" après les propos de Vladimir Poutine sur la guerre en Ukraine",
-      "summary": "Le champion olympique, candidat à la présidentielle, s'est exprimé sur X dans la foulée des déclarations du président russe lors de sa conférence de presse annuelle.",
-      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
-      "summary": "Le groupe de Marine Le Pen a déposé deux amendements au projet de loi de finances pour 2027 pour préserver l'abattement de 10% sur les pensions ou amoindrir les effets du plafonnement souhaité par le gouvernement.",
-      "link": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-2",
@@ -129,7 +109,7 @@
       "title": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
       "summary": "En recevant son prix jeudi à Oslo, la juriste sud-africaine Navi Pillay a critiqué les sanctions américaines et les mandats d'arrêt émis par la Russie contre des responsables de la Cour pénale internationale. Âgée de 85 ans, elle est récomp…",
       "link": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi",
-      "published": "Il y a 3 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -139,7 +119,7 @@
       "title": "Le pas de deux de la Coordination rurale : rester contestataire et peser dans les décisions",
       "summary": "En ouverture de son congrès, jeudi 10 décembre, le syndicat agricole a expliqué vouloir adopter une posture plus réformiste pour peser davantage dans les résolutions commerciales, politiques et environnementales qui encadrent le métier d’ag…",
       "link": "https://www.lemonde.fr/economie/article/2026/12/10/le-pas-de-deux-de-la-coordination-rurale-rester-contestataire-et-peser-dans-les-decisions_6820342_3234.html",
-      "published": "Il y a 3 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "vert-0",
@@ -149,7 +129,7 @@
       "title": "CNews, Relay, UGC… C’est quoi «Désarmer Bolloré», qui s’attaque aux entreprises du milliardaire d’extrême droite ?",
       "summary": "Cette semaine, la campagne citoyenne «Désarmer Bolloré» appelle à mener des actions partout en France pour empêcher l’industriel réactionnaire de peser sur la campagne présidentielle. Présentations.",
       "link": "https://vert.eco/rapports-de-force/cnews-relay-ugc-cest-quoi-desarmer-bollore-qui-sattaque-aux-entreprises-du-milliardaire-dextreme-droite/",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "vert-1",
@@ -159,7 +139,7 @@
       "title": "La population française de loups augmente fortement, à la surprise générale",
       "summary": "La population française de loups gris est estimée à environ 1 360 animaux au sortir de l’hiver 2025, selon les données dévoilées ce jeudi par l’Office français de la biodiversité. Un chiffre en nette hausse par rapport aux années précédente…",
       "link": "https://vert.eco/biodiversite/la-population-francaise-de-loups-augmente-fortement-a-la-surprise-generale/",
-      "published": "Il y a 8 h"
+      "published": "Il y a 9 h"
     },
     {
       "id": "bonpote-0",
@@ -169,7 +149,7 @@
       "title": "Pourquoi la France est un paradis fiscal",
       "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
       "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
-      "published": "Il y a 8 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "bonpote-1",
@@ -179,17 +159,7 @@
       "title": "L’écologie, angle mort de la santé high tech",
       "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
       "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires",
-      "summary": "Le maire de Cannes, en progression dans les sondages, va être interrogé sur son programme. Ses opposants espèrent que l'inspiration libérale de celui-ci apparaisse au grand jour et le rende moins populaire auprès des électeurs.",
-      "link": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 11 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-2",
@@ -199,17 +169,7 @@
       "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
       "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant des décennies. Vert a discuté avec celles et ceux qui vivent près de l’usine d’où le scandal…",
       "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
-      "published": "Il y a 14 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
-      "summary": "L'ancien chef d'état-major de 66 ans va se soumettre au vote de confiance de la Knesset jeudi. S'il l'obtient, il poussera officiellement Benyamin Nétanyahou vers la sortie.",
-      "link": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 14 h"
+      "published": "Il y a 15 h"
     },
     {
       "id": "vert-3",
@@ -240,6 +200,46 @@
       "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
       "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
       "published": "Il y a 2 j"
+    },
+    {
+      "id": "reporterre-0",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon",
+      "summary": "À l'aide d'un orchestre, des activistes ont bloqué le magasin Relay de la gare de Lyon à Paris, propriété et vitrine idéologique du milliardaire d'extrême droite Vincent Bolloré. Paris, reportage La musique de Star Wars résonne dans tout le…",
+      "link": "https://reporterre.net/Un-orchestre-anti-Bollore-bloque-le-Relay-de-la-gare-de-Lyon",
+      "published": "Récent"
+    },
+    {
+      "id": "reporterre-1",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "Expulsion d'Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l'écologie à leur paroxysme »",
+      "summary": "Un cap a été franchi avec l'arrestation et l'expulsion du chercheur suédois Andreas Malm : la liberté d'expression et académique, ainsi que la libre circulation des personnes européennes ont été bafouées, dénoncent dans cette tribune plus d…",
+      "link": "https://reporterre.net/Expulsion-d-Andreas-Malm-un-paroxysme-du-recul-des-libertes-fondamentales-et-de",
+      "published": "Récent"
+    },
+    {
+      "id": "reporterre-2",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "« Cette usine n'a plus rien à faire ici » : une pollution à la dioxine inquiète près de Lille",
+      "summary": "L'usine Refinal à Lomme, rattachée à Lille, est soupçonnée d'avoir provoqué une pollution à la dioxine après des contrôles. Si l'entreprise nie catégoriquement avoir pollué les environs, le soupçon demeure au sein de la mairie et de la popu…",
+      "link": "https://reporterre.net/On-avait-un-potager-on-l-a-retire-par-peur-de-la-contamination-une-pollution-a-la-dioxine",
+      "published": "Récent"
+    },
+    {
+      "id": "reporterre-3",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "Les émissions liées aux industries fossiles ont atteint un nouveau record en 2025",
+      "summary": "D'après une étude du groupe de réflexion InfluenceMap, publiée le 9 décembre, les émissions mondiales de carbone liées aux fossiles ont atteint un nouveau record en 2025. Au total, ces émissions, entraînées notamment par la combustion et la…",
+      "link": "https://reporterre.net/Les-emissions-liees-aux-industries-fossiles-ont-atteint-un-nouveau-record-en-2025",
+      "published": "Récent"
     }
   ]
 }
