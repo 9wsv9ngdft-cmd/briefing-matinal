@@ -1,54 +1,64 @@
 {
-  "updated_at": "2026-12-09T22:13:58.322046Z",
+  "updated_at": "2026-12-10T19:13:22.361302Z",
   "items": [
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Pour la première fois, Cuba va faire payer le ramassage des ordures",
-      "summary": "Un décret du gouvernement cubain, entré en vigueur mardi 8 décembre, oblige les habitants à payer pour le ramassage des ordures, l'eau, ou encore les services funéraires, pour la première fois depuis la révolution de 1959. Un symbole supplé…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-pour-la-premi%C3%A8re-fois-cuba-va-faire-payer-le-ramassage-des-ordures",
-      "published": "Il y a 39 min"
-    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "L'Afrique concentre à elle seule 94 % des cas et 95 % des décès mondiaux dus au paludisme",
-      "summary": "C'est un fléau qui continue de gagner du terrain. Selon le dernier rapport de l'Organisation mondiale de la santé, le paludisme a touché près de 287 millions de personnes dans le monde en 2025... 9 millions de cas en plus par rapport à 2024…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261209-l-afrique-concentre-%C3%A0-elle-seule-94-des-cas-et-95-des-d%C3%A9c%C3%A8s-mondiaux-dus-au-paludisme",
-      "published": "Il y a 41 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Bien-être animal : la Commission européenne engage une interdiction historique des cages pour les volailles mais ne s’attaque pas aux densités des élevages",
-      "summary": "Les associations de défense animale saluent une avancée majeure mais relèvent l’absence de mesures contre le recours aux poulets à croissance rapide.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/09/bien-etre-animal-la-commission-europeenne-engage-une-interdiction-historique-des-cages-pour-les-volailles-mais-ne-s-attaque-pas-aux-densites-des-elevages_6819850_3244.html",
-      "published": "Il y a 43 min"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Grossesse \"à haut risque\", suspect sous contrôle judiciaire, patrouilles de surveillance… Une semaine après l'agression de Julie Martinez à Clichy, où en est l'affaire ?",
-      "summary": "Le ministre de l'Intérieur a dénoncé mardi \"une agression extrêmement violente\". Un rassemblement de soutien à la conseillère municipale des Hauts-de-Seine est organisé mercredi à Clichy-la-Garenne. Le suspect de l'agression de l'élue d'opp…",
-      "link": "https://www.franceinfo.fr/faits-divers/grossesse-a-haut-risque-suspect-sous-controle-judiciaire-patrouilles-de-surveillance-une-semaine-apres-l-agression-de-julie-martinez-a-clichy-ou-en-est-l-affaire_8321643.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 51 min"
+      "title": "5 ans de guerre, quel cap pour Poutine ?",
+      "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+      "published": "Il y a 17 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Iran : France 24 découvre une preuve que Téhéran utilise Starlink contre les États-Unis",
-      "summary": "L’Iran utilise bien des terminaux Starlink dans sa guerre contre les États-Unis : c’est ce que prouve une photo publiée sur les réseaux sociaux par des comptes iraniens proches des Gardiens de la révolution et repérée par la rédaction des O…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261209-iran-france-24-d%C3%A9couvre-une-preuve-que-t%C3%A9h%C3%A9ran-utilise-starlink-contre-les-%C3%A9tats-unis",
+      "title": "5 ans de guerre, quel cap pour Poutine ?",
+      "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
+      "published": "Il y a 18 min"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
+      "summary": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeu…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
+      "published": "Il y a 24 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Dangote annonce 68 milliards de dollars d'investissement en Afrique d'ici 2030",
+      "summary": "🇳🇬 Dangote Industries prévoit près de 68 milliards de dollars d’investissements en Afrique d’ici 2030. Jamais un tel investissement n'avait été annoncé pour le continent. Le groupe du milliardaire Aliko Dangote prépare un vaste plan d’expan…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-dangote-annonce-68-milliards-de-dollars-d-investissement-en-afrique-d-ici-2030",
+      "published": "Il y a 28 min"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
+      "summary": "La Commission Européenne a proposé d'interdire d'ici 12 ans l'élevage de poules pondeuses en cages. Un tiers des poules pondeuses sont toujours élevées en cage dans l'UE, avec des disparités importantes selon les pays. La Commission Europée…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261210-l-union-europ%C3%A9enne-va-l%C3%A9gif%C3%A9rer-pour-mettre-fin-%C3%A0-l-%C3%A9levage-des-poules-en-cage",
+      "published": "Il y a 40 min"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Gadi Eisenkot promet d'être ferme face aux ennemis d'Israël et de «guérir» sa société fracturée",
+      "summary": "Sauf coup de théâtre, l'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, doit obtenir jeudi soir la confiance du Parlement et succéder à Benjamin Ne…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
       "published": "Il y a 1 h"
     },
     {
@@ -56,169 +66,159 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Les catastrophes naturelles n’ont jamais autant coûté à la France qu’en 2026",
-      "summary": "La détérioration des bâtiments, sous le coup de la sécheresse, représente une facture comprise entre 5,9 à 6,7 milliards d’euros. Le coût des inondations est quant à lui estimé à 1,3 milliard d’euros.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/09/les-catastrophes-naturelles-n-ont-jamais-autant-coute-a-la-france-qu-en-2026_6819845_3234.html",
+      "title": "La Chine découvre les nouveaux dilemmes de la décarbonation",
+      "summary": "Grâce à une ambitieuse politique d’installation d’énergies renouvelables et au ralentissement de son économie, Pékin parvient à contenir ses émissions de gaz à effet de serre. Mais le premier émetteur de CO₂ de la planète ne crie pas victoi…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
       "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Ginette Kolinka, rescapée d'Auschwitz devenue passeuse de la mémoire de la Shoah, est morte à l'âge de 101 ans",
-      "summary": "Arrêtée en 1944 à 19 ans, elle était une des dernières rescapées encore en vie du camp d'extermination d'Auschwitz.",
-      "link": "https://www.franceinfo.fr/societe/antisemitisme/ginette-kolinka-rescapee-d-auschwitz-devenue-passeuse-de-la-memoire-de-la-shoah-est-morte-a-l-age-de-101-ans_8322267.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Il ne s'est jamais justifié\" : au moins trois Français combattant pour la Russie sont morts en Ukraine depuis 2022, la mère de l'un d'eux témoigne",
-      "summary": "Julien, un homme de 25 ans, a été tué en septembre 2024 près du front en Ukraine. A sa mère, il avait affirmé s'être engagé pour obtenir la nationalité russe.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/enquete-francetv-il-ne-s-est-jamais-justifie-au-moins-trois-francais-combattant-pour-la-russie-sont-morts-en-ukraine-depuis-2022-la-mere-de-l-un-d-eux-temoigne_8322015.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
-      "summary": "Ginette Kolinka, née le 4 février 1925 à Paris, s'est éteinte ce 9 décembre. Rescapée du camp nazi d’Auschwitz, elle a consacré les dernières décennies de sa vie à témoigner inlassablement de l'horreur de la Shoah, devenant une figure essen…",
-      "link": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-      "summary": "",
-      "link": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-      "summary": "Rescapée du camp d'Auschwitz-Birkenau, Ginette Kolinka est morte mercredi à l'âge de 101 ans. L'une des dernières déportées juives de France parcourait inlassablement les écoles depuis une vingtaine d'années pour raconter son histoire aux p…",
-      "link": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Budget de la Sécurité sociale : le RN ne déposera pas de motion de censure contre le gouvernement et ne votera pas celles déposées par la gauche",
-      "summary": "Le Premier ministre est sous le coup de deux motions de censure déposées par le PS et LFI, qui seront examinées vendredi matin à l'Assemblée nationale.",
-      "link": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-le-rn-ne-deposera-pas-de-motion-de-censure-contre-le-gouvernement-et-ne-votera-pas-celles-deposees-par-la-gauche_8322234.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Ukraine: Rubio accuse Zelensky d'être «ingrat» après ses propos visant l'engagement des États-Unis",
-      "summary": "Le chef de la diplomatie américaine Marco Rubio a qualifié mercredi d'« ingrates » de récentes déclarations du président ukrainien Volodymyr Zelensky, s'interrogeant sur l'engagement américain par rapport à l'Ukraine après qu'il n'a pas été…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261209-ukraine-rubio-accuse-zelensky-d-%C3%AAtre-ingrat-apr%C3%A8s-ses-propos-visant-l-engagement-des-%C3%A9tats-unis",
-      "published": "Il y a 3 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "MaPrimeRénov’ n’aidera plus les petits travaux d’économie d’énergie, annonce le ministre du logement",
-      "summary": "Concernant les rénovations globales, l’enveloppe de subventions pour les maisons individuelles (872 millions d’euros) est presque réduite de moitié et ne pourra aider que 31 130 foyers modestes à rénover leur logement.",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/09/maprimerenov-n-aidera-plus-les-petits-travaux-d-economie-d-energie-annonce-le-ministre-du-logement_6819827_3224.html",
-      "published": "Il y a 4 h"
+      "title": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
+      "summary": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme p…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Publicités pour des produits « minceur » : la justice lituanienne ouvre une enquête sur l’entreprise Kilo",
-      "summary": "Un consortium de médias, dont « Le Monde », a analysé des dizaines de milliers de publicités douteuses pour des produits miracles qui renvoient vers l’écosystème de Kilo.",
-      "link": "https://www.lemonde.fr/pixels/article/2026/12/09/publicites-pour-des-produits-minceur-la-justice-lituanienne-ouvre-une-enquete-sur-l-entreprise-kilo_6819813_4408996.html",
-      "published": "Il y a 5 h"
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
+      "summary": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
+      "link": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Gaza: cinq morts en lien avec les intempéries",
+      "summary": "Les intempéries ont fait cinq morts jeudi 10 décembre à Gaza, dont un nouveau-né victime d'hypothermie et quatre autres personnes tuées dans des effondrements provoqués par de fortes pluies et des vents violents, ont annoncé le ministère de…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Présidentielle 2027 : Teddy Riner assure que sa \"priorité\" est \"de protéger la paix\" après les propos de Vladimir Poutine sur la guerre en Ukraine",
+      "summary": "Le champion olympique, candidat à la présidentielle, s'est exprimé sur X dans la foulée des déclarations du président russe lors de sa conférence de presse annuelle.",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Budget 2027 : ce que le RN réclame pour préserver la niche fiscale des retraités",
+      "summary": "Le groupe de Marine Le Pen a déposé deux amendements au projet de loi de finances pour 2027 pour préserver l'abattement de 10% sur les pensions ou amoindrir les effets du plafonnement souhaité par le gouvernement.",
+      "link": "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Wesam Hamada, la mère de Hind Rajab: «Je ne veux pas qu’une autre mère éprouve la même chose que moi»",
-      "summary": "La mère de Hind Rajab, 5 ans, tuée par l’armée israélienne en 2024 dans la bande de Gaza était de passage à Paris cette semaine. Wesam Hamada fait partie des lauréats du Prix des « Ambassadeurs de la Conscience » décerné par l’organisation …",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261209-la-m%C3%A8re-de-hind-rajab-r%C3%A9compens%C3%A9e-par-amnesty-je-ne-veux-pas-qu-une-autre-m%C3%A8re-%C3%A9prouve-la-m%C3%AAme-chose-que-moi",
-      "published": "Il y a 6 h"
+      "title": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
+      "summary": "En recevant son prix jeudi à Oslo, la juriste sud-africaine Navi Pillay a critiqué les sanctions américaines et les mandats d'arrêt émis par la Russie contre des responsables de la Cour pénale internationale. Âgée de 85 ans, elle est récomp…",
+      "link": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le pas de deux de la Coordination rurale : rester contestataire et peser dans les décisions",
+      "summary": "En ouverture de son congrès, jeudi 10 décembre, le syndicat agricole a expliqué vouloir adopter une posture plus réformiste pour peser davantage dans les résolutions commerciales, politiques et environnementales qui encadrent le métier d’ag…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/10/le-pas-de-deux-de-la-coordination-rurale-rester-contestataire-et-peser-dans-les-decisions_6820342_3234.html",
+      "published": "Il y a 3 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "IA partout, écologie nulle part : l’impact environnemental des data centers, angle mort des candidats à la présidentielle",
-      "summary": "La plupart des candidat·es à la fonction suprême accordent une place importante à l’intelligence artificielle dans leurs programmes pour 2027, mais en minimisant presque systématiquement les conséquences environnementales de l’essor de cett…",
-      "link": "https://vert.eco/chaleurs-actuelles/ia-partout-ecologie-nulle-part-limpact-environnemental-des-data-centers-angle-mort-des-candidats-a-la-presidentielle/",
-      "published": "Il y a 6 h"
+      "title": "CNews, Relay, UGC… C’est quoi «Désarmer Bolloré», qui s’attaque aux entreprises du milliardaire d’extrême droite ?",
+      "summary": "Cette semaine, la campagne citoyenne «Désarmer Bolloré» appelle à mener des actions partout en France pour empêcher l’industriel réactionnaire de peser sur la campagne présidentielle. Présentations.",
+      "link": "https://vert.eco/rapports-de-force/cnews-relay-ugc-cest-quoi-desarmer-bollore-qui-sattaque-aux-entreprises-du-milliardaire-dextreme-droite/",
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Sécheresse : l’état des nappes souterraines en France, mois par mois",
-      "summary": "Chaque mois, le Bureau des ressources géologiques et minières (BRGM) dresse le bilan de l’état des nappes d’eau souterraines de l’Hexagone. Découvrez si votre région est en proie à la sécheresse grâce à notre carte interactive.",
-      "link": "https://vert.eco/climat/secheresse-letat-des-nappes-souterraines-en-france-mois-par-mois/",
+      "title": "La population française de loups augmente fortement, à la surprise générale",
+      "summary": "La population française de loups gris est estimée à environ 1 360 animaux au sortir de l’hiver 2025, selon les données dévoilées ce jeudi par l’Office français de la biodiversité. Un chiffre en nette hausse par rapport aux années précédente…",
+      "link": "https://vert.eco/biodiversite/la-population-francaise-de-loups-augmente-fortement-a-la-surprise-generale/",
       "published": "Il y a 8 h"
-    },
-    {
-      "id": "vert-2",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«Trop chaud ! Le combat des Aînées pour le climat» : le docu qui retrace la bataille judiciaire historique de retraitées suisses",
-      "summary": "Dans son documentaire, en salles ce mercredi, le réalisateur Benjamin Weiss raconte le long parcours judiciaire de retraitées suisses qui ont attaqué leur gouvernement pour «inaction climatique». Un récit inspirant.",
-      "link": "https://vert.eco/culture/trop-chaud-le-combat-des-ainees-pour-le-climat-le-docu-qui-retrace-la-bataille-judiciaire-historique-de-retraitees-suisses/",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Notre sélection des cadeaux de l’empire Bolloré à ne pas mettre sous le sapin",
-      "summary": "Faire des cadeaux de Noël, oui ; mais si possible sans verser un centime au milliardaire d’extrême droite. Parce que son empire s’étend bien au-delà de quelques médias réactionnaires, Vert vous aide à y voir plus clair.",
-      "link": "https://vert.eco/chaleurs-actuelles/notre-selection-des-cadeaux-de-lempire-bollore-a-ne-pas-mettre-sous-le-sapin/",
-      "published": "Il y a 12 h"
     },
     {
       "id": "bonpote-0",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
-      "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
-      "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
-      "published": "Il y a 14 h"
+      "title": "Pourquoi la France est un paradis fiscal",
+      "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
+      "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
+      "published": "Il y a 8 h"
     },
     {
       "id": "bonpote-1",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
-      "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
-      "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
+      "title": "L’écologie, angle mort de la santé high tech",
+      "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
+      "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
+      "published": "Il y a 11 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Ça sera un bon juge de paix\" : invité de \"L'Heure de vérité\", David Lisnard va défendre son projet libéral face aux critiques de ses adversaires",
+      "summary": "Le maire de Cannes, en progression dans les sondages, va être interrogé sur son programme. Ses opposants espèrent que l'inspiration libérale de celui-ci apparaisse au grand jour et le rende moins populaire auprès des électeurs.",
+      "link": "https://www.franceinfo.fr/elections/ca-sera-un-bon-juge-de-paix-invite-de-l-heure-de-verite-david-lisnard-va-defendre-son-projet-liberal-face-aux-critiques-de-ses-adversaires_8318157.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 11 h"
+    },
+    {
+      "id": "vert-2",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
+      "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant des décennies. Vert a discuté avec celles et ceux qui vivent près de l’usine d’où le scandal…",
+      "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
+      "published": "Il y a 14 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Beaucoup ont découvert le personnage\" : comment le novice Gadi Eisenkot a réussi à négocier pour former un gouvernement en Israël",
+      "summary": "L'ancien chef d'état-major de 66 ans va se soumettre au vote de confiance de la Knesset jeudi. S'il l'obtient, il poussera officiellement Benyamin Nétanyahou vers la sortie.",
+      "link": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 14 h"
+    },
+    {
+      "id": "vert-3",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "IA partout, écologie nulle part : l’impact environnemental des data centers, angle mort des candidats à la présidentielle",
+      "summary": "La plupart des candidat·es à la fonction suprême accordent une place importante à l’intelligence artificielle dans leurs programmes pour 2027, mais en minimisant presque systématiquement les conséquences environnementales de l’essor de cett…",
+      "link": "https://vert.eco/chaleurs-actuelles/ia-partout-ecologie-nulle-part-limpact-environnemental-des-data-centers-angle-mort-des-candidats-a-la-presidentielle/",
       "published": "Il y a 1 j"
     },
     {
@@ -226,20 +226,20 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "« Data center bombs » : l’explosion à venir des impacts de l’IA",
-      "summary": "Vous avez peut-être entendu parler des « bombes carbone », ces méga-projets pétro-gaziers entraînant l’émission de plus d’un milliard de tonnes de CO2 et compromettant notre avenir climatique. L’industrie numérique a désormais son équivalen…",
-      "link": "https://bonpote.com/data-center-bombs-lexplosion-a-venir-des-impacts-de-lia/",
-      "published": "Il y a 6 j"
+      "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
+      "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
+      "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-3",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Avec ou sans nucléaire ? RTE actualise ses Futurs énergétiques 2050",
-      "summary": "En 2021, RTE avait bouleversé le débat public sur l’énergie en publiant son étude « Futurs Énergétiques 2050 » qui étudiait l’atteinte de la neutralité carbone avec ou sans construction de nouveaux réacteurs nucléaires. Comme préconisé à l’…",
-      "link": "https://bonpote.com/avec-ou-sans-nucleaire-rte-actualise-ses-futurs-energetiques-2050/",
-      "published": "Il y a 7 j"
+      "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
+      "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
+      "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
+      "published": "Il y a 2 j"
     }
   ]
 }
