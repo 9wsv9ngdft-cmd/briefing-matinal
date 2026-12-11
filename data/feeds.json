@@ -1,84 +1,124 @@
 {
-  "updated_at": "2026-12-10T20:42:16.363329Z",
+  "updated_at": "2026-12-11T10:50:30.121051Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "En direct : Gadi Eisenkot nouveau Premier ministre d'Israël avec 58 voix sur 120, Netanyahu évincé du pouvoir",
-      "summary": "",
-      "link": "https://www.france24.com/fr/moyen-orient/20261210-en-direct-isra%C3%ABl-gouvernement-eisenkot-soumis-vote-confiance-knesset-parlement-netanyahu",
-      "published": "Il y a 26 min"
+      "title": "Gadi Eisenkot devient Premier ministre d’Israël avec une majorité fragile",
+      "summary": "L’ancien général Gadi Eisenkot a été désigné Premier ministre d’Israël à l’issue d’un vote remporté avec une courte majorité. Son arrivée au pouvoir marque la fin du long mandat de Benjamin Netanyahu et a été accueillie par des scènes de jo…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-gadi-eisenkot-devient-premier-ministre-d-isra%C3%ABl-avec-une-majorit%C3%A9-fragile",
+      "published": "Il y a 6 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Budget de la Sécurité sociale : la première motion de censure portée par LFI est rejetée par l'Assemblée nationale",
+      "summary": "Une deuxième motion de censure, déposée par le PS, va désormais être examinée par les députés.",
+      "link": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 9 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Ginette Kolinka, survivante d'Auschwitz, témoigne",
-      "summary": "À l’occasion de la disparition de Ginette Kolinka, rescapée de la Shoah, à l’âge de 101 ans, France 24 rediffuse cette vidéo réalisée en janvier 2025 par nos journalistes Stéphanie Trouillard et Claire Paccalin, qui avaient pu la rencontrer…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-ginnette-kolinka-survivante-d-auschwitz-t%C3%A9moigne",
-      "published": "Il y a 54 min"
+      "title": "En Haïti, les habitants de Port-au-Prince fuient les combats",
+      "summary": "À Port-au-Prince, une vaste offensive contre les gangs pousse de nombreux habitants à fuir les combats. Mais certains groupes armés empêchent les civils de quitter les quartiers concernés et les utilisent comme boucliers humains, selon des …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-en-ha%C3%AFti-les-habitants-de-port-au-prince-fuient-les-combats",
+      "published": "Il y a 15 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "5 ans de guerre, quel cap pour Poutine ?",
-      "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
-      "published": "Il y a 1 h"
+      "title": "Mali : Amnesty International demande la libération de \"Rose la Vie chère\"",
+      "summary": "🇲🇱 Au Mali, l’influenceuse Rokiatou Doumbia, dite \"Rose la Vie chère\", purge 7 ans de prison ferme pour avoir exprimé son opinion sur la vie chère. Condamnée pour \"association de malfaiteurs\" et \"atteinte au crédit de l’État\", Amnesty Inter…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-mali-amnesty-international-demande-la-lib%C3%A9ration-de-rose-la-vie-ch%C3%A8re",
+      "published": "Il y a 18 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "5 ans de guerre, quel cap pour Poutine ?",
-      "summary": "Lors de sa conférence de presse annuelle, Vladimir Poutine a réaffirmé sa volonté de poursuivre la guerre en Ukraine, sans donner de calendrier pour y mettre fin. Il a également brandi la puissance nucléaire russe et annoncé un renforcement…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-5-ans-de-guerre-quel-cap-pour-poutine",
-      "published": "Il y a 1 h"
+      "title": "Gadi Eisenkot devient Premier ministre, Israël tourne la page Netanyahu",
+      "summary": "Gadi Eisenkot a été investi Premier ministre après un vote de confiance à la Knesset, mettant fin au mandat de Benjamin Netanyahu. À Tel-Aviv, certains Israéliens ont accueilli ce changement avec soulagement, tandis que le nouveau gouvernem…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-gadi-eisenkot-devient-premier-ministre-isra%C3%ABl-tourne-la-page-netanyahu",
+      "published": "Il y a 19 min"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Présidentielle 2027 : \"Il faudra un seul candidat\" à droite, plaide de nouveau Bruno Retailleau",
+      "summary": "Le président des Républicains (LR) est favorable à une primaire à droite et au centre pour le départager avec Gabriel Attal, David Lisnard et Edouard Philippe, qui s'oppose à ce mode de départage.",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 39 min"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
-      "summary": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeu…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
+      "title": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
+      "summary": "Rejeté par sa mère et finalement accepté par ses congénères, le jeune macaque japonais est décédé au zoo d’Ichikawa, après avoir contracté une infection intestinale parasitaire. Son sort et l’attractivité qu’il suscitait avaient été dénoncé…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
+      "published": "Il y a 39 min"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«Le caca d’animaux marins, c’est de l’or !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
+      "summary": "Thomas Miard développe sur d’anciens marais salants une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les rendements et minimiser l’impact sur l’eau et les milieux. Vert est allé à sa rencontre.",
+      "link": "https://vert.eco/biodiversite/le-caca-danimaux-marins-cest-de-lor-sur-lile-de-re-cet-ancien-ingenieur-experimente-la-permaculture-marine/",
       "published": "Il y a 1 h"
     },
     {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: Gadi Eisenkot est investi Premier ministre par la Knesset",
-      "summary": "L'ex-chef d'état-major âgé de 66 ans, qui dirige une coalition hétéroclite regroupant des partis allant de la gauche à la droite nationaliste, a ​été investi jeudi par la Knesset à ​la ‌tête ⁠du 38e gouvernement israélien et a prêté serment…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261210-gadi-eisenkot-promet-d-%C3%AAtre-ferme-face-aux-ennemis-d-isra%C3%ABl-et-de-gu%C3%A9rir-sa-soci%C3%A9t%C3%A9-fractur%C3%A9e",
+      "id": "bonpote-0",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
+      "category": "ecolo",
+      "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
+      "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
+      "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
       "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Comment la France a livré à l'Azerbaïdjan un repenti des services de renseignement du pays",
+      "summary": "Un ancien agent du renseignement intérieur azerbaïdjanais, qui avait révélé des opérations d’assassinat prévues sur le sol français, a été reconduit de force à Bakou, dans la nuit de mardi à mercredi.",
+      "link": "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
     },
     {
       "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "La Chine découvre les nouveaux dilemmes de la décarbonation",
-      "summary": "Grâce à une ambitieuse politique d’installation d’énergies renouvelables et au ralentissement de son économie, Pékin parvient à contenir ses émissions de gaz à effet de serre. Mais le premier émetteur de CO₂ de la planète ne crie pas victoi…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/10/la-chine-decouvre-les-nouveaux-dilemmes-de-la-decarbonation_6820375_3244.html",
-      "published": "Il y a 2 h"
+      "title": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
+      "summary": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
+      "published": "Il y a 3 h"
     },
     {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
-      "summary": "In’li, filiale d’Action Logement, va construire quatre résidences de 600 logements, dont 69 seront loués par EDF. D’autres opérations de ce type vont être menées par l’énergéticien, qui estime que 1 000 salariés seront nécessaires à terme p…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "«Un jour historique»: en Israël, Gadi Eisenkot prend la tête d'un pays divisé",
+      "summary": "C'est un nouveau chapitre qui s'ouvre en Israël. Gadi Eisenkot a fait passer son gouvernement et remplace désormais Benyamin Netanyahu au poste de Premier ministre. Il a prêté serment et réuni son premier Conseil des ministres. Mais le nouv…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261211-un-jour-historique-en-isra%C3%ABl-gadi-eisenkot-prend-la-t%C3%AAte-d-un-pays-divis%C3%A9",
       "published": "Il y a 3 h"
     },
     {
@@ -86,99 +126,89 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
-      "summary": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
-      "link": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
-      "published": "Il y a 3 h"
+      "title": "Fin de la Finul au Liban: dans le Sud, la paix sans vigiles?",
+      "summary": "Le mandat de la Force de maintien de la paix des Nations unies au Liban s'achève à la fin de l'année. De nombreux doutes et interrogations s'accumulent quant à ce qu'il va advenir dans le sud du pays du Cèdre.",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261211-fin-de-la-finul-au-liban-dans-le-sud-la-paix-sans-vigiles",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le programme « Eco 40-60 » du lave-linge est-il vraiment plus écologique ?",
+      "summary": "Chaque semaine, l’équipe du podcast Chaleur humaine répond à vos questions sur la transition climatique",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/11/le-programme-eco-40-60-du-lave-linge-est-il-vraiment-plus-ecologique_6820657_3244.html",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Gaza: cinq morts en lien avec les intempéries",
-      "summary": "Les intempéries ont fait cinq morts jeudi 10 décembre à Gaza, dont un nouveau-né victime d'hypothermie et quatre autres personnes tuées dans des effondrements provoqués par de fortes pluies et des vents violents, ont annoncé le ministère de…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261210-gaza-cinq-morts-en-lien-avec-les-intemp%C3%A9ries",
-      "published": "Il y a 3 h"
+      "title": "Derrière le succès de la publicité du loup d'Intermarché, l'appétit commercial dévorant de l'enseigne de grande distribution",
+      "summary": "Une semaine après avoir dévoilé un deuxième spot mettant en scène son animal star, la chaîne de supermarchés a déjà commercialisé plusieurs centaines de milliers de produits dérivés.",
+      "link": "https://www.franceinfo.fr/economie/derriere-le-succes-de-la-publicite-du-loup-d-intermarche-l-appetit-commercial-devorant-de-l-enseigne-de-grande-distribution_8319762.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Nobel de la paix: Navi Pillay dénonce les attaques «honteuses» des grandes puissances contre la CPI",
-      "summary": "En recevant son prix jeudi à Oslo, la juriste sud-africaine Navi Pillay a critiqué les sanctions américaines et les mandats d'arrêt émis par la Russie contre des responsables de la Cour pénale internationale. Âgée de 85 ans, elle est récomp…",
-      "link": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi",
-      "published": "Il y a 5 h"
+      "title": "Israël: les réactions au nouveau gouvernement de Gadi Eisenkot",
+      "summary": "L'ancien général Gadi Eisenkot, à la tête d'une coalition minoritaire hétéroclite allant de la gauche à la droite nationaliste, a été désigné jeudi 10 décembre Premier ministre d'Israël avec la promesse de tourner la page du long règne de B…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261210-isra%C3%ABl-les-r%C3%A9actions-au-nouveau-gouvernement-de-gadi-eisenkot",
+      "published": "Il y a 12 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Le pas de deux de la Coordination rurale : rester contestataire et peser dans les décisions",
-      "summary": "En ouverture de son congrès, jeudi 10 décembre, le syndicat agricole a expliqué vouloir adopter une posture plus réformiste pour peser davantage dans les résolutions commerciales, politiques et environnementales qui encadrent le métier d’ag…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/10/le-pas-de-deux-de-la-coordination-rurale-rester-contestataire-et-peser-dans-les-decisions_6820342_3234.html",
-      "published": "Il y a 5 h"
+      "title": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
+      "summary": "Le géant français du nucléaire a dans le même temps lancé les études pour huit réacteurs supplémentaires, dans la continuité du conseil de politique nucléaire tenu mardi à l’Elysée, a-t-il annoncé à l’issue d’un conseil d’administration jeu…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
+      "published": "Il y a 16 h"
     },
     {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "CNews, Relay, UGC… C’est quoi «Désarmer Bolloré», qui s’attaque aux entreprises du milliardaire d’extrême droite ?",
-      "summary": "Cette semaine, la campagne citoyenne «Désarmer Bolloré» appelle à mener des actions partout en France pour empêcher l’industriel réactionnaire de peser sur la campagne présidentielle. Présentations.",
-      "link": "https://vert.eco/rapports-de-force/cnews-relay-ugc-cest-quoi-desarmer-bollore-qui-sattaque-aux-entreprises-du-milliardaire-dextreme-droite/",
-      "published": "Il y a 5 h"
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Russie: face à la presse et aux Russes, Vladimir Poutine réaffirme ses objectifs en Ukraine",
+      "summary": "Contrairement à 2025 et pour le 25ᵉ anniversaire de ce rendez-vous retransmis en direct où journalistes et simples citoyens sont appelés à interroger le président russe, la sobriété cette année était de mise.",
+      "link": "https://www.rfi.fr/fr/europe/20261210-russie-face-%C3%A0-la-presse-et-aux-russes-vladimir-poutine-r%C3%A9affirme-ses-objectifs-en-ukraine",
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "La population française de loups augmente fortement, à la surprise générale",
-      "summary": "La population française de loups gris est estimée à environ 1 360 animaux au sortir de l’hiver 2025, selon les données dévoilées ce jeudi par l’Office français de la biodiversité. Un chiffre en nette hausse par rapport aux années précédente…",
-      "link": "https://vert.eco/biodiversite/la-population-francaise-de-loups-augmente-fortement-a-la-surprise-generale/",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "bonpote-0",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
-      "category": "ecolo",
-      "title": "Pourquoi la France est un paradis fiscal",
-      "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
-      "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "bonpote-1",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
-      "category": "ecolo",
-      "title": "L’écologie, angle mort de la santé high tech",
-      "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
-      "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
-      "published": "Il y a 12 h"
+      "title": "CNews, Relay, UGC… C’est quoi «Désarmer Bolloré», qui s’attaque aux entreprises du milliardaire d’extrême droite ?",
+      "summary": "Cette semaine, la campagne citoyenne «Désarmer Bolloré» appelle à mener des actions partout en France pour empêcher l’industriel réactionnaire de peser sur la campagne présidentielle. Présentations.",
+      "link": "https://vert.eco/rapports-de-force/cnews-relay-ugc-cest-quoi-desarmer-bollore-qui-sattaque-aux-entreprises-du-milliardaire-dextreme-droite/",
+      "published": "Il y a 19 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
-      "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant des décennies. Vert a discuté avec celles et ceux qui vivent près de l’usine d’où le scandal…",
-      "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
-      "published": "Il y a 15 h"
+      "title": "La population française de loups augmente fortement, à la surprise générale",
+      "summary": "La population française de loups gris est estimée à environ 1 360 animaux au sortir de l’hiver 2025, selon les données dévoilées ce jeudi par l’Office français de la biodiversité. Un chiffre en nette hausse par rapport aux années précédente…",
+      "link": "https://vert.eco/biodiversite/la-population-francaise-de-loups-augmente-fortement-a-la-surprise-generale/",
+      "published": "Il y a 23 h"
     },
     {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
+      "id": "bonpote-1",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "IA partout, écologie nulle part : l’impact environnemental des data centers, angle mort des candidats à la présidentielle",
-      "summary": "La plupart des candidat·es à la fonction suprême accordent une place importante à l’intelligence artificielle dans leurs programmes pour 2027, mais en minimisant presque systématiquement les conséquences environnementales de l’essor de cett…",
-      "link": "https://vert.eco/chaleurs-actuelles/ia-partout-ecologie-nulle-part-limpact-environnemental-des-data-centers-angle-mort-des-candidats-a-la-presidentielle/",
+      "title": "Pourquoi la France est un paradis fiscal",
+      "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
+      "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,9 +216,19 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
-      "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
-      "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
+      "title": "L’écologie, angle mort de la santé high tech",
+      "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
+      "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
+      "published": "Il y a 1 j"
+    },
+    {
+      "id": "vert-3",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
+      "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant des décennies. Vert a discuté avec celles et ceux qui vivent près de l’usine d’où le scandal…",
+      "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
       "published": "Il y a 1 j"
     },
     {
@@ -196,50 +236,10 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "LIVRES : NOS 50 RECOMMANDATIONS DE 2026",
-      "summary": "Depuis sa création, Bon Pote vous partage ses lectures et vous recommande des livres pour apprendre, approfondir certains sujets, et surtout s’évader, tout en passant un maximum de temps hors des écrans. En 2026, les choses ont changé chez …",
-      "link": "https://bonpote.com/livres-nos-50-recommandations-de-2026/",
+      "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
+      "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
+      "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
       "published": "Il y a 2 j"
-    },
-    {
-      "id": "reporterre-0",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Un orchestre anti-Bolloré bloque le Relay de la gare de Lyon",
-      "summary": "À l'aide d'un orchestre, des activistes ont bloqué le magasin Relay de la gare de Lyon à Paris, propriété et vitrine idéologique du milliardaire d'extrême droite Vincent Bolloré. Paris, reportage La musique de Star Wars résonne dans tout le…",
-      "link": "https://reporterre.net/Un-orchestre-anti-Bollore-bloque-le-Relay-de-la-gare-de-Lyon",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-1",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Expulsion d'Andreas Malm : « Le recul des libertés fondamentales et la criminalisation de l'écologie à leur paroxysme »",
-      "summary": "Un cap a été franchi avec l'arrestation et l'expulsion du chercheur suédois Andreas Malm : la liberté d'expression et académique, ainsi que la libre circulation des personnes européennes ont été bafouées, dénoncent dans cette tribune plus d…",
-      "link": "https://reporterre.net/Expulsion-d-Andreas-Malm-un-paroxysme-du-recul-des-libertes-fondamentales-et-de",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-2",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "« Cette usine n'a plus rien à faire ici » : une pollution à la dioxine inquiète près de Lille",
-      "summary": "L'usine Refinal à Lomme, rattachée à Lille, est soupçonnée d'avoir provoqué une pollution à la dioxine après des contrôles. Si l'entreprise nie catégoriquement avoir pollué les environs, le soupçon demeure au sein de la mairie et de la popu…",
-      "link": "https://reporterre.net/On-avait-un-potager-on-l-a-retire-par-peur-de-la-contamination-une-pollution-a-la-dioxine",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-3",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Les émissions liées aux industries fossiles ont atteint un nouveau record en 2025",
-      "summary": "D'après une étude du groupe de réflexion InfluenceMap, publiée le 9 décembre, les émissions mondiales de carbone liées aux fossiles ont atteint un nouveau record en 2025. Au total, ces émissions, entraînées notamment par la combustion et la…",
-      "link": "https://reporterre.net/Les-emissions-liees-aux-industries-fossiles-ont-atteint-un-nouveau-record-en-2025",
-      "published": "Récent"
     }
   ]
 }
