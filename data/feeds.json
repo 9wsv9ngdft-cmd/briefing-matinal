@@ -1,35 +1,15 @@
 {
-  "updated_at": "2026-12-12T19:16:42.984674Z",
+  "updated_at": "2026-12-12T20:31:41.256533Z",
   "items": [
     {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
-      "summary": "L'usine d'explosifs Prva Iskra, située à Baric, près de Belgrade, a été ravagée par une puissante explosion dans la nuit du vendredi 11 au samedi 12 décembre. Selon un nouveau bilan provisoire des autorités serbes, la catastrophe a fait au …",
-      "link": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
-      "published": "Il y a 19 min"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-      "summary": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-      "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 22 min"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le PSG étouffe son voisin le Paris FC et assoit sa domination sur la Ligue 1",
-      "summary": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
-      "link": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut natio…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "published": "Il y a 2 min"
     },
     {
       "id": "franceinfo-1",
@@ -39,6 +19,36 @@
       "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
       "summary": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
       "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 38 min"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
+      "summary": "Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l'objectif de déficit public à 5 % du PIB.",
+      "link": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 42 min"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
+      "summary": "L'usine d'explosifs Prva Iskra, située à Baric, près de Belgrade, a été ravagée par une puissante explosion dans la nuit du vendredi 11 au samedi 12 décembre. Selon un nouveau bilan provisoire des autorités serbes, la catastrophe a fait au …",
+      "link": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+      "summary": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
+      "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -49,7 +59,7 @@
       "title": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
       "summary": "Une équipe d'explorateurs parcourt actuellement 3 400 kilomètres sans utiliser de combustibles fossiles pour se déplacer.",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "france24-1",
@@ -59,7 +69,7 @@
       "title": "Explosions en Serbie : le pays décrète trois jours de deuil national",
       "summary": "La Serbie décrète trois jours de deuil national après la mort d'une dizaine de personnes et des milliers de blessés à la suite d'explosions dans une usine à Baric. Nous en parlons avec notre chroniqueur Antoine Mariotti.",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "france24-2",
@@ -69,7 +79,7 @@
       "title": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
       "summary": "À Nairobi, le gouverneur Johnson Sakaja appelle la population à économiser l’eau face à la baisse des réserves. Le principal réservoir qui approvisionne la capitale n’est rempli qu’à 47,5 %, contre 84 % à la même période l’an dernier. La sa…",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "france24-3",
@@ -79,17 +89,17 @@
       "title": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
       "summary": "L’organisation de défense des droits de l'homme Human Rights Watch a publié vendredi 11 décembre une enquête sur ce qu’elle appelle une \"campagne de bombardements\" menée par le gouvernement éthiopien dans le sud du Tigré. L'enquête document…",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
-      "id": "lemonde_planete-0",
+      "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
       "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient d’adapter leurs pratiques.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "franceinfo-0",
@@ -99,17 +109,17 @@
       "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
       "summary": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs de contenus ?",
       "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
       "summary": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
       "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-2",
@@ -119,7 +129,7 @@
       "title": "Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever",
       "summary": "La Belgique se retrouve avec un gouvernement démissionnaire. Le Premier ministre Bart De Wever a jeté l'éponge, samedi 12 décembre, après plusieurs mois de négociations budgétaires infructueuses au sein de sa coalition, une démission accept…",
       "link": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-1",
@@ -129,17 +139,17 @@
       "title": "L'ambassadeur israélien aux États-Unis démissionne après la chute de Benyamin Netanyahu",
       "summary": "L'ambassadeur israélien aux États-Unis a annoncé son départ prochain, et ce au lendemain de l'arrivée de Gadi Eisenkot au poste de Premier ministre. Dans une lettre adressée à Gadi Eisenkot, Yechiel Leiter explique « la nécessité de dispose…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261212-l-ambassadeur-isra%C3%A9lien-aux-%C3%A9tats-unis-d%C3%A9missionne-apr%C3%A8s-la-chute-de-benyamin-netanyahu",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
-      "id": "lemonde_planete-2",
+      "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "En France, la difficile course aux petits réacteurs nucléaires",
       "summary": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles…",
       "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "vert-0",
@@ -149,16 +159,6 @@
       "title": "Pourquoi Vert ne couvrira pas le meeting de David Lisnard",
       "summary": "Vert est empêché de faire son travail journalistique par l'équipe de David Lisnard. Loup Espargilière, directeur de la rédaction, vous raconte les coulisses de ce mauvais sketch.",
       "link": "https://vert.eco/politique/pourquoi-vert-ne-couvrira-pas-le-meeting-de-david-lisnard/",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
-      "summary": "Mi-décembre, Raphaël Glucksmann était le seul candidat à l’élection présidentielle à avoir évalué l’investissement public supplémentaire requis sur le quinquennat, qu’il chiffre à 200 milliards d’euros sur cinq ans, constate l’économiste, d…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
       "published": "Il y a 10 h"
     },
     {
@@ -169,7 +169,7 @@
       "title": "«Ça risque d’être très violent» : dans l’enclave espagnole de Ceuta, des exilés inquiets de l’arrivée de l’extrême droite au pouvoir",
       "summary": "Dans ce territoire à la frontière avec le Maroc, le résultat des élections législatives espagnoles de novembre fait grand bruit. La victoire de la droite, avec le soutien de l’extrême droite xénophobe, alarme les milliers de personnes exilé…",
       "link": "https://vert.eco/chaleurs-actuelles/ca-risque-detre-tres-violent-dans-lenclave-espagnole-de-ceuta-des-exiles-inquiets-de-larrivee-de-lextreme-droite-au-pouvoir/",
-      "published": "Il y a 13 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "rfi-3",
@@ -179,7 +179,7 @@
       "title": "Serbie: onze morts et 1772 blessés après l'explosion d'une usine indique un nouveau bilan provisoire",
       "summary": "Ce samedi 12 décembre 2026 au matin, plusieurs fortes déflagrations ont été entendues en provenance d'une usine d'explosifs située à une trentaine de kilomètres au sud-ouest de la capitale serbe, ont indiqué des médias locaux. Il y a onze m…",
       "link": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs",
-      "published": "Il y a 13 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "vert-2",
