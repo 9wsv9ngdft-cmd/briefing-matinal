@@ -1,65 +1,125 @@
 {
-  "updated_at": "2026-12-11T20:27:10.674916Z",
+  "updated_at": "2026-12-12T04:00:31.774389Z",
   "items": [
     {
-      "id": "rfi-0",
+      "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Israël: le gouvernement Eisenkot veut rétablir la détention administrative contre les colons violents",
-      "summary": "À peine investi, le nouveau gouvernement israélien de Gadi Eisenkot a annoncé vendredi 11 décembre son intention de rétablir la détention administrative pour les colons auteurs de violences en Cisjordanie occupée. Une mesure très symbolique…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261211-isra%C3%ABl-le-gouvernement-eisenkot-veut-r%C3%A9tablir-la-d%C3%A9tention-administrative-contre-les-colons-violents",
-      "published": "Il y a 25 min"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Nouveau gouvernement israélien, manifestations du Hezbollah, examen du budget français",
-      "summary": "Au sommaire de l'émission cette semaine : le jour d'après pour Gadi Ensenkot, qui prend la tête du nouveau gouvernement israélien dans un contexte particulièrement tendu ; le bras de fer au Liban entre les partisans du Hezbollah et le gouve…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261211-nouveau-gouvernement-isra%C3%A9lien-manifestations-du-hezbollah-examen-du-budget-fran%C3%A7ais",
-      "published": "Il y a 1 h"
+      "title": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+      "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot a réussi à évincer Benyamin Netanyahu. À travers le monde, beaucoup de pays expriment un certain soulagement. Côté palestinien, le président Mahmoud Abbas se dit prêt à coopérer avec le go…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
+      "published": "Il y a 20 min"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"À 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
-      "summary": "Vendredi 11 décembre, un hommage était ouvert au public à Langlade, dans le Gard, avant les obsèques de Valentin Rey. Le jeune homme de 22 ans a été tué le week-end dernier dans le centre-ville de Nîmes. Son père a pris la parole, affirmant…",
-      "link": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "La Russie propose deux périodes de cessez-le-feu en Ukraine pour les fêtes de fin d'année, et un important échange de prisonniers",
-      "summary": "Le président américain Donald Trump a assuré que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre est aussi envisagée.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Israël : Quel avenir politique pour Benjamin Netanyahu ?",
-      "summary": "Le 10 décembre, Gadi Eisenkot est devenu le quinzième Premier ministre israélien. Après 19 ans cumulés au pouvoir, Benjamin Netanyahu se retrouve donc évincé du pouvoir. Mais pour combien de temps ? Décryptage avec notre journaliste Ava Luq…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-isra%C3%ABl-quel-avenir-politique-pour-benjamin-netanyahu",
-      "published": "Il y a 1 h"
+      "title": "Aux Etats-Unis, un tireur a visé un centre islamique faisant un mort et un blessé, à Milwaukee, avant d'être abattu par un témoin",
+      "summary": "Agé de 19 ans, le tireur arborait une croix gammée sur son gilet pare-balles, a déclaré le chef de la police locale, lors d'une conférence de presse.",
+      "link": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
+      "title": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+      "summary": "Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 …",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ?",
+      "summary": "Plusieurs candidats à la présidentielle se sont rendus ou ont prévu de se rendre prochainement dans les territoires d'outre mer pour courtiser les électeurs. Mais se soucient-ils vraiment de ce qui se passe sur place? Françoise Vergès nous …",
+      "link": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+      "summary": "Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour d…",
+      "link": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
+      "summary": "Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre e…",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
+      "summary": "Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s'était entretenu avec son homologue russe, Vladimir Poutin…",
+      "link": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
+      "summary": "À Madagascar, l'ancien président Andry Rajoelina pourrait être jugé pour l'utilisation des fonds de lutte contre le Covid-19 et pour l'opacité de contrats miniers. Jeudi, l'Assemblée nationale a voté sa mise en accusation devant la Haute Co…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Art contemporain : Mariane Ibrahim, une galeriste qui redessine les frontières de l'art",
+      "summary": "De Seattle à Chicago, de Paris à Mexico, la galeriste franco-somalienne Mariane Ibrahim a construit une aventure artistique et entrepreneuriale internationale. Depuis 2012, elle défend notamment les artistes africains et afrodescendants, à …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-art-contemporain-mariane-ibrahim-une-galeriste-qui-redessine-les-fronti%C3%A8res-de-l-art",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
+      "summary": "\"Les services essentiels demeurent opérationnels et aucune revendication de vol n’a été faite\", précise le cabinet de la ministre de la Santé.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"A 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
+      "summary": "Vendredi 11 décembre, un hommage était ouvert au public à Langlade, dans le Gard, avant les obsèques de Valentin Rey. Le jeune homme de 22 ans a été tué le week-end dernier dans le centre-ville de Nîmes. Son père a pris la parole, affirmant…",
+      "link": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 8 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
       "title": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
       "summary": "Les autorités iraniennes n'en finissent plus d'annoncer des mesures d'urgence pour faire face à la pénurie de carburant dans un pays en proie à l'hiver. Mercredi 9 décembre, elles annonçaient une journée de fermeture générale, le lendemain …",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation",
-      "published": "Il y a 1 h"
+      "published": "Il y a 9 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -69,67 +129,7 @@
       "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
       "summary": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion …",
       "link": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Crise du logement : une bombe sociale prête à exploser ?",
-      "summary": "La crise du logement en Espagne a fortement contribué à la chute du gouvernement de Pedro Sanchez. Au Portugal aussi, des milliers de manifestants se sont mobilisés contre des prix de loyers devenus excessifs. En France, l'exécutif fait fac…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/la-semaine-de-l-%C3%A9co/20261211-crise-du-logement-une-bombe-sociale-pr%C3%AAte-%C3%A0-exploser",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
-      "summary": "",
-      "link": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Ukraine: une frappe russe à Zaporijjia fait plus d'une vingtaine de morts",
-      "summary": "Au moins 25 civils ont été tués vendredi 11 décembre dans deux frappes russes sur des transports publics à Zaporijjia, dans le sud de l'Ukraine, tandis qu'à Kiev, quatre militaires dont trois hauts gradés ont péri dans une « attaque terrori…",
-      "link": "https://www.rfi.fr/fr/europe/20261211-ukraine-une-frappe-russe-%C3%A0-zaporijjia-fait-plus-d-une-vingtaine-de-morts",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Quelles sont les mesures prioritaires de Gadi Eisenkot, le nouveau Premier ministre israélien ?",
-      "summary": "Successeur de Benyamin Nétanyahou à la tête du gouvernement israélien après les élections législatives, Gadi Eisenkot marque déjà une rupture avec son prédécesseur en durcissant le ton face aux exactions des colons les plus extrémistes.",
-      "link": "https://www.franceinfo.fr/monde/israel/quelles-sont-les-mesures-prioritaires-de-gadi-eisenkot-le-nouveau-premier-ministre-israelien_8325477.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Quel est le calendrier budgétaire, avec de nouvelles motions de censure débattues la semaine prochaine ?",
-      "summary": "L'examen du budget de la Sécurité sociale et de celui de l'Etat va se poursuivre à l'Assemblée nationale dès lundi. Le gouvernement devrait à nouveau recourir à plusieurs reprises à l'article 49.3 de la Constitution.",
-      "link": "https://www.franceinfo.fr/economie/budget/quel-est-le-calendrier-budgetaire-avec-de-nouvelles-motions-de-censure-debattues-la-semaine-prochaine_8324955.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
-      "summary": "Le chef du gouvernement a survécu, vendredi, aux deux premières offensives de la gauche contre le budget de la Sécurité sociale, grâce à la clémence du RN. Mais l'épreuve de force se poursuit : il a déclenché dans l'après-midi un second 49.…",
-      "link": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
-      "published": "Il y a 7 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -139,7 +139,7 @@
       "title": "En Bretagne, la contamination d’écoles au radon pousse parents et personnel éducatif à demander des comptes",
       "summary": "Le gaz radioactif, très présent dans les sols de la région, dépasse le seuil d’alerte dans nombre d’établissements scolaires. A Douarnenez, 95 parents ont choisi de porter plainte contre la municipalité, dénonçant un défaut d’information.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/11/en-bretagne-la-contamination-d-ecoles-au-radon-pousse-parents-et-personnel-educatif-a-demander-des-comptes_6820701_3244.html",
-      "published": "Il y a 8 h"
+      "published": "Il y a 16 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -149,7 +149,7 @@
       "title": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
       "summary": "Rejeté par sa mère et finalement accepté par ses congénères, le jeune macaque japonais est décédé au zoo d’Ichikawa, après avoir contracté une infection intestinale parasitaire. Son sort et l’attractivité qu’il suscitait avaient été dénoncé…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
-      "published": "Il y a 10 h"
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-0",
@@ -159,7 +159,7 @@
       "title": "«Le caca d’animaux marins, c’est de l’or !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
       "summary": "Thomas Miard développe sur d’anciens marais salants une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les rendements et minimiser l’impact sur l’eau et les milieux. Vert est allé à sa rencontre.",
       "link": "https://vert.eco/biodiversite/le-caca-danimaux-marins-cest-de-lor-sur-lile-de-re-cet-ancien-ingenieur-experimente-la-permaculture-marine/",
-      "published": "Il y a 11 h"
+      "published": "Il y a 19 h"
     },
     {
       "id": "bonpote-0",
@@ -169,7 +169,7 @@
       "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
       "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
       "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 12 h"
+      "published": "Il y a 19 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -179,7 +179,7 @@
       "title": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
       "summary": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
       "link": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
-      "published": "Il y a 13 h"
+      "published": "Il y a 20 h"
     },
     {
       "id": "vert-1",
