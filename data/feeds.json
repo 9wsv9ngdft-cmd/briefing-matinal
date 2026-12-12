@@ -1,24 +1,114 @@
 {
-  "updated_at": "2026-12-12T04:00:31.774389Z",
+  "updated_at": "2026-12-12T19:16:42.984674Z",
   "items": [
     {
-      "id": "rfi-3",
+      "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
-      "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot a réussi à évincer Benyamin Netanyahu. À travers le monde, beaucoup de pays expriment un certain soulagement. Côté palestinien, le président Mahmoud Abbas se dit prêt à coopérer avec le go…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-%C3%A0-gaza-les-palestiniens-prudents-apr%C3%A8s-l-arriv%C3%A9e-au-pouvoir-de-gadi-eisenkot",
-      "published": "Il y a 20 min"
+      "title": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
+      "summary": "L'usine d'explosifs Prva Iskra, située à Baric, près de Belgrade, a été ravagée par une puissante explosion dans la nuit du vendredi 11 au samedi 12 décembre. Selon un nouveau bilan provisoire des autorités serbes, la catastrophe a fait au …",
+      "link": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
+      "published": "Il y a 19 min"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Aux Etats-Unis, un tireur a visé un centre islamique faisant un mort et un blessé, à Milwaukee, avant d'être abattu par un témoin",
-      "summary": "Agé de 19 ans, le tireur arborait une croix gammée sur son gilet pare-balles, a déclaré le chef de la police locale, lors d'une conférence de presse.",
-      "link": "https://www.franceinfo.fr/monde/usa/fusillades-aux-etats-unis/aux-etats-unis-un-tireur-a-vise-un-centre-islamique-faisant-un-mort-et-un-blesse-a-milwaukee-avant-d-etre-abattu-par-un-temoin_8325993.html#xtor=RSS-3-[lestitres]",
+      "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
+      "summary": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
+      "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 22 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le PSG étouffe son voisin le Paris FC et assoit sa domination sur la Ligue 1",
+      "summary": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
+      "link": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
+      "summary": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
+      "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
+      "summary": "Une équipe d'explorateurs parcourt actuellement 3 400 kilomètres sans utiliser de combustibles fossiles pour se déplacer.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Explosions en Serbie : le pays décrète trois jours de deuil national",
+      "summary": "La Serbie décrète trois jours de deuil national après la mort d'une dizaine de personnes et des milliers de blessés à la suite d'explosions dans une usine à Baric. Nous en parlons avec notre chroniqueur Antoine Mariotti.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
+      "summary": "À Nairobi, le gouverneur Johnson Sakaja appelle la population à économiser l’eau face à la baisse des réserves. Le principal réservoir qui approvisionne la capitale n’est rempli qu’à 47,5 %, contre 84 % à la même période l’an dernier. La sa…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
+      "summary": "L’organisation de défense des droits de l'homme Human Rights Watch a publié vendredi 11 décembre une enquête sur ce qu’elle appelle une \"campagne de bombardements\" menée par le gouvernement éthiopien dans le sud du Tigré. L'enquête document…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
+      "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient d’adapter leurs pratiques.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
+      "summary": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs de contenus ?",
+      "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
+      "summary": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
       "published": "Il y a 4 h"
     },
     {
@@ -26,140 +116,80 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
-      "summary": "Le tireur qui a ouvert le feu vendredi 11 décembre dans un centre islamique de Milwaukee, dans le nord des États-Unis, a tué une personne et en a blessé une autre avant d'être abattu par un témoin, a annoncé la police. Le tireur, âgé de 19 …",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee",
+      "title": "Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever",
+      "summary": "La Belgique se retrouve avec un gouvernement démissionnaire. Le Premier ministre Bart De Wever a jeté l'éponge, samedi 12 décembre, après plusieurs mois de négociations budgétaires infructueuses au sein de sa coalition, une démission accept…",
+      "link": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
       "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Présidentielle 2027 : les outre-mer, simple réservoir de voix ?",
-      "summary": "Plusieurs candidats à la présidentielle se sont rendus ou ont prévu de se rendre prochainement dans les territoires d'outre mer pour courtiser les électeurs. Mais se soucient-ils vraiment de ce qui se passe sur place? Françoise Vergès nous …",
-      "link": "https://www.france24.com/fr/%C3%A9missions/la-question-qui-f%C3%A2che/20261211-pr%C3%A9sidentielle-2027-les-outre-mer-simple-r%C3%A9servoir-de-voix",
-      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
-      "summary": "Après un entretien téléphonique avec son homologue russe vendredi 11 décembre, Donald Trump a annoncé deux courtes trêves en Ukraine, au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers. Une troisième trêve, autour d…",
-      "link": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump",
+      "title": "L'ambassadeur israélien aux États-Unis démissionne après la chute de Benyamin Netanyahu",
+      "summary": "L'ambassadeur israélien aux États-Unis a annoncé son départ prochain, et ce au lendemain de l'arrivée de Gadi Eisenkot au poste de Premier ministre. Dans une lettre adressée à Gadi Eisenkot, Yechiel Leiter explique « la nécessité de dispose…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261212-l-ambassadeur-isra%C3%A9lien-aux-%C3%A9tats-unis-d%C3%A9missionne-apr%C3%A8s-la-chute-de-benyamin-netanyahu",
       "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-Unis et accepté par la Russie",
-      "summary": "Le président américain Donald Trump a assuré en début de soirée que Vladimir Poutine avait accepté une trêve le 31 décembre et le 1er janvier, et une autre les 6 et 7 janvier, dates du Noël orthodoxe. Une autre trêve autour du 25 décembre e…",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "\"Une chance pour arrêter la guerre\" : Zelensky soutient le projet de cessez-le-feu pour les fêtes",
-      "summary": "Le président ukrainien, Volodymyr Zelensky, a déclaré, vendredi, soutenir la proposition de cessez-le-feu formulée par Donald Trump pour les fêtes. Plus tôt, le président américain s'était entretenu avec son homologue russe, Vladimir Poutin…",
-      "link": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Madagascar: l’Assemblée nationale vote la mise en accusation de l'ancien président Andry Rajoelina",
-      "summary": "À Madagascar, l'ancien président Andry Rajoelina pourrait être jugé pour l'utilisation des fonds de lutte contre le Covid-19 et pour l'opacité de contrats miniers. Jeudi, l'Assemblée nationale a voté sa mise en accusation devant la Haute Co…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261211-madagascar-l-assembl%C3%A9e-nationale-vote-la-mise-en-accusation-de-l-ancien-pr%C3%A9sident-andry-rajoelina",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Art contemporain : Mariane Ibrahim, une galeriste qui redessine les frontières de l'art",
-      "summary": "De Seattle à Chicago, de Paris à Mexico, la galeriste franco-somalienne Mariane Ibrahim a construit une aventure artistique et entrepreneuriale internationale. Depuis 2012, elle défend notamment les artistes africains et afrodescendants, à …",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-art-contemporain-mariane-ibrahim-une-galeriste-qui-redessine-les-fronti%C3%A8res-de-l-art",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le ministère du Travail et de la Santé touché par une cyberattaque, pas de vol de données recensé à ce stade",
-      "summary": "\"Les services essentiels demeurent opérationnels et aucune revendication de vol n’a été faite\", précise le cabinet de la ministre de la Santé.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-du-travail-et-de-la-sante-touche-par-une-cyberattaque-pas-de-vol-de-donnees-recense-a-ce-stade_8325921.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"A 22 ans, perdre la vie pour une chose pareille... \" : un millier de personnes ont rendu hommage à Valentin Rey, tué à Nîmes à l'arme blanche",
-      "summary": "Vendredi 11 décembre, un hommage était ouvert au public à Langlade, dans le Gard, avant les obsèques de Valentin Rey. Le jeune homme de 22 ans a été tué le week-end dernier dans le centre-ville de Nîmes. Son père a pris la parole, affirmant…",
-      "link": "https://www.franceinfo.fr/faits-divers/a-22-ans-perdre-la-vie-pour-une-chose-pareille-un-millier-de-personnes-ont-rendu-hommage-a-valentin-rey-tue-a-nimes-a-l-arme-blanche_8325840.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "En Iran, les pénuries de gaz et de médicaments pourraient nourrir la contestation",
-      "summary": "Les autorités iraniennes n'en finissent plus d'annoncer des mesures d'urgence pour faire face à la pénurie de carburant dans un pays en proie à l'hiver. Mercredi 9 décembre, elles annonçaient une journée de fermeture générale, le lendemain …",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261211-en-iran-les-p%C3%A9nuries-de-gaz-et-de-m%C3%A9dicaments-pourraient-nourrir-la-contestation",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "A Abou Dhabi, la Conférence des Nations unies sur l’eau s’achève sur quelques notes d’espoir : « On sent que ça se structure »",
-      "summary": "Troisième du genre depuis 1977, un sommet de l’ONU sur l’eau s’est tenu aux Emirats arabes unis du 8 au 10 décembre. Il a enregistré des progrès sur la définition d’un cadre international de négociations autour des enjeux liés à la gestion …",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/11/a-abou-dhabi-la-conference-des-nations-unies-sur-l-eau-s-acheve-sur-quelques-notes-d-espoir-on-sent-que-ca-se-structure_6820758_3244.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Bretagne, la contamination d’écoles au radon pousse parents et personnel éducatif à demander des comptes",
-      "summary": "Le gaz radioactif, très présent dans les sols de la région, dépasse le seuil d’alerte dans nombre d’établissements scolaires. A Douarnenez, 95 parents ont choisi de porter plainte contre la municipalité, dénonçant un défaut d’information.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/11/en-bretagne-la-contamination-d-ecoles-au-radon-pousse-parents-et-personnel-educatif-a-demander-des-comptes_6820701_3244.html",
-      "published": "Il y a 16 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Punch, le macaque abandonné à la naissance et devenu star d’Internet, est mort dans son zoo au Japon",
-      "summary": "Rejeté par sa mère et finalement accepté par ses congénères, le jeune macaque japonais est décédé au zoo d’Ichikawa, après avoir contracté une infection intestinale parasitaire. Son sort et l’attractivité qu’il suscitait avaient été dénoncé…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/11/punch-le-macaque-abandonne-a-la-naissance-et-devenu-star-d-internet-est-mort-dans-son-zoo-au-japon_6820688_3244.html",
-      "published": "Il y a 17 h"
+      "title": "En France, la difficile course aux petits réacteurs nucléaires",
+      "summary": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Le caca d’animaux marins, c’est de l’or !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
-      "summary": "Thomas Miard développe sur d’anciens marais salants une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les rendements et minimiser l’impact sur l’eau et les milieux. Vert est allé à sa rencontre.",
+      "title": "Pourquoi Vert ne couvrira pas le meeting de David Lisnard",
+      "summary": "Vert est empêché de faire son travail journalistique par l'équipe de David Lisnard. Loup Espargilière, directeur de la rédaction, vous raconte les coulisses de ce mauvais sketch.",
+      "link": "https://vert.eco/politique/pourquoi-vert-ne-couvrira-pas-le-meeting-de-david-lisnard/",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
+      "summary": "Mi-décembre, Raphaël Glucksmann était le seul candidat à l’élection présidentielle à avoir évalué l’investissement public supplémentaire requis sur le quinquennat, qu’il chiffre à 200 milliards d’euros sur cinq ans, constate l’économiste, d…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
+      "published": "Il y a 10 h"
+    },
+    {
+      "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«Ça risque d’être très violent» : dans l’enclave espagnole de Ceuta, des exilés inquiets de l’arrivée de l’extrême droite au pouvoir",
+      "summary": "Dans ce territoire à la frontière avec le Maroc, le résultat des élections législatives espagnoles de novembre fait grand bruit. La victoire de la droite, avec le soutien de l’extrême droite xénophobe, alarme les milliers de personnes exilé…",
+      "link": "https://vert.eco/chaleurs-actuelles/ca-risque-detre-tres-violent-dans-lenclave-espagnole-de-ceuta-des-exiles-inquiets-de-larrivee-de-lextreme-droite-au-pouvoir/",
+      "published": "Il y a 13 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Serbie: onze morts et 1772 blessés après l'explosion d'une usine indique un nouveau bilan provisoire",
+      "summary": "Ce samedi 12 décembre 2026 au matin, plusieurs fortes déflagrations ont été entendues en provenance d'une usine d'explosifs située à une trentaine de kilomètres au sud-ouest de la capitale serbe, ont indiqué des médias locaux. Il y a onze m…",
+      "link": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs",
+      "published": "Il y a 13 h"
+    },
+    {
+      "id": "vert-2",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«Dans la mer, il n’y a que des ressources !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
+      "summary": "Thomas Miard développe sur d’anciens bassins ostréicoles une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les rendements et minimiser l’impact sur l’eau et les milieux. Vert est allé à sa rencont…",
       "link": "https://vert.eco/biodiversite/le-caca-danimaux-marins-cest-de-lor-sur-lile-de-re-cet-ancien-ingenieur-experimente-la-permaculture-marine/",
-      "published": "Il y a 19 h"
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-0",
@@ -169,37 +199,17 @@
       "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
       "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
       "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 19 h"
+      "published": "Il y a 1 j"
     },
     {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Aux Maldives, un cyclone touche terre, une première depuis 1878",
-      "summary": "Les autorités n’ont pour l’heure pas fait mention d’éventuelles victimes. Quelque 5 000 habitants de 30 îlots avaient été évacués en lieu sûr avant l’arrivée de la perturbation.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/11/aux-maldives-un-cyclone-touche-terre-une-premiere-depuis-1878_6820666_3210.html",
-      "published": "Il y a 20 h"
-    },
-    {
-      "id": "vert-1",
+      "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
       "title": "CNews, Relay, UGC… C’est quoi «Désarmer Bolloré», qui s’attaque aux entreprises du milliardaire d’extrême droite ?",
       "summary": "Cette semaine, la campagne citoyenne «Désarmer Bolloré» appelle à mener des actions partout en France pour empêcher l’industriel réactionnaire de peser sur la campagne présidentielle. Présentations.",
       "link": "https://vert.eco/rapports-de-force/cnews-relay-ugc-cest-quoi-desarmer-bollore-qui-sattaque-aux-entreprises-du-milliardaire-dextreme-droite/",
-      "published": "Il y a 1 j"
-    },
-    {
-      "id": "vert-2",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "La population française de loups augmente fortement, à la surprise générale",
-      "summary": "La population française de loups gris est estimée à environ 1 360 animaux au sortir de l’hiver 2025, selon les données dévoilées ce jeudi par l’Office français de la biodiversité. Un chiffre en nette hausse par rapport aux années précédente…",
-      "link": "https://vert.eco/biodiversite/la-population-francaise-de-loups-augmente-fortement-a-la-surprise-generale/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-1",
@@ -209,7 +219,7 @@
       "title": "Pourquoi la France est un paradis fiscal",
       "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
       "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-2",
@@ -219,17 +229,7 @@
       "title": "L’écologie, angle mort de la santé high tech",
       "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
       "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
-      "published": "Il y a 1 j"
-    },
-    {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«On est très inquiets pour notre santé» : le choc après les révélations de Vert sur une pollution record aux PFAS dans l’Indre",
-      "summary": "Depuis la publication de notre enquête, des habitant·es d’Arthon prennent la mesure de leur potentielle exposition aux «polluants éternels» pendant des décennies. Vert a discuté avec celles et ceux qui vivent près de l’usine d’où le scandal…",
-      "link": "https://vert.eco/sante-environnement/on-est-tres-inquiets-pour-notre-sante-le-choc-apres-les-revelations-de-vert-sur-une-pollution-record-aux-pfas-dans-lindre/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-3",
@@ -239,7 +239,7 @@
       "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
       "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
       "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     }
   ]
 }
