@@ -1,105 +1,155 @@
 {
-  "updated_at": "2026-12-13T09:01:00.895327Z",
+  "updated_at": "2026-12-13T18:49:52.373108Z",
   "items": [
     {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "Serbie: après l'explosion de l'usine Prva Iskra, le pays se mobilise pour les sinistrés",
-      "summary": "Au lendemain de l'explosion d'une usine d'explosifs à Baric, à une trentaine de kilomètres au sud de Belgrade, le bilan s'élève à 11 morts et plus de 1 800 blessés. Alors que les recherches se poursuivent dans ce bourg de 6 000 habitants pr…",
-      "link": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s",
-      "published": "Il y a 5 min"
+      "title": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
+      "summary": "Depuis le durcissement de la loi réprimant l’homosexualité, les arrestations et les poursuites se poursuivent au Sénégal. À Louga, 32 personnes doivent comparaître le 14 décembre devant le tribunal correctionnel pour \"acte contre nature\" et…",
+      "link": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
+      "published": "Il y a 2 min"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
-      "summary": "Edouard Geffray, interrogé dimanche sur France Inter, indique par ailleurs que \"330 membres du personnel et plus de 600 élèves\" ont été blessés depuis le début du mouvement.",
-      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 20 min"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Serbie : deuil national de trois jours après l'explosion meurtrière",
-      "summary": "La Serbie entame dimanche un deuil national de trois jours, au lendemain de l'explosion cataclysmique dans une usine près de Belgrade qui a fait au moins 11 morts, près de 1 800 blessés et pulvérisé des dizaines de maisons. Les explications…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Présidentielle 2027 : les militants écologistes votent sur l'accord de coalition avec Jean-Luc Mélenchon, le résultat connu à 10 heures ce dimanche",
-      "summary": "Marine Tondelier s'est elle-même prononcée pour le retrait de sa candidature autonome, avant le résultat de la consultation des militants de son parti, dont le résultat doit être annoncé dimanche matin.",
-      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Fusillée à 15 ans à Varsovie : de mère en fille, l'histoire d'une survivante de la barbarie nazie",
-      "summary": "En août 1944, se déroulait l'insurrection de Varsovie. Précipitée au cœur de ce soulèvement armé, Jolanda, résistante polonaise de 15 ans, est fusillée. Mais l'adolescente survit miraculeusement, malgré une balle dans la tête. Quatre-vingts…",
-      "link": "https://www.france24.com/fr/europe/20261213-fusillee-15-ans-varsovie-mere-fille-histoire-survivante-barbarie-nazie-seconde-guerre-mondiale",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
-      "summary": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
-      "summary": "Le candidat ultralibéral David Lisnard tient dimanche son premier grand meeting à Lyon, où 12 000 personnes sont attendues. Le maire de Cannes entend consolider sa campagne avant la trêve de Noël et se poser en \"meilleur antidote\" au duel a…",
-      "link": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
-      "published": "Il y a 2 h"
+      "title": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
+      "summary": "Les handballeuses tricolores se sont battues mais ont du finalement s'incliner 23-22 face à des Allemandes très solides, dimanche.",
+      "link": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 12 min"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
-      "summary": "La Serbie observe à partir de dimanche un deuil national de trois jours après la violente déflagration survenue samedi dans la nuit, dans une usine d'explosifs près de Belgrade, faisant au moins onze personnes sont mortes et près de 1 800 b…",
-      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
+      "summary": "Au lendemain de l'explosion dévastatrice d'une usine d'explosifs près de Belgrade, qui a fait au moins 14 morts et près de 1 800 blessés, les habitants se mobilisent pour venir en aide aux victimes. Entre tristesse, colère et solidarité, de…",
+      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 21 min"
     },
     {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "Liban: la mobilisation du Hezbollah contre le pouvoir s'étend, violents affrontements à Beyrouth",
-      "summary": "Au Liban, de violents affrontements se sont produits samedi 12 décembre aux environs du Grand Sérail, qui abrite le siège du gouvernement, dans le centre-ville de Beyrouth, entre des partisans du Hezbollah et les forces de l'ordre. Les mani…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261213-liban-la-mobilisation-du-hezbollah-contre-le-pouvoir-s-%C3%A9tend-violents-affrontements-%C3%A0-beyrouth",
-      "published": "Il y a 2 h"
+      "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+      "summary": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l'extrême-gauche\" ainsi que le \"meurtre atroce\" dans la même ville du milita…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
+      "published": "Il y a 21 min"
     },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
-      "summary": "Et si les IA communiquaient entre elles ? Le patron de Microsoft a évoqué ce concept, qui rend potentiellement les raisonnements et le mode de pensée des agents moins clairs pour les humains. Non sans poser certains risques.",
-      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]",
+      "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
+      "summary": "La présidente de la Commission européenne s'est entretenue dimanche avec le nouveau Premier ministre israélien.",
+      "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 46 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
+      "summary": "David Lisnard a vanté dimanche à Lyon, lors de son premier meeting à Lyon, sa candidature comme celle \"du vent de la liberté\" devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle en éliminant…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
+      "published": "Il y a 53 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
+      "summary": "Le candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l'entourage du maire de Cannes. Franceinfo est allé à la rencontre de ses supporters.",
+      "link": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 54 min"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
+      "summary": "BeIN Sports a remporté, le 8 décembre, l'appel d'offres des droits TV du championnat de France face à Disney+. Le groupe audiovisuel diffusera la Ligue 1 sur la période 2027-2032 en échange de 300 millions d'euros par an. Pour Vincent Chaud…",
+      "link": "https://www.rfi.fr/fr/sports/20261213-ligue-1-l-attribution-des-droits-tv-%C3%A0-bein-sports-pas-la-meilleure-solution-mais-la-moins-mauvaise",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Deux évasions en un mois: en Belgique, la prison ultramoderne de Haren ne tient pas ses promesses",
+      "summary": "Une évasion rocambolesque a eu lieu en Belgique, le 6 décembre, à la prison de Haren. Une détenue de 44 ans a pris la place de sa fille de 15 ans lors d'une visite et s'est enfuie. Jessica Lancini figure désormais parmi les personnes les pl…",
+      "link": "https://www.rfi.fr/fr/europe/20261213-deux-%C3%A9vasions-en-un-mois-en-belgique-la-prison-ultramoderne-de-haren-ne-tient-pas-ses-promesses",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "L'acteur américain Lee Majors, star de «L'Homme qui valait trois milliards», est mort à 87 ans",
+      "summary": "L'acteur américain Lee Majors, star des séries télévisées L'Homme qui valait trois milliards et L'Homme qui tombe à pic dans les années 1970 et 1980, est mort à l'âge de 87 ans, rapportent dimanche 13 décembre des médias américains.",
+      "link": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans",
       "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "France : focus sur la fertilité, un enjeu de santé publique",
+      "summary": "Une question sociale devenue éminemment politique : on se souvient tous ici, en France, de la déclaration du président de la République appelant au \"réarmement démographique\", mais l'État en donne-t-il vraiment les moyens ? Nous dressons av…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-france-focus-sur-la-fertilit%C3%A9-un-enjeu-de-sant%C3%A9-publique",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
+      "summary": "Sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, de l’air comprimé a été injecté dans les ballasts du navire vendredi 11 décembre, une semaine après son arrivée au port, préalable au pompage des 7 000 tonnes d…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza",
+      "summary": "Nouveau ton pour la diplomatie israélienne. À peine installé au ministère des Affaires étrangères, Yaïr Lapid sonne la fin de la politique de la chaise vide. Lors d'une passation de pouvoir tendue avec son prédécesseur Gideon Sa'ar, le nouv…",
+      "link": "https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026",
+      "summary": "« Les loups n’attendent pas le 1ᵉʳ janvier pour attaquer nos troupeaux ! Il était inconcevable de laisser les éleveurs sans moyens de défense », a salué la Fédération nationale ovine. Au total, 227 loups ont été abattus en 2026, en date de …",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
+      "summary": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
+      "published": "Il y a 11 h"
     },
     {
       "id": "vert-0",
@@ -109,67 +159,17 @@
       "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
       "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir la boisson la plus vertueuse, Vert vous aide à vous y retrouver parmi les différents labe…",
       "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "En Transnistrie, le paradoxe d'une élection présidentielle «à la fois importante et non reconnue»",
-      "summary": "Ce dimanche 13 décembre 2026, les habitants de la Transnistrie sont appelés à élire leur président. Cette région séparatiste prorusse, coincée entre la Moldavie et l'Ukraine, a fait sécession au début des années 1990 après l'effondrement de…",
-      "link": "https://www.rfi.fr/fr/europe/20261213-transnistrie-le-paradoxe-d-une-%C3%A9lection-pr%C3%A9sidentielle-%C3%A0-la-fois-importante-et-non-reconnue",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
-      "summary": "La Serbie observe trois jours de deuil national, de dimanche à mardi, au lendemain des explosions meurtrières survenues dans une usine d'explosifs à Baric, près de Belgrade. Au moins 11 personnes sont mortes et 1 800 autres blessées, selon …",
-      "link": "https://www.france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv",
-      "summary": "Quelques jours après l'investiture du gouvernement de Gadi Eisenkot, des milliers de manifestants de droite se sont rassemblés, samedi 12 décembre au soir, à Tel-Aviv, à l'appel de Benyamin Netanyahu. La mobilisation, organisée au carrefour…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-      "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut natio…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
       "published": "Il y a 12 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
-      "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient de faire évoluer leurs pratiques.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
-      "published": "Il y a 17 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
-      "summary": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
-      "published": "Il y a 17 h"
+      "title": "Le Pérou a perdu près de 60 % de sa surface glaciaire en soixante-deux ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu, et depuis 1962 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut nation…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "published": "Il y a 22 h"
     },
     {
       "id": "vert-1",
@@ -179,7 +179,7 @@
       "title": "Pourquoi Vert ne couvrira pas le meeting de David Lisnard",
       "summary": "Vert est empêché de faire son travail journalistique par l'équipe de David Lisnard. Loup Espargilière, directeur de la rédaction, vous raconte les coulisses de ce mauvais sketch.",
       "link": "https://vert.eco/politique/pourquoi-vert-ne-couvrira-pas-le-meeting-de-david-lisnard/",
-      "published": "Il y a 22 h"
+      "published": "Il y a 1 j"
     },
     {
       "id": "vert-2",
@@ -219,7 +219,7 @@
       "title": "Pourquoi la France est un paradis fiscal",
       "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
       "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-2",
