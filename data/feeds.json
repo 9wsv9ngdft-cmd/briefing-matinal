@@ -1,195 +1,205 @@
 {
-  "updated_at": "2026-12-12T20:31:41.256533Z",
+  "updated_at": "2026-12-13T09:01:00.895327Z",
   "items": [
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-      "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut natio…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
-      "published": "Il y a 2 min"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Explosions dans une usine en Serbie : le gouvernement décrète trois jours de deuil national, au moins 11 morts selon le dernier bilan",
-      "summary": "Une série de déflagrations a eu lieu dans une usine d'explosifs, à une trentaine de kilomètres de Belgrade, dans la nuit de vendredi à samedi.",
-      "link": "https://www.franceinfo.fr/monde/direct-explosions-dans-une-usine-en-serbie-l-union-europeenne-est-prete-a-apporter-toute-l-aide-necessaire-promet-ursula-von-der-leyen_8326452.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 38 min"
+      "title": "Serbie: après l'explosion de l'usine Prva Iskra, le pays se mobilise pour les sinistrés",
+      "summary": "Au lendemain de l'explosion d'une usine d'explosifs à Baric, à une trentaine de kilomètres au sud de Belgrade, le bilan s'élève à 11 morts et plus de 1 800 blessés. Alors que les recherches se poursuivent dans ce bourg de 6 000 habitants pr…",
+      "link": "https://www.rfi.fr/fr/europe/20261213-serbie-apr%C3%A8s-l-explosion-de-l-usine-prva-iskra-le-pays-se-mobilise-pour-les-sinistr%C3%A9s",
+      "published": "Il y a 5 min"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "L'effort supplémentaire de 4 milliards d'euros pour le budget 2027 reposera, pour \"plus de la moitié\" sur l'Etat et ses opérateurs",
-      "summary": "Sébastien Lecornu avait annoncé ces coupes supplémentaires dans la semaine, afin de tenir l'objectif de déficit public à 5 % du PIB.",
-      "link": "https://www.franceinfo.fr/economie/budget/l-effort-supplementaire-de-4-milliards-d-euros-pour-le-budget-2027-reposera-pour-plus-de-la-moitie-sur-l-etat-et-ses-operateurs_8327028.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 42 min"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Serbie: que sait-on de Prva Iskra, l'usine d'explosifs dévastée par une explosion?",
-      "summary": "L'usine d'explosifs Prva Iskra, située à Baric, près de Belgrade, a été ravagée par une puissante explosion dans la nuit du vendredi 11 au samedi 12 décembre. Selon un nouveau bilan provisoire des autorités serbes, la catastrophe a fait au …",
-      "link": "https://www.rfi.fr/fr/europe/20261212-serbie-que-sait-on-de-prva-iskra-l-usine-d-explosifs-d%C3%A9vast%C3%A9e-par-une-explosion",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "En Belgique, le roi Philippe a accepté la démission du Premier ministre Bart De Wever, après l'échec de discussions budgétaires, plongeant le pays dans la crise",
-      "summary": "Le conservateur flamand avait déjà tenté de démissionner début novembre, face à l'impossibilité de trouver un accord sur le budget avec les cinq partis de sa coalition.",
-      "link": "https://www.franceinfo.fr/monde/europe/belgique/en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-apres-l-echec-de-discussions-budgetaires-plongeant-le-pays-dans-la-crise_8326737.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+      "summary": "Edouard Geffray, interrogé dimanche sur France Inter, indique par ailleurs que \"330 membres du personnel et plus de 600 élèves\" ont été blessés depuis le début du mouvement.",
+      "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 20 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Antarctique : des explorateurs parcourent plus de 3 000 kilomètres en 80 jours",
-      "summary": "Une équipe d'explorateurs parcourt actuellement 3 400 kilomètres sans utiliser de combustibles fossiles pour se déplacer.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-antarctique-des-explorateurs-parcourent-plus-de-3-000-kilom%C3%A8tres-en-80-jours",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Explosions en Serbie : le pays décrète trois jours de deuil national",
-      "summary": "La Serbie décrète trois jours de deuil national après la mort d'une dizaine de personnes et des milliers de blessés à la suite d'explosions dans une usine à Baric. Nous en parlons avec notre chroniqueur Antoine Mariotti.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Kenya : Nairobi pourrait manquer d'eau d'ici avril 2027",
-      "summary": "À Nairobi, le gouverneur Johnson Sakaja appelle la population à économiser l’eau face à la baisse des réserves. Le principal réservoir qui approvisionne la capitale n’est rempli qu’à 47,5 %, contre 84 % à la même période l’an dernier. La sa…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-kenya-nairobi-pourrait-manquer-d-eau-d-ici-avril-2027",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Éthiopie : Human Rights Watch documente de potentiels crimes de guerre au Tigré",
-      "summary": "L’organisation de défense des droits de l'homme Human Rights Watch a publié vendredi 11 décembre une enquête sur ce qu’elle appelle une \"campagne de bombardements\" menée par le gouvernement éthiopien dans le sud du Tigré. L'enquête document…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261212-%C3%A9thiopie-human-rights-watch-documente-de-potentiels-crimes-de-guerre-au-tigr%C3%A9",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
-      "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient d’adapter leurs pratiques.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
-      "published": "Il y a 4 h"
+      "title": "Serbie : deuil national de trois jours après l'explosion meurtrière",
+      "summary": "La Serbie entame dimanche un deuil national de trois jours, au lendemain de l'explosion cataclysmique dans une usine près de Belgrade qui a fait au moins 11 morts, près de 1 800 blessés et pulvérisé des dizaines de maisons. Les explications…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-serbie-deuil-national-de-trois-jours-apr%C3%A8s-l-explosion-meurtri%C3%A8re",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Invitations à des meetings, participation à des émissions, échanges avec les équipes de campagne… Comment les partis politiques cherchent à séduire les influenceurs",
-      "summary": "À quelques mois de la présidentielle de 2027, les partis politiques courtisent les influenceurs pour toucher de nouveaux électeurs. Jusqu'où peuvent-ils aller dans leurs relations avec ces créateurs de contenus ?",
-      "link": "https://www.franceinfo.fr/elections/invitations-a-des-meetings-participation-a-des-emissions-echanges-avec-les-equipes-de-campagne-comment-les-partis-politiques-cherchent-a-seduire-les-influenceurs-pour-la-presidentielle-2027_8323920.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "title": "Présidentielle 2027 : les militants écologistes votent sur l'accord de coalition avec Jean-Luc Mélenchon, le résultat connu à 10 heures ce dimanche",
+      "summary": "Marine Tondelier s'est elle-même prononcée pour le retrait de sa candidature autonome, avant le résultat de la consultation des militants de son parti, dont le résultat doit être annoncé dimanche matin.",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "lemonde_planete-2",
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Fusillée à 15 ans à Varsovie : de mère en fille, l'histoire d'une survivante de la barbarie nazie",
+      "summary": "En août 1944, se déroulait l'insurrection de Varsovie. Précipitée au cœur de ce soulèvement armé, Jolanda, résistante polonaise de 15 ans, est fusillée. Mais l'adolescente survit miraculeusement, malgré une balle dans la tête. Quatre-vingts…",
+      "link": "https://www.france24.com/fr/europe/20261213-fusillee-15-ans-varsovie-mere-fille-histoire-survivante-barbarie-nazie-seconde-guerre-mondiale",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
-      "summary": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
-      "published": "Il y a 5 h"
+      "title": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
+      "summary": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "Crise budgétaire en Belgique: le roi Philippe a accepté la démission du gouvernement De Wever",
-      "summary": "La Belgique se retrouve avec un gouvernement démissionnaire. Le Premier ministre Bart De Wever a jeté l'éponge, samedi 12 décembre, après plusieurs mois de négociations budgétaires infructueuses au sein de sa coalition, une démission accept…",
-      "link": "https://www.rfi.fr/fr/europe/20261212-crise-budg%C3%A9taire-en-belgique-le-roi-philippe-a-accept%C3%A9-la-d%C3%A9mission-du-gouvernement-de-wever",
-      "published": "Il y a 5 h"
+      "title": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
+      "summary": "Le candidat ultralibéral David Lisnard tient dimanche son premier grand meeting à Lyon, où 12 000 personnes sont attendues. Le maire de Cannes entend consolider sa campagne avant la trêve de Noël et se poser en \"meilleur antidote\" au duel a…",
+      "link": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"C'était comme un film d'horreur\" : en Serbie, la solidarité s'organise dans les villes voisines de l'usine soufflée par une explosion",
+      "summary": "La Serbie observe à partir de dimanche un deuil national de trois jours après la violente déflagration survenue samedi dans la nuit, dans une usine d'explosifs près de Belgrade, faisant au moins onze personnes sont mortes et près de 1 800 b…",
+      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/reportage-c-etait-comme-un-film-d-horreur-en-serbie-la-solidarite-s-organise-dans-les-villes-voisines-de-l-usine-soufflee-par-une-explosion_8141603.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "L'ambassadeur israélien aux États-Unis démissionne après la chute de Benyamin Netanyahu",
-      "summary": "L'ambassadeur israélien aux États-Unis a annoncé son départ prochain, et ce au lendemain de l'arrivée de Gadi Eisenkot au poste de Premier ministre. Dans une lettre adressée à Gadi Eisenkot, Yechiel Leiter explique « la nécessité de dispose…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261212-l-ambassadeur-isra%C3%A9lien-aux-%C3%A9tats-unis-d%C3%A9missionne-apr%C3%A8s-la-chute-de-benyamin-netanyahu",
-      "published": "Il y a 6 h"
+      "title": "Liban: la mobilisation du Hezbollah contre le pouvoir s'étend, violents affrontements à Beyrouth",
+      "summary": "Au Liban, de violents affrontements se sont produits samedi 12 décembre aux environs du Grand Sérail, qui abrite le siège du gouvernement, dans le centre-ville de Beyrouth, entre des partisans du Hezbollah et les forces de l'ordre. Les mani…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261213-liban-la-mobilisation-du-hezbollah-contre-le-pouvoir-s-%C3%A9tend-violents-affrontements-%C3%A0-beyrouth",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En France, la difficile course aux petits réacteurs nucléaires",
-      "summary": "Parallèlement à de plus grands chantiers, l’exécutif mise sur des réacteurs nucléaires de moindre puissance. Principalement destinés à la production de chaleur, cinq projets se détachent, mais doivent encore surmonter d’importants obstacles…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
-      "published": "Il y a 7 h"
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Un langage que les humains ne comprennent pas\" : pourquoi le \"neuralese\", utilisé par les intelligences artificielles, inquiète les spécialistes",
+      "summary": "Et si les IA communiquaient entre elles ? Le patron de Microsoft a évoqué ce concept, qui rend potentiellement les raisonnements et le mode de pensée des agents moins clairs pour les humains. Non sans poser certains risques.",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/un-langage-que-les-humains-ne-comprennent-pas-pourquoi-le-neuralese-utilise-par-les-intelligences-artificielles-inquiete-les-specialistes_8324838.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Pourquoi Vert ne couvrira pas le meeting de David Lisnard",
-      "summary": "Vert est empêché de faire son travail journalistique par l'équipe de David Lisnard. Loup Espargilière, directeur de la rédaction, vous raconte les coulisses de ce mauvais sketch.",
-      "link": "https://vert.eco/politique/pourquoi-vert-ne-couvrira-pas-le-meeting-de-david-lisnard/",
-      "published": "Il y a 10 h"
+      "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
+      "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir la boisson la plus vertueuse, Vert vous aide à vous y retrouver parmi les différents labe…",
+      "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
+      "published": "Il y a 3 h"
     },
     {
-      "id": "vert-1",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«Ça risque d’être très violent» : dans l’enclave espagnole de Ceuta, des exilés inquiets de l’arrivée de l’extrême droite au pouvoir",
-      "summary": "Dans ce territoire à la frontière avec le Maroc, le résultat des élections législatives espagnoles de novembre fait grand bruit. La victoire de la droite, avec le soutien de l’extrême droite xénophobe, alarme les milliers de personnes exilé…",
-      "link": "https://vert.eco/chaleurs-actuelles/ca-risque-detre-tres-violent-dans-lenclave-espagnole-de-ceuta-des-exiles-inquiets-de-larrivee-de-lextreme-droite-au-pouvoir/",
-      "published": "Il y a 14 h"
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "En Transnistrie, le paradoxe d'une élection présidentielle «à la fois importante et non reconnue»",
+      "summary": "Ce dimanche 13 décembre 2026, les habitants de la Transnistrie sont appelés à élire leur président. Cette région séparatiste prorusse, coincée entre la Moldavie et l'Ukraine, a fait sécession au début des années 1990 après l'effondrement de…",
+      "link": "https://www.rfi.fr/fr/europe/20261213-transnistrie-le-paradoxe-d-une-%C3%A9lection-pr%C3%A9sidentielle-%C3%A0-la-fois-importante-et-non-reconnue",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Sous le choc après une explosion meurtrière, la Serbie entre en deuil national",
+      "summary": "La Serbie observe trois jours de deuil national, de dimanche à mardi, au lendemain des explosions meurtrières survenues dans une usine d'explosifs à Baric, près de Belgrade. Au moins 11 personnes sont mortes et 1 800 autres blessées, selon …",
+      "link": "https://www.france24.com/fr/europe/20261213-sous-le-choc-apr%C3%A8s-une-explosion-meurtri%C3%A8re-la-serbie-entre-en-deuil-national",
+      "published": "Il y a 7 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Serbie: onze morts et 1772 blessés après l'explosion d'une usine indique un nouveau bilan provisoire",
-      "summary": "Ce samedi 12 décembre 2026 au matin, plusieurs fortes déflagrations ont été entendues en provenance d'une usine d'explosifs située à une trentaine de kilomètres au sud-ouest de la capitale serbe, ont indiqué des médias locaux. Il y a onze m…",
-      "link": "https://www.rfi.fr/fr/europe/20261212-serbie-plusieurs-fortes-explosions-entendues-pr%C3%A8s-d-une-usine-d-explosifs",
-      "published": "Il y a 14 h"
+      "title": "Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv",
+      "summary": "Quelques jours après l'investiture du gouvernement de Gadi Eisenkot, des milliers de manifestants de droite se sont rassemblés, samedi 12 décembre au soir, à Tel-Aviv, à l'appel de Benyamin Netanyahu. La mobilisation, organisée au carrefour…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv",
+      "published": "Il y a 10 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
+      "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut natio…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
+      "published": "Il y a 12 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La filière des sapins de Noël, sévèrement touchée par la sécheresse et les canicules, cherche à s’adapter au changement climatique",
+      "summary": "Les producteurs français d’arbres de Noël ont perdu de nombreux jeunes plants en 2026. Une situation dont les effets risquent de perdurer alors que les professionnels essaient de faire évoluer leurs pratiques.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/12/la-filiere-des-sapins-de-noel-severement-touchee-par-la-secheresse-et-les-canicules-cherche-a-s-adapter-au-changement-climatique_6821183_3244.html",
+      "published": "Il y a 17 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Catastrophes naturelles : promulgation de la loi introduisant la « réparation résiliente », qui permet de mieux reconstruire",
+      "summary": "Ce texte permet, quand il y a reconnaissance de catastrophe naturelle, d’utiliser des indemnités d’assurance non plus seulement pour reconstruire à l’identique, mais aussi pour des travaux plus chers, mieux adaptés aux risques climatiques.",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/12/catastrophes-naturelles-promulgation-de-la-loi-introduisant-la-reparation-resiliente-qui-permet-de-mieux-reconstruire_6821181_823448.html",
+      "published": "Il y a 17 h"
+    },
+    {
+      "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Pourquoi Vert ne couvrira pas le meeting de David Lisnard",
+      "summary": "Vert est empêché de faire son travail journalistique par l'équipe de David Lisnard. Loup Espargilière, directeur de la rédaction, vous raconte les coulisses de ce mauvais sketch.",
+      "link": "https://vert.eco/politique/pourquoi-vert-ne-couvrira-pas-le-meeting-de-david-lisnard/",
+      "published": "Il y a 22 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
+      "title": "«Ça risque d’être très violent» : dans l’enclave espagnole de Ceuta, des exilés inquiets de l’arrivée de l’extrême droite au pouvoir",
+      "summary": "Dans ce territoire à la frontière avec le Maroc, le résultat des élections législatives espagnoles de novembre fait grand bruit. La victoire de la droite, avec le soutien de l’extrême droite xénophobe, alarme les milliers de personnes exilé…",
+      "link": "https://vert.eco/chaleurs-actuelles/ca-risque-detre-tres-violent-dans-lenclave-espagnole-de-ceuta-des-exiles-inquiets-de-larrivee-de-lextreme-droite-au-pouvoir/",
+      "published": "Il y a 1 j"
+    },
+    {
+      "id": "vert-3",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
       "title": "«Dans la mer, il n’y a que des ressources !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
       "summary": "Thomas Miard développe sur d’anciens bassins ostréicoles une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les rendements et minimiser l’impact sur l’eau et les milieux. Vert est allé à sa rencont…",
       "link": "https://vert.eco/biodiversite/le-caca-danimaux-marins-cest-de-lor-sur-lile-de-re-cet-ancien-ingenieur-experimente-la-permaculture-marine/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-0",
@@ -199,16 +209,6 @@
       "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
       "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
       "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 1 j"
-    },
-    {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "CNews, Relay, UGC… C’est quoi «Désarmer Bolloré», qui s’attaque aux entreprises du milliardaire d’extrême droite ?",
-      "summary": "Cette semaine, la campagne citoyenne «Désarmer Bolloré» appelle à mener des actions partout en France pour empêcher l’industriel réactionnaire de peser sur la campagne présidentielle. Présentations.",
-      "link": "https://vert.eco/rapports-de-force/cnews-relay-ugc-cest-quoi-desarmer-bollore-qui-sattaque-aux-entreprises-du-milliardaire-dextreme-droite/",
       "published": "Il y a 2 j"
     },
     {
@@ -229,7 +229,7 @@
       "title": "L’écologie, angle mort de la santé high tech",
       "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
       "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-3",
@@ -239,7 +239,7 @@
       "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
       "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
       "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
-      "published": "Il y a 3 j"
+      "published": "Il y a 4 j"
     }
   ]
 }
