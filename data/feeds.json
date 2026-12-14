@@ -1,25 +1,85 @@
 {
-  "updated_at": "2026-12-13T18:49:52.373108Z",
+  "updated_at": "2026-12-14T02:23:56.629648Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Être homosexuel au Sénégal : \"Je n'ai pas choisi de souffrir comme ça\"",
-      "summary": "Depuis le durcissement de la loi réprimant l’homosexualité, les arrestations et les poursuites se poursuivent au Sénégal. À Louga, 32 personnes doivent comparaître le 14 décembre devant le tribunal correctionnel pour \"acte contre nature\" et…",
-      "link": "https://www.france24.com/fr/afrique/20261213-%C3%AAtre-homosexuel-senegal-sonko-je-n-ai-pas-choisi-souffrir-lgbt",
-      "published": "Il y a 2 min"
+      "title": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\"",
+      "summary": "Dans Présidentielle 2027, nos invités Emilie Zapalski, Stéphane Vernay et Richard Werly reviennent sur le premier grand meeting de campagne de David Lisnard à Lyon. Ils commentent également le déplacement de Jean-Luc Mélenchon et Marine Le …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-2027-pour-l-instant-david-lisnard-a-tout-int%C3%A9r%C3%AAt-%C3%A0-rester-flou",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "A Table ! Un repas de Noël avec le chef étoilé Jean-François Rouquette",
+      "summary": "A l'occasion des fêtes de fin d'année, France 24 reçoit le chef étoilé Jean-François Rouquette. Il officie depuis près de 20 ans dans le restaurant gastronomique du Park Hyatt, Pur'. Aujourd'hui il nous livre quelques secrets de cuisine.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-a-table-un-repas-de-no%C3%ABl-avec-le-chef-%C3%A9toil%C3%A9-jean-fran%C3%A7ois-rouquette",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "En Moldavie, un tiers des foyers encore privés d'eau courante",
+      "summary": "La Moldavie a lancé cette année un vaste programme pour améliorer l'accès de sa population à l'eau. En 2024, seuls 70% des logements étaient raccordés au réseau public d'alimentation en eau. D'ici à 2030, le gouvernement promet une eau sûre…",
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261213-en-moldavie-un-tiers-des-foyers-encore-priv%C3%A9s-d-eau-courante",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "VTT : il danse avec la peur ! Nicolas Fleury saute sur les toits de Paris",
+      "summary": "L'ancien champion du monde junior de VTT Trial Nicolas Fleury a réalisé un défi exceptionnel: sauter sur les toits de Paris avec son VTT, 26 mètres au-dessus du vide. Un exploit qu'il raconte dans son film \"Danse avec la peur\". Il ouvre une…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-vtt-il-danse-avec-la-peur-nicolas-fleury-saute-sur-les-toits-de-paris",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Bruno Braquehais, le photographe de la Commune",
+      "summary": "Il a produit les photographies les plus célèbres de l’un des plus grands événements de l’Histoire de France. Voici Bruno Braquehais, premier photoreporter français, et témoin de la Commune.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-bruno-braquehais-premier-photoreporter-photojournaliste-photographe-commune-paris-france-photographie-histoire-culture-prime",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Sur le fil, l'équipe de France s'incline contre l'Allemagne mais conserve ses chances de qualification en demi-finale de l'Euro de handball",
-      "summary": "Les handballeuses tricolores se sont battues mais ont du finalement s'incliner 23-22 face à des Allemandes très solides, dimanche.",
-      "link": "https://www.franceinfo.fr/sports/handball/sur-le-fil-l-equipe-de-france-s-incline-contre-l-allemagne-mais-conserve-ses-chances-de-qualification-en-demi-finale-de-l-euro-de-handball_8327997.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 12 min"
+      "title": "\"Privilégier le nombre de vies que vous pouvez sauver\" : un médecin raconte l'horreur de Crans-Montana",
+      "summary": "Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il a appris que l’incendie s’était déclaré dans un bar. Il s'est précipité sur…",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible Jean-Luc Mélenchon",
+      "summary": "David Lisnard a organisé à Lyon, dimanche 13 décembre, son premier grand meeting de campagne devant 15 000 personnes. Un rassemblement XXL dont le candidat de la droite libérale a voulu faire un moment fort de sa campagne : le point de dépa…",
+      "link": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique",
+      "summary": "Réunis à Abuja, au Nigeria, pour le 70e sommet ordinaire de la Communauté économique des États de l'Afrique de l'Ouest (Cédéao), les chefs d'État et de gouvernement ont annoncé, dimanche 13 décembre, plusieurs décisions, notamment la créati…",
+      "link": "https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique",
+      "published": "Il y a 6 h"
     },
     {
       "id": "franceinfo-2",
@@ -29,17 +89,7 @@
       "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
       "summary": "Au lendemain de l'explosion dévastatrice d'une usine d'explosifs près de Belgrade, qui a fait au moins 14 morts et près de 1 800 blessés, les habitants se mobilisent pour venir en aide aux victimes. Entre tristesse, colère et solidarité, de…",
       "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 21 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
-      "summary": "Le candidat de la droite libérale à la présidentielle David Lisnard a dénoncé dimanche à Lyon, lors de son premier grand meeting, la \"violence politique portée par l'extrême-gauche\" ainsi que le \"meurtre atroce\" dans la même ville du milita…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-david-lisnard-%C3%A0-son-premier-meeting-il-fustige-la-violence-port%C3%A9e-par-l-extr%C3%AAme-gauche",
-      "published": "Il y a 21 min"
+      "published": "Il y a 7 h"
     },
     {
       "id": "franceinfo-1",
@@ -49,17 +99,7 @@
       "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
       "summary": "La présidente de la Commission européenne s'est entretenue dimanche avec le nouveau Premier ministre israélien.",
       "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 46 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\"",
-      "summary": "David Lisnard a vanté dimanche à Lyon, lors de son premier meeting à Lyon, sa candidature comme celle \"du vent de la liberté\" devant des sympathisants enthousiastes à l'idée qu'il puisse être au second tour de la présidentielle en éliminant…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-replay-premier-meeting-de-david-lisnard-un-vent-d-espoir-se-l%C3%A8ve",
-      "published": "Il y a 53 min"
+      "published": "Il y a 8 h"
     },
     {
       "id": "franceinfo-0",
@@ -69,47 +109,17 @@
       "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
       "summary": "Le candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l'entourage du maire de Cannes. Franceinfo est allé à la rencontre de ses supporters.",
       "link": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 54 min"
+      "published": "Il y a 8 h"
     },
     {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Ligue 1: l'attribution des droits TV à beIN Sports, «pas la meilleure solution mais la moins mauvaise»",
-      "summary": "BeIN Sports a remporté, le 8 décembre, l'appel d'offres des droits TV du championnat de France face à Disney+. Le groupe audiovisuel diffusera la Ligue 1 sur la période 2027-2032 en échange de 300 millions d'euros par an. Pour Vincent Chaud…",
-      "link": "https://www.rfi.fr/fr/sports/20261213-ligue-1-l-attribution-des-droits-tv-%C3%A0-bein-sports-pas-la-meilleure-solution-mais-la-moins-mauvaise",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-0",
+      "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
       "title": "Deux évasions en un mois: en Belgique, la prison ultramoderne de Haren ne tient pas ses promesses",
       "summary": "Une évasion rocambolesque a eu lieu en Belgique, le 6 décembre, à la prison de Haren. Une détenue de 44 ans a pris la place de sa fille de 15 ans lors d'une visite et s'est enfuie. Jessica Lancini figure désormais parmi les personnes les pl…",
       "link": "https://www.rfi.fr/fr/europe/20261213-deux-%C3%A9vasions-en-un-mois-en-belgique-la-prison-ultramoderne-de-haren-ne-tient-pas-ses-promesses",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "L'acteur américain Lee Majors, star de «L'Homme qui valait trois milliards», est mort à 87 ans",
-      "summary": "L'acteur américain Lee Majors, star des séries télévisées L'Homme qui valait trois milliards et L'Homme qui tombe à pic dans les années 1970 et 1980, est mort à l'âge de 87 ans, rapportent dimanche 13 décembre des médias américains.",
-      "link": "https://www.rfi.fr/fr/culture/20261213-l-acteur-am%C3%A9ricain-lee-majors-star-de-l-homme-qui-valait-trois-milliards-est-mort-%C3%A0-87-ans",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "France : focus sur la fertilité, un enjeu de santé publique",
-      "summary": "Une question sociale devenue éminemment politique : on se souvient tous ici, en France, de la déclaration du président de la République appelant au \"réarmement démographique\", mais l'État en donne-t-il vraiment les moyens ? Nous dressons av…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-france-focus-sur-la-fertilit%C3%A9-un-enjeu-de-sant%C3%A9-publique",
-      "published": "Il y a 3 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -119,17 +129,7 @@
       "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
       "summary": "Sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, de l’air comprimé a été injecté dans les ballasts du navire vendredi 11 décembre, une semaine après son arrivée au port, préalable au pompage des 7 000 tonnes d…",
       "link": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: le nouveau chef de la diplomatie annonce un changement de cap et dénonce la «tragédie humaine» à Gaza",
-      "summary": "Nouveau ton pour la diplomatie israélienne. À peine installé au ministère des Affaires étrangères, Yaïr Lapid sonne la fin de la politique de la chaise vide. Lors d'une passation de pouvoir tendue avec son prédécesseur Gideon Sa'ar, le nouv…",
-      "link": "https://www.rfi.fr/fr/monde/20261213-isra%C3%ABl-le-nouveau-chef-de-la-diplomatie-annonce-un-changement-de-cap-et-d%C3%A9nonce-la-trag%C3%A9die-humaine-%C3%A0-gaza",
-      "published": "Il y a 4 h"
+      "published": "Il y a 11 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -139,7 +139,7 @@
       "title": "Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026",
       "summary": "« Les loups n’attendent pas le 1ᵉʳ janvier pour attaquer nos troupeaux ! Il était inconcevable de laisser les éleveurs sans moyens de défense », a salué la Fédération nationale ovine. Au total, 227 loups ont été abattus en 2026, en date de …",
       "link": "https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html",
-      "published": "Il y a 5 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -149,7 +149,7 @@
       "title": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
       "summary": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
-      "published": "Il y a 11 h"
+      "published": "Il y a 19 h"
     },
     {
       "id": "vert-0",
@@ -159,7 +159,7 @@
       "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
       "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir la boisson la plus vertueuse, Vert vous aide à vous y retrouver parmi les différents labe…",
       "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
-      "published": "Il y a 12 h"
+      "published": "Il y a 20 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -169,7 +169,7 @@
       "title": "Le Pérou a perdu près de 60 % de sa surface glaciaire en soixante-deux ans en raison du réchauffement climatique, selon le ministère de l’environnement",
       "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu, et depuis 1962 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut nation…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
-      "published": "Il y a 22 h"
+      "published": "Il y a 1 j"
     },
     {
       "id": "vert-1",
