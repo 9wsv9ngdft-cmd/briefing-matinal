@@ -1,54 +1,154 @@
 {
-  "updated_at": "2026-12-14T02:23:56.629648Z",
+  "updated_at": "2026-12-14T20:24:11.848006Z",
   "items": [
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Procès Bolloré: le milliardaire s'explique sur le recrutement du demi-frère de Faure Gnassingbé",
+      "summary": "Quatrième journée du procès de Vincent Bolloré, ce 14 décembre 2026, devant le tribunal correctionnel de Paris. Le milliardaire conservateur comparaît aux côtés de deux ex-dirigeants de son groupe. Ils sont notamment poursuivi pour « corrup…",
+      "link": "https://www.rfi.fr/fr/france/20261214-proc%C3%A8s-bollor%C3%A9-le-milliardaire-s-explique-sur-le-recrutement-du-demi-fr%C3%A8re-de-faure-gnassingb%C3%A9",
+      "published": "Il y a 7 min"
+    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\"",
-      "summary": "Dans Présidentielle 2027, nos invités Emilie Zapalski, Stéphane Vernay et Richard Werly reviennent sur le premier grand meeting de campagne de David Lisnard à Lyon. Ils commentent également le déplacement de Jean-Luc Mélenchon et Marine Le …",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-pr%C3%A9sidentielle-2027-pour-l-instant-david-lisnard-a-tout-int%C3%A9r%C3%AAt-%C3%A0-rester-flou",
-      "published": "Il y a 2 h"
+      "title": "Le Maroc nomme Zineb Bentahila ambassadrice du Maroc en Israël, une première",
+      "summary": "",
+      "link": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
+      "published": "Il y a 16 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "A Table ! Un repas de Noël avec le chef étoilé Jean-François Rouquette",
-      "summary": "A l'occasion des fêtes de fin d'année, France 24 reçoit le chef étoilé Jean-François Rouquette. Il officie depuis près de 20 ans dans le restaurant gastronomique du Park Hyatt, Pur'. Aujourd'hui il nous livre quelques secrets de cuisine.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-a-table-un-repas-de-no%C3%ABl-avec-le-chef-%C3%A9toil%C3%A9-jean-fran%C3%A7ois-rouquette",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "En Moldavie, un tiers des foyers encore privés d'eau courante",
-      "summary": "La Moldavie a lancé cette année un vaste programme pour améliorer l'accès de sa population à l'eau. En 2024, seuls 70% des logements étaient raccordés au réseau public d'alimentation en eau. D'ici à 2030, le gouvernement promet une eau sûre…",
-      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261213-en-moldavie-un-tiers-des-foyers-encore-priv%C3%A9s-d-eau-courante",
-      "published": "Il y a 3 h"
+      "title": "Le Maroc nomme Zineb Bentahila ambassadrice en Israël, une première",
+      "summary": "Le roi Mohammed VI a nommé, lundi, Zineb Bentahila première ambassadrice du Maroc en Israël. Une chance pour \"un avenir meilleur\", a réagit le chef de la diplomatie israélienne.",
+      "link": "https://www.france24.com/fr/afrique/20261214-maroc-nomme-zineb-bentahila-ambassadrice-en-israel-premi%C3%A8re",
+      "published": "Il y a 17 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "VTT : il danse avec la peur ! Nicolas Fleury saute sur les toits de Paris",
-      "summary": "L'ancien champion du monde junior de VTT Trial Nicolas Fleury a réalisé un défi exceptionnel: sauter sur les toits de Paris avec son VTT, 26 mètres au-dessus du vide. Un exploit qu'il raconte dans son film \"Danse avec la peur\". Il ouvre une…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-vtt-il-danse-avec-la-peur-nicolas-fleury-saute-sur-les-toits-de-paris",
-      "published": "Il y a 3 h"
+      "title": "David Lisnard, le trouble-fête ?",
+      "summary": "David Lisnard peut-il s’imposer comme le troisième homme de cette présidentielle ? Le maire de Cannes a franchi une première étape dimanche à Lyon, en réunissant près de 15 000 militants lors de son premier grand meeting de campagne. Quelqu…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261214-david-lisnard-le-trouble-f%C3%AAte",
+      "published": "Il y a 25 min"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Sommet du G20 en Floride : Emmanuel Macron appelle Vladimir Poutine à mettre fin à la guerre en Ukraine s'il veut la levée des sanctions contre son pays",
+      "summary": "Le président de la République s'est exprimé lundi lors du premier jour du sommet à Miami, alors que Kiev a dénoncé les \"mensonges\" du chef d'Etat russe après son discours très commenté en visioconférence.",
+      "link": "https://www.franceinfo.fr/monde/g20/direct-sommet-du-g20-en-floride-la-russie-et-l-ukraine-veulent-parvenir-a-un-accord-declare-donald-trump_8329059.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 32 min"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Du champagne au comté, le réchauffement climatique oblige de nombreuses AOP à demander des assouplissements de cahier des charges",
+      "summary": "Selon une analyse publiée lundi et conduite par une organisation de recherche britannique, l’année 2026 a vu une hausse majeure des demandes de dérogation, pour raisons climatiques, aux cahiers des charges des produits sous appellation.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/14/du-champagne-au-comte-le-rechauffement-climatique-oblige-de-nombreuses-aop-a-demander-des-assouplissements-de-cahier-des-charges_6821623_3244.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "La famille de Ginette Kolinka envisage de ne pas se rendre à l'hommage national si des représentants du RN sont présents, le parti d'extrême droite maintient sa participation",
+      "summary": "La famille de cette rescapée d'Auschwitz, inlassable passeuse de mémoire de l'enfer des camps nazis, s'oppose à la présence d'élus du Rassemblement national lors de cette cérémonie présidée par Emmanuel Macron, jeudi aux Invalides.",
+      "link": "https://www.franceinfo.fr/politique/la-famille-de-ginette-kolinka-s-oppose-a-la-presence-de-representants-du-rn-lors-de-l-hommage-national-preside-par-emmanuel-macron_8329149.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+      "summary": "Dans un entretien à l'Agence France-Presse ce 14 décembre, Marine Tondelier a déclaré que Jean-Luc Mélenchon n'a « plus le droit à l'erreur » sur la question de l'antisémitisme. La patronne des Écologistes, qui s'est ralliée au leader de La…",
+      "link": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le cacique Raoni, célèbre défenseur de l'Amazonie et des peuples autochtones, est mort à l'âge de 94 ans",
+      "summary": "Reconnaissable à son grand plateau labial, le chef du peuple Kayapo a consacré sa vie à sensibiliser le monde à la déforestation et aux menaces qui pèsent sur les terres et les peuples indigènes.",
+      "link": "https://www.franceinfo.fr/monde/ameriques/amazonie/le-cacique-raoni-celebre-defenseur-de-l-amazonie-et-des-peuples-autochtones-est-mort-a-l-age-de-94-ans_8062043.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Bruno Braquehais, le photographe de la Commune",
-      "summary": "Il a produit les photographies les plus célèbres de l’un des plus grands événements de l’Histoire de France. Voici Bruno Braquehais, premier photoreporter français, et témoin de la Commune.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261213-bruno-braquehais-premier-photoreporter-photojournaliste-photographe-commune-paris-france-photographie-histoire-culture-prime",
+      "title": "G20 à Miami un sommet 100% Trump ?",
+      "summary": "Au G20, Donald Trump a imposé ses choix, entre l’exclusion de l’Afrique du Sud et la participation de Vladimir Poutine en visioconférence. Face au rapprochement entre Washington, Moscou et Pékin, quelle place reste-t-il aux Européens et que…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261214-g20-%C3%A0-miami-un-sommet-100-trump",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Brésil: décès du chef indigène Raoni, icône mondiale de la lutte pour la défense de l'Amazonie",
+      "summary": "Depuis ses terres du Xingu, en Amazonie brésilienne, le grand cacique Kayapo, devenu une icône mondiale de la lutte pour la défense de l'Amazonie, s'est éteint le 14 décembre 2026 à 94 ans. Son petit-fils, Roiti Metuktire, l'a annoncé à l'A…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "bonpote-0",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
+      "category": "ecolo",
+      "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
+      "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
+      "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "VIDEO. Peut-on se débarasser des aliments ultra-transformés ?",
+      "summary": "« Chaleur humaine ». Quel est l’impact des produits ultratransformés sur notre santé ? Mais quelles sont aussi les conséquences sur le climat et l’environnement ? Dans ce nouvel épisode, l’épidémiologiste Mathilde Touvier explique pourquoi …",
+      "link": "https://www.lemonde.fr/videos/video/2026/12/14/peut-on-se-debarrasser-des-aliments-ultratransformes_6821607_1669088.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Ces chercheurs au chevet d’espèces en péril : « Aucune action de protection sérieuse n’est possible si elle ne s’appuie pas sur la science »",
+      "summary": "Grenouille des Pyrénées, grande mulette, vison d’Europe et mygale du Luberon : ces quatre espèces sont étudiées de près par des spécialistes qui cherchent à trouver des parades pour éviter leur disparition. Une véritable course contre la mo…",
+      "link": "https://www.lemonde.fr/sciences/article/2026/12/14/ces-chercheurs-au-chevet-d-especes-en-peril-aucune-action-de-protection-serieuse-n-est-possible-si-elle-ne-s-appuie-pas-sur-la-science_6821605_1650684.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« Les dirigeants européens doivent engager un choc d’investissements verts afin de sortir du piège de la dépendance aux énergies fossiles »",
+      "summary": "Sept chercheurs, dont les économistes Clara Léonard et Jens van’t Klooster, appellent, dans une tribune au « Monde », les chefs d’Etat de l’UE à s’entendre lors du Sommet prévu en janvier 2027 pour élaborer un budget à la hauteur des enjeux…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/14/les-dirigeants-europeens-doivent-engager-un-choc-d-investissements-verts-afin-de-sortir-du-piege-de-la-dependance-aux-energies-fossiles_6821601_3232.html",
       "published": "Il y a 3 h"
     },
     {
@@ -56,179 +156,79 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Privilégier le nombre de vies que vous pouvez sauver\" : un médecin raconte l'horreur de Crans-Montana",
-      "summary": "Un médecin dévoile auprès des équipes de France Télévisions comment il s’est retrouvé au cœur du drame de Crans-Montana. Il rentrait d’une fête entre amis lorsqu’il a appris que l’incendie s’était déclaré dans un bar. Il s'est précipité sur…",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/privilegier-le-nombre-de-vies-que-vous-pouvez-sauver-un-medecin-raconte-l-horreur-de-crans-montana_8328033.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible Jean-Luc Mélenchon",
-      "summary": "David Lisnard a organisé à Lyon, dimanche 13 décembre, son premier grand meeting de campagne devant 15 000 personnes. Un rassemblement XXL dont le candidat de la droite libérale a voulu faire un moment fort de sa campagne : le point de dépa…",
-      "link": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
-      "published": "Il y a 5 h"
+      "title": "Baisse de l'abattement pour les retraités, suppression de postes dans la fonction publique… Comment le gouvernement compte-t-il faire des économies dans le budget 2027 ?",
+      "summary": "Pour limiter les dépenses publiques, l'exécutif a décidé de revoir plusieurs avantages fiscaux et prestations sociales à la baisse. A l'exception des ministères qui ont récemment connu des crises, tous les autres devront fonctionner avec un…",
+      "link": "https://www.franceinfo.fr/economie/budget/baisse-de-l-abattement-pour-les-retraites-suppression-de-postes-dans-la-fonction-publique-comment-le-gouvernement-compte-t-il-faire-des-economies-dans-le-budget-2027_8329005.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "La Cédéao annonce une brigade antiterroriste pour mi-2027 et avance sur son projet de monnaie unique",
-      "summary": "Réunis à Abuja, au Nigeria, pour le 70e sommet ordinaire de la Communauté économique des États de l'Afrique de l'Ouest (Cédéao), les chefs d'État et de gouvernement ont annoncé, dimanche 13 décembre, plusieurs décisions, notamment la créati…",
-      "link": "https://www.rfi.fr/fr/afrique/20261213-la-c%C3%A9d%C3%A9ao-annonce-une-brigade-antiterroriste-pour-mi-2027-et-avance-sur-son-projet-de-monnaie-unique",
+      "title": "DIRECT - Sommet du G20: les dirigeants européens exhortent Vladimir Poutine à mettre fin à la guerre en Ukraine",
+      "summary": "Le président étatsunien Donald Trump accueille, lundi 14 et mardi 15 décembre, le sommet du G20 à Doral, l'un de ses complexes de golf situé près de Miami. Le sommet suscite des tensions avant même son ouverture, notamment en raison de l'ab…",
+      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261214-direct-sommet-du-g20-aux-%C3%A9tats-unis-donald-trump-re%C3%A7oit-en-floride-les-dirigeants-mondiaux-sur-fond-de-multiples-tensions",
       "published": "Il y a 6 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"C'est tout ce qu'on peut faire\" : à Belgrade, des centaines d'habitants donnent leur sang après l'explosion meurtrière",
-      "summary": "Au lendemain de l'explosion dévastatrice d'une usine d'explosifs près de Belgrade, qui a fait au moins 14 morts et près de 1 800 blessés, les habitants se mobilisent pour venir en aide aux victimes. Entre tristesse, colère et solidarité, de…",
-      "link": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/c-est-tout-ce-qu-on-peut-faire-a-belgrade-des-centaines-d-habitants-donnent-leur-sang-apres-l-explosion-meurtriere_8327937.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "L'Union européenne est \"prête à relancer\" les relations avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, affirme Ursula von der Leyen",
-      "summary": "La présidente de la Commission européenne s'est entretenue dimanche avec le nouveau Premier ministre israélien.",
-      "link": "https://www.franceinfo.fr/monde/europe/union-europeenne/l-union-europeenne-est-prete-a-relancer-les-relations-avec-israel-apres-l-arrivee-au-pouvoir-de-gadi-einsekot-affirme-ursula-von-der-leyen_8327928.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"On vient voir l'homme providentiel\" : au meeting de David Lisnard à Lyon, l'espoir retrouvé des électeurs de droite",
-      "summary": "Le candidat de Nouvelle Energie a tenu un grand meeting de campagne à Lyon. Une démonstration de force avec près de 15 000 spectateurs revendiqués par l'entourage du maire de Cannes. Franceinfo est allé à la rencontre de ses supporters.",
-      "link": "https://www.franceinfo.fr/elections/reportage-on-vient-voir-l-homme-providentiel-au-meeting-de-david-lisnard-a-lyon-l-espoir-retrouve-des-electeurs-de-droite_8327466.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Deux évasions en un mois: en Belgique, la prison ultramoderne de Haren ne tient pas ses promesses",
-      "summary": "Une évasion rocambolesque a eu lieu en Belgique, le 6 décembre, à la prison de Haren. Une détenue de 44 ans a pris la place de sa fille de 15 ans lors d'une visite et s'est enfuie. Jessica Lancini figure désormais parmi les personnes les pl…",
-      "link": "https://www.rfi.fr/fr/europe/20261213-deux-%C3%A9vasions-en-un-mois-en-belgique-la-prison-ultramoderne-de-haren-ne-tient-pas-ses-promesses",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Espagne, le port de Carthagène est en passe de sauver le chimiquier « Med Emre » naufragé au large d’Ibiza",
-      "summary": "Sous l’autorité de la société nationale espagnole de sécurité maritime Sasemar, de l’air comprimé a été injecté dans les ballasts du navire vendredi 11 décembre, une semaine après son arrivée au port, préalable au pompage des 7 000 tonnes d…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/13/en-espagne-le-port-de-carthagene-est-en-passe-de-sauver-le-chimiquier-med-emre-naufrage-au-large-d-ibiza_6821391_3234.html",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Abattage de loups : le quota relevé de 21 à 23 % de la population globale en 2026",
-      "summary": "« Les loups n’attendent pas le 1ᵉʳ janvier pour attaquer nos troupeaux ! Il était inconcevable de laisser les éleveurs sans moyens de défense », a salué la Fédération nationale ovine. Au total, 227 loups ont été abattus en 2026, en date de …",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/13/abattage-de-loups-le-quota-releve-de-21-a-23-de-la-population-globale-en-2026_6821386_3244.html",
-      "published": "Il y a 12 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
-      "summary": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
-      "published": "Il y a 19 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
-      "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir la boisson la plus vertueuse, Vert vous aide à vous y retrouver parmi les différents labe…",
-      "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
-      "published": "Il y a 20 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le Pérou a perdu près de 60 % de sa surface glaciaire en soixante-deux ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-      "summary": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu, et depuis 1962 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut nation…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
-      "published": "Il y a 1 j"
+      "title": "En meeting à Lyon, David Lisnard martèle son hostilité aux normes et s’attaque à la protection de l’environnement",
+      "summary": "Pour son premier meeting de campagne à Lyon, le candidat ultralibéral à l’élection présidentielle de 2027 a critiqué l’Agence de la transition écologique et dénoncé l’objectif de zéro artificialisation nette, mais sans proposer aucune mesur…",
+      "link": "https://vert.eco/politique/en-meeting-a-lyon-david-lisnard-martele-son-hostilite-aux-normes-et-sattaque-a-la-protection-de-lenvironnement/",
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Pourquoi Vert ne couvrira pas le meeting de David Lisnard",
-      "summary": "Vert est empêché de faire son travail journalistique par l'équipe de David Lisnard. Loup Espargilière, directeur de la rédaction, vous raconte les coulisses de ce mauvais sketch.",
-      "link": "https://vert.eco/politique/pourquoi-vert-ne-couvrira-pas-le-meeting-de-david-lisnard/",
-      "published": "Il y a 1 j"
-    },
-    {
-      "id": "vert-2",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«Ça risque d’être très violent» : dans l’enclave espagnole de Ceuta, des exilés inquiets de l’arrivée de l’extrême droite au pouvoir",
-      "summary": "Dans ce territoire à la frontière avec le Maroc, le résultat des élections législatives espagnoles de novembre fait grand bruit. La victoire de la droite, avec le soutien de l’extrême droite xénophobe, alarme les milliers de personnes exilé…",
-      "link": "https://vert.eco/chaleurs-actuelles/ca-risque-detre-tres-violent-dans-lenclave-espagnole-de-ceuta-des-exiles-inquiets-de-larrivee-de-lextreme-droite-au-pouvoir/",
-      "published": "Il y a 1 j"
-    },
-    {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«Dans la mer, il n’y a que des ressources !» : sur l’île de Ré, cet ancien ingénieur expérimente la permaculture marine",
-      "summary": "Thomas Miard développe sur d’anciens bassins ostréicoles une aquaculture qui associe aux huîtres diverses espèces pour réduire les intrants, augmenter les rendements et minimiser l’impact sur l’eau et les milieux. Vert est allé à sa rencont…",
-      "link": "https://vert.eco/biodiversite/le-caca-danimaux-marins-cest-de-lor-sur-lile-de-re-cet-ancien-ingenieur-experimente-la-permaculture-marine/",
-      "published": "Il y a 2 j"
-    },
-    {
-      "id": "bonpote-0",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
-      "category": "ecolo",
-      "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
-      "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
-      "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 2 j"
+      "title": "«La France nous méprise» : dans les sondages, les Français d’outre-mer… n’existent pas",
+      "summary": "À l’approche de l’élection présidentielle, les sondages envahissent nos discussions, des plateaux télé jusqu’à nos pauses-café. Pourtant, Vert a découvert que près de deux millions d’électeur·ices des territoires d'outre-mer sont presque to…",
+      "link": "https://vert.eco/politique/la-france-nous-meprise-dans-les-sondages-les-francais-doutre-mer-nexistent-pas/",
+      "published": "Il y a 11 h"
     },
     {
       "id": "bonpote-1",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Pourquoi la France est un paradis fiscal",
-      "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
-      "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
-      "published": "Il y a 3 j"
+      "title": "Bon Pote rachète Datan",
+      "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
+      "link": "https://bonpote.com/bon-pote-rachete-datan/",
+      "published": "Il y a 12 h"
+    },
+    {
+      "id": "vert-2",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Vert a épluché dix ans de sondages confidentiels du gouvernement : un long désert écologique",
+      "summary": "Vert a eu accès à des documents exclusifs : les sondages confidentiels des premiers ministres d’Emmanuel Macron depuis dix ans. Ils révèlent notamment le peu d’intérêt pour l’écologie de la part d’Édouard Philippe et Gabriel Attal, candidat…",
+      "link": "https://vert.eco/politique/vert-a-epluche-dix-ans-de-sondages-confidentiels-du-gouvernement-un-long-desert-ecologique/",
+      "published": "Il y a 15 h"
+    },
+    {
+      "id": "vert-3",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
+      "summary": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir la boisson la plus vertueuse, Vert vous aide à vous y retrouver parmi les différents labe…",
+      "link": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-2",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "L’écologie, angle mort de la santé high tech",
-      "summary": "Taper “innovation + santé” sur un moteur de recherche, c’est mettre le pied dans une certaine vision de l’innovation, une reductio ad technologicum qui dirait en substance “Innovation = technologie”. Médecins manipulant des données dans le …",
-      "link": "https://bonpote.com/lecologie-angle-mort-de-la-sante-high-tech/",
+      "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
+      "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
+      "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
       "published": "Il y a 3 j"
     },
     {
@@ -236,9 +236,9 @@
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Après dix ans de Macron, il n’y a jamais eu autant de pauvres en France",
-      "summary": "Nous vivons une situation inédite : jamais le taux de pauvreté n’a été aussi haut en France quand, dans le même temps, les discours sont de plus en plus stigmatisants et les réformes pour lutter contre, absentes ou sciemment contre-producti…",
-      "link": "https://bonpote.com/apres-dix-ans-de-macron-il-ny-a-jamais-eu-autant-de-pauvres-en-france/",
+      "title": "Pourquoi la France est un paradis fiscal",
+      "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
+      "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
       "published": "Il y a 4 j"
     }
   ]
