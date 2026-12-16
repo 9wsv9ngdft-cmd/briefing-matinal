@@ -1,35 +1,65 @@
 {
-  "updated_at": "2026-12-16T00:00:07.888789Z",
+  "updated_at": "2026-12-16T00:58:19.648914Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
-      "summary": "Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire.…",
-      "link": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
-      "published": "Il y a 22 min"
+      "title": "En Saxe-Anhalt, l’AfD met ses premières mesures à l’épreuve du Parlement",
+      "summary": "Une semaine après l’arrivée au pouvoir d’Ulrich Siegmund, le Parlement régional de Saxe-Anhalt examine plusieurs mesures portées par l’AfD. Le parti veut notamment engager une sortie des accords encadrant l’audiovisuel public et accélérer l…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-en-saxe-anhalt-l-afd-met-ses-premi%C3%A8res-mesures-%C3%A0-l-%C3%A9preuve-du-parlement",
+      "published": "Il y a 35 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Harry Potter sur HBO : Pourquoi la magie ne s'arrête jamais ?",
-      "summary": "Lunettes rondes, cicatrice en forme d'éclair et baguette magique… Harry Potter s'apprête à faire son grand retour sur nos écrans. L'avant-première mondiale de la nouvelle série de HBO Max aura lieu ce mercredi à Londres, avant sa diffusion …",
-      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261215-harry-potter-sur-hbo-pourquoi-la-magie-ne-s-arr%C3%AAte-jamais",
-      "published": "Il y a 25 min"
+      "title": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
+      "summary": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a conf…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
+      "published": "Il y a 37 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "La déclaration finale du G20 ne mentionne pas la guerre en Ukraine",
-      "summary": "Le sommet du G20 organisé près de Miami s’est achevé sur la publication de la \"Déclaration de Doral\", signée par la quasi-totalité des pays membres. Le texte ne mentionne pas la guerre en Ukraine, pourtant largement présente dans les discus…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261215-la-d%C3%A9claration-finale-du-g20-ne-mentionne-pas-la-guerre-en-ukraine",
-      "published": "Il y a 30 min"
+      "title": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
+      "summary": "La Russie et l’Ukraine ont entamé mardi un échange massif de prisonniers à la frontière biélorusse. Cinq cents Ukrainiens et cinq cents Russes ont été libérés lors d’une première phase, avant un nouveau transfert prévu mercredi concernant p…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
+      "published": "Il y a 40 min"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "«Le danger est réel»: l'incident du drone explosif à l'aéroport de Leipzig a installé l'inquiétude",
+      "summary": "En Allemagne, la découverte en août 2026 d'un drone chargé d'explosifs à proximité de l'aéroport de Leipzig-Halle a ravivé les craintes des habitants de Schkeuditz. Entre dépendance économique à l'aéroport et crainte de nouvelles attaques, …",
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261216-le-danger-est-r%C3%A9el-l-incident-du-drone-explosif-%C3%A0-l-a%C3%A9roport-de-leipzig-a-install%C3%A9-l-inqui%C3%A9tude",
+      "published": "Il y a 58 min"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Suède: face aux attaques hybrides, l'île de Gotland se prépare «à la fois aux crises et à la guerre»",
+      "summary": "Journée spéciale sur RFI, ce 16 décembre, consacrée aux guerres hybrides à travers le monde. L'île suédoise très touristique de Gotland, au milieu de la mer Baltique, subit depuis près de deux ans des actes de sabotage : un câble sous-marin…",
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261215-su%C3%A8de-face-aux-attaques-hybrides-l-%C3%AEle-de-gotland-se-pr%C3%A9pare-%C3%A0-la-fois-aux-crises-et-%C3%A0-la-guerre",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
+      "summary": "Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire.…",
+      "link": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-1",
@@ -39,27 +69,17 @@
       "title": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
       "summary": "La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d'inclure \"des passages politisés ou axés sur l'Ukraine\" dans le texte final.",
       "link": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 44 min"
+      "published": "Il y a 1 h"
     },
     {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "En RD Congo, la mode se mobilise contre Ebola à la Kivu Fashion Week",
-      "summary": "À Goma, dans l’est de la République démocratique du Congo, la 5ᵉ édition de la Kivu Fashion Week a placé la paix, le patrimoine et les racines au cœur de ses défilés. Sur les podiums, plusieurs créateurs ont aussi intégré des messages de se…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261215-en-rd-congo-la-mode-se-mobilise-contre-ebola-%C3%A0-la-kivu-fashion-week",
-      "published": "Il y a 46 min"
-    },
-    {
-      "id": "rfi-2",
+      "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
       "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
       "summary": "La soi­rée « She's Back » (« Elle est de retour ») a lieu mar­di 15 décembre 2026 à la Mai­son de la Mutua­li­té, à Paris. La boxeuse algérienne Imane Khe­lif, cham­pionne olym­pique des moins de 66 kilos à Paris en 2024, a effectué ses déb…",
       "link": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "franceinfo-0",
@@ -69,7 +89,7 @@
       "title": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
       "summary": "\"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions\", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à Miami.",
       "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "franceinfo-3",
@@ -79,7 +99,7 @@
       "title": "L'Europe est submergée par un \"tsunami de cocaïne\", alerte une agence antidrogue internationale",
       "summary": "Près de 100 tonnes de cocaïne acheminée vers l'Europe ont été saisies en 2025, mais quelque 700 tonnes ont échappé aux autorités par manque de moyens d'interception, selon le Centre d'analyse et d'opérations maritimes contre les stupéfiants…",
       "link": "https://www.franceinfo.fr/societe/drogue/l-europe-est-submergee-par-un-tsunami-de-cocaine-alerte-une-agence-antidrogue-internationale_8330814.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "franceinfo-2",
@@ -89,7 +109,7 @@
       "title": "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne",
       "summary": "Enceinte de cinq mois et demi lors de son agression, la conseillère municipale raconte avoir pris \"un coup de vélo\" dans le ventre. \"Aujourd'hui, ma grossesse est à haut risque\", confie-t-elle.",
       "link": "https://www.franceinfo.fr/faits-divers/temoignage-francetv-je-ne-sais-pas-si-ma-grossesse-pourra-aller-jusqu-au-bout-julie-martinez-l-elue-socialiste-violemment-agressee-a-clichy-la-garenne-se-confie-a-france-2_8330619.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -99,17 +119,7 @@
       "title": "Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »",
       "summary": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Une variation notable, …",
       "link": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "«Qu'ils agissent»: sous sanctions américaines, la juge Reine Alapini-Gansou appelle les Européens à protéger la CPI",
-      "summary": "Le Parlement européen a remis, mardi 15 décembre 2026 à Strasbourg, le prix Sakharov, sa plus haute distinction en matière de droits humains à la Cour pénale internationale (CPI). Une récompense qui intervient alors que l'administration de …",
-      "link": "https://www.rfi.fr/fr/europe/20261215-qu-ils-agissent-sous-sanctions-am%C3%A9ricaines-la-juge-reine-alapini-gansou-appelle-les-europ%C3%A9ens-%C3%A0-prot%C3%A9ger-la-cpi",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -119,17 +129,7 @@
       "title": "Pour atténuer les nuisances dues aux avions, l’aide à l’insonorisation des habitations proches des aéroports est améliorée",
       "summary": "Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et leur plafond maximal sera relevé. Il ne semble néanmo…",
       "link": "https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Au Nigeria, l'arrivée de nomades arabes Mahamid expulsés du Niger suscite des inquiétudes",
-      "summary": "Plus de 13 000 Mahamid ont trouvé refuge au Nigeria, dans l'État de Yobe, après avoir été expulsés du Niger. Sur place, leur arrivée suscitent des craintes au sein de la population du nord de l'État de Yobe. Les autorités nigérianes sont ap…",
-      "link": "https://www.rfi.fr/fr/afrique/20261215-au-nigeria-l-arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-0",
@@ -139,7 +139,7 @@
       "title": "«Je n’avais jamais vu ça» : pour son premier meeting, David Lisnard trie les journalistes et bafoue la liberté de la presse",
       "summary": "En vogue dans les sondages, David Lisnard tenait son premier meeting de campagne à Lyon, dimanche. L’équipe du candidat ultralibéral a opéré un tri entre les journalistes et privé d’accès plusieurs médias, dont Vert, le Canard enchaîné ou R…",
       "link": "https://vert.eco/politique/je-navais-jamais-vu-ca-pour-son-premier-meeting-david-lisnard-trie-les-journalistes-et-bafoue-la-liberte-de-la-presse/",
-      "published": "Il y a 7 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "rfi-0",
@@ -149,7 +149,7 @@
       "title": "EN DIRECT: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky",
       "summary": "Le sommet du G20 organisé par Donald Trump à Doral, près de Miami, en Floride, s'est achevé mardi 15 décembre sur une déclaration finale qui ne mentionne pas la guerre en Ukraine. Le Brésil, seul pays à ne pas avoir signé le document, dénon…",
       "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus",
-      "published": "Il y a 8 h"
+      "published": "Il y a 9 h"
     },
     {
       "id": "vert-1",
@@ -159,7 +159,7 @@
       "title": "Cadavres de moutons et «pressions» : en Bourgogne, des séances de cinéma sur le loup et le lynx annulées",
       "summary": "À Château-Chinon, Tonnerre et Saulieu, des ciné-débats sur la cohabitation avec les grands prédateurs ont été déprogrammés ces dernières semaines après une action «coup de poing» d’éleveur·ses devant un cinéma. L’Observatoire de la liberté …",
       "link": "https://vert.eco/biodiversite/cadavres-de-moutons-et-pressions-en-bourgogne-des-seances-de-cinema-sur-le-loup-et-le-lynx-annulees/",
-      "published": "Il y a 10 h"
+      "published": "Il y a 11 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -179,7 +179,7 @@
       "title": "Pesticides dans l’eau potable : comment l’État français «pousse à l’inaction»",
       "summary": "Des millions de Français·es sont alimenté·es par une eau contaminée aux pesticides. Pourtant, l’État minore l’ampleur du phénomène et tarde à protéger les populations exposées, dénonce l’association Générations futures dans un nouveau rappo…",
       "link": "https://vert.eco/sante-environnement/pesticides-dans-leau-potable-comment-letat-francais-pousse-a-linaction/",
-      "published": "Il y a 13 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "vert-3",
@@ -189,7 +189,7 @@
       "title": "«Il n’a jamais abandonné» : Raoni, chef amazonien devenu icône mondiale, est mort",
       "summary": "Décédé lundi, le cacique a consacré sa vie à défendre les droits des peuples autochtones du Brésil, dont il a exporté les combats à l’international. Portrait.",
       "link": "https://vert.eco/international/il-na-jamais-abandonne-raoni-chef-amazonien-devenu-icone-mondiale-sest-eteint/",
-      "published": "Il y a 14 h"
+      "published": "Il y a 15 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -199,7 +199,7 @@
       "title": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
       "summary": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d’expertises controversées.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
-      "published": "Il y a 18 h"
+      "published": "Il y a 19 h"
     },
     {
       "id": "bonpote-0",
