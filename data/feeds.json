@@ -1,208 +1,218 @@
 {
-  "updated_at": "2026-12-16T00:58:19.648914Z",
+  "updated_at": "2026-12-16T15:02:53.816862Z",
   "items": [
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
+      "summary": "Par ce mouvement d'humeur rarissime, ils entendent manifester leur hostilité aux arbitrages du Premier ministre sur le budget, notamment l'effort demandé aux collectivités locales.",
+      "link": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 min"
+    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "En Saxe-Anhalt, l’AfD met ses premières mesures à l’épreuve du Parlement",
-      "summary": "Une semaine après l’arrivée au pouvoir d’Ulrich Siegmund, le Parlement régional de Saxe-Anhalt examine plusieurs mesures portées par l’AfD. Le parti veut notamment engager une sortie des accords encadrant l’audiovisuel public et accélérer l…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-en-saxe-anhalt-l-afd-met-ses-premi%C3%A8res-mesures-%C3%A0-l-%C3%A9preuve-du-parlement",
-      "published": "Il y a 35 min"
+      "title": "En direct : le PSG affronte les Mamelodi Sundowns en finale de la Coupe intercontinentale",
+      "summary": "Les hommes de Luis Enrique affrontent mercredi à 17h, heure de Paris, l'équipe sud-africaine des Mamelodi Sundowns en finale de la Coupe intercontinentale de la Fifa. L'occasion de conclure l'année historique du club de la capitale avec un …",
+      "link": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-affronte-les-mamelodi-sundowns-pour-un-dernier-troph%C3%A9e-en-2026",
+      "published": "Il y a 20 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Hommage à Ginette Kolinka : malgré le refus de la famille, le RN maintient sa présence",
-      "summary": "Un hommage national sera rendu jeudi 17 décembre aux Invalides à Ginette Kolinka, survivante d’Auschwitz-Birkenau décédée à l’âge de 101 ans. Sa famille s’oppose à la présence de représentants du Rassemblement national, mais le parti a conf…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-hommage-%C3%A0-ginette-kolinka-malgr%C3%A9-le-refus-de-la-famille-le-rn-maintient-sa-pr%C3%A9sence",
-      "published": "Il y a 37 min"
+      "title": "Présidentielle française 2027 : une élection sous influence ?",
+      "summary": "Le président russe, Vladimir Poutine, qui est régulièrement accusé d’attiser la guerre dite hybride contre les Européens, n’en demeure pour autant pas le seul acteur. En cette journée spéciale sur France 24, nous tentons de comprendre les e…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261216-pr%C3%A9sidentielle-fran%C3%A7aise-2027-une-%C3%A9lection-sous-influence",
+      "published": "Il y a 27 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Ukraine-Russie : le plus grand échange de prisonniers depuis le début de la guerre",
-      "summary": "La Russie et l’Ukraine ont entamé mardi un échange massif de prisonniers à la frontière biélorusse. Cinq cents Ukrainiens et cinq cents Russes ont été libérés lors d’une première phase, avant un nouveau transfert prévu mercredi concernant p…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-ukraine-russie-le-plus-grand-%C3%A9change-de-prisonniers-depuis-le-d%C3%A9but-de-la-guerre",
-      "published": "Il y a 40 min"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "«Le danger est réel»: l'incident du drone explosif à l'aéroport de Leipzig a installé l'inquiétude",
-      "summary": "En Allemagne, la découverte en août 2026 d'un drone chargé d'explosifs à proximité de l'aéroport de Leipzig-Halle a ravivé les craintes des habitants de Schkeuditz. Entre dépendance économique à l'aéroport et crainte de nouvelles attaques, …",
-      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261216-le-danger-est-r%C3%A9el-l-incident-du-drone-explosif-%C3%A0-l-a%C3%A9roport-de-leipzig-a-install%C3%A9-l-inqui%C3%A9tude",
-      "published": "Il y a 58 min"
+      "title": "🔴 Le budget de l'État adopté à l'Assemblée après l'échec de nouvelles motions de censure",
+      "summary": "",
+      "link": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+      "published": "Il y a 27 min"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Suède: face aux attaques hybrides, l'île de Gotland se prépare «à la fois aux crises et à la guerre»",
-      "summary": "Journée spéciale sur RFI, ce 16 décembre, consacrée aux guerres hybrides à travers le monde. L'île suédoise très touristique de Gotland, au milieu de la mer Baltique, subit depuis près de deux ans des actes de sabotage : un câble sous-marin…",
-      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261215-su%C3%A8de-face-aux-attaques-hybrides-l-%C3%AEle-de-gotland-se-pr%C3%A9pare-%C3%A0-la-fois-aux-crises-et-%C3%A0-la-guerre",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Boxe : deux ans après son titre olympique, l'Algérienne Imane Khelif s'impose à Paris",
-      "summary": "Devant un millier de spectateurs à Paris, mardi, la boxeuse algérienne Imane Khelif a battu la Française Elsa Hemat par arrêt de l'arbitre à moins d'une minute de la fin du sixième et dernier round, une décision dénoncée par son adversaire.…",
-      "link": "https://www.france24.com/fr/sports/20261215-boxe-deux-ans-apr%C3%A8s-son-titre-olympique-l-alg%C3%A9rienne-imane-khelif-s-impose-%C3%A0-paris",
-      "published": "Il y a 1 h"
+      "title": "La France appelle «tous ceux qui peuvent» à livrer des intercepteurs balistiques à l'Ukraine",
+      "summary": "Dans le cadre d'une visite de son homologue ukrainien Volodymyr Zelensky à Paris, le président français Emmanuel Macron a appelé mercredi 16 décembre les pays qui le peuvent à fournir à l'Ukraine des intercepteurs de missiles. Ces derniers …",
+      "link": "https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
+      "published": "Il y a 50 min"
     },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Le sommet du G20 organisé par Donald Trump se termine sans un mot sur l'Ukraine dans la déclaration finale",
-      "summary": "La Russie a salué, mardi, le refus opposé par les Etats-Unis face aux tentatives européennes d'inclure \"des passages politisés ou axés sur l'Ukraine\" dans le texte final.",
-      "link": "https://www.franceinfo.fr/monde/g20/le-sommet-du-g20-organise-par-donald-trump-se-termine-sans-un-mot-sur-l-ukraine-dans-la-declaration-finale_8330970.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
-      "summary": "La soi­rée « She's Back » (« Elle est de retour ») a lieu mar­di 15 décembre 2026 à la Mai­son de la Mutua­li­té, à Paris. La boxeuse algérienne Imane Khe­lif, cham­pionne olym­pique des moins de 66 kilos à Paris en 2024, a effectué ses déb…",
-      "link": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Emmanuel Macron appelle le RN à \"tirer les conclusions\" de l'opposition de la famille de Ginette Kolinka à sa présence à l'hommage national",
-      "summary": "\"Les engagements de madame Kolinka, ses déclarations, les souhaits de la famille, devraient conduire chacun à en tirer les conclusions\", a insisté le chef de l'Etat, mardi, en marge du sommet du G20 à Miami.",
-      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-national-a-ginette-kolinka-emmanuel-macron-appelle-le-rn-a-tirer-les-conclusions-de-l-opposition-de-la-famille-a-sa-presence_8330961.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "title": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+      "summary": "Le président de la République a accueilli mercredi une réunion de la \"coalition antibalistique\" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 50 min"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "L'Europe est submergée par un \"tsunami de cocaïne\", alerte une agence antidrogue internationale",
-      "summary": "Près de 100 tonnes de cocaïne acheminée vers l'Europe ont été saisies en 2025, mais quelque 700 tonnes ont échappé aux autorités par manque de moyens d'interception, selon le Centre d'analyse et d'opérations maritimes contre les stupéfiants…",
-      "link": "https://www.franceinfo.fr/societe/drogue/l-europe-est-submergee-par-un-tsunami-de-cocaine-alerte-une-agence-antidrogue-internationale_8330814.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "title": "\"Un message important aux Français\" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme",
+      "summary": "Le gouvernement a salué \"un front commun\" contre la haine, tandis que des élus de gauche ont déploré un texte d'une portée limitée, qui n'aborde ni la prévention, ni l'éducation, ni les moyens financiers alloués à la lutte contre le racisme…",
+      "link": "https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 51 min"
     },
     {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne",
-      "summary": "Enceinte de cinq mois et demi lors de son agression, la conseillère municipale raconte avoir pris \"un coup de vélo\" dans le ventre. \"Aujourd'hui, ma grossesse est à haut risque\", confie-t-elle.",
-      "link": "https://www.franceinfo.fr/faits-divers/temoignage-francetv-je-ne-sais-pas-si-ma-grossesse-pourra-aller-jusqu-au-bout-julie-martinez-l-elue-socialiste-violemment-agressee-a-clichy-la-garenne-se-confie-a-france-2_8330619.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "title": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
+      "summary": "Les entreprises européennes resteront exposées en 2027 aux \"menaces hybrides\", telles que des cyberattaques et des campagnes d'influence, principalement en provenance de Russie, alerte jeudi 26 novembre International SOS. Retour sur les mil…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
+      "published": "Il y a 1 h"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Démographie : la baisse de la natalité en recul en 2026, un possible « point de bascule »",
-      "summary": "Dans son rapport annuel, l’Institut national d’études démographiques relève que la baisse des naissances sur les dix premiers mois de 2026 n’est que de 1,1 % par rapport à 2025, contre 2,6 % en 2025 et 2,8 % en 2024. Une variation notable, …",
-      "link": "https://www.lemonde.fr/societe/article/2026/12/15/demographie-la-baisse-de-la-natalite-en-recul-en-2026-un-possible-un-point-de-bascule_6821903_3224.html",
-      "published": "Il y a 6 h"
+      "title": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
+      "summary": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombreuses discussions à Bruxelles ; elle se heurtait en particulier à une loi de 2024 favorisan…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
+      "published": "Il y a 1 h"
     },
     {
       "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Pour atténuer les nuisances dues aux avions, l’aide à l’insonorisation des habitations proches des aéroports est améliorée",
-      "summary": "Selon un plan dévoilé, mardi 15 décembre, par le ministère des transports, les travaux d’amélioration de l’habitat situé à proximité des grands aéroports seront pris en charge à 100 % et leur plafond maximal sera relevé. Il ne semble néanmo…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/15/pour-attenuer-les-nuisances-dues-aux-avions-l-aide-a-l-insonorisation-des-habitations-proches-des-aeroports-est-amelioree_6821899_3234.html",
-      "published": "Il y a 6 h"
+      "title": "Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes",
+      "summary": "Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
+      "summary": "Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Je n’avais jamais vu ça» : pour son premier meeting, David Lisnard trie les journalistes et bafoue la liberté de la presse",
-      "summary": "En vogue dans les sondages, David Lisnard tenait son premier meeting de campagne à Lyon, dimanche. L’équipe du candidat ultralibéral a opéré un tri entre les journalistes et privé d’accès plusieurs médias, dont Vert, le Canard enchaîné ou R…",
-      "link": "https://vert.eco/politique/je-navais-jamais-vu-ca-pour-son-premier-meeting-david-lisnard-trie-les-journalistes-et-bafoue-la-liberte-de-la-presse/",
-      "published": "Il y a 8 h"
+      "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
+      "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la mer sans la vider. Et vous allez voir, le résultat est assez bluffant !",
+      "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "rfi-0",
+      "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "EN DIRECT: Trump estime que Poutine «veut un accord» pour mettre fin à la guerre en Ukraine, contrairement à Zelensky",
-      "summary": "Le sommet du G20 organisé par Donald Trump à Doral, près de Miami, en Floride, s'est achevé mardi 15 décembre sur une déclaration finale qui ne mentionne pas la guerre en Ukraine. Le Brésil, seul pays à ne pas avoir signé le document, dénon…",
-      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261215-sommet-du-g20-les-dirigeants-se-retrouvent-pour-une-deuxi%C3%A8me-journ%C3%A9e-des-accords-commerciaux-attendus",
-      "published": "Il y a 9 h"
+      "title": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
+      "summary": "Au dernier jour de sa visite à La Réunion, Marine Le Pen a été chahutée par une quarantaine d'opposants lors de son bref passage devant un monument en mémoire de l'abolition de l'esclavage. « Des gens indignes » et « d'extrême gauche », s'e…",
+      "link": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
+      "published": "Il y a 3 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Cadavres de moutons et «pressions» : en Bourgogne, des séances de cinéma sur le loup et le lynx annulées",
-      "summary": "À Château-Chinon, Tonnerre et Saulieu, des ciné-débats sur la cohabitation avec les grands prédateurs ont été déprogrammés ces dernières semaines après une action «coup de poing» d’éleveur·ses devant un cinéma. L’Observatoire de la liberté …",
-      "link": "https://vert.eco/biodiversite/cadavres-de-moutons-et-pressions-en-bourgogne-des-seances-de-cinema-sur-le-loup-et-le-lynx-annulees/",
-      "published": "Il y a 11 h"
+      "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
+      "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord avec la municipalité socialiste au sujet du renouvellement de sa convention d'occupation, …",
+      "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Brésil, l’agro-industrie étend son influence, au détriment de l’environnement",
-      "summary": "Ce secteur, qui représente un quart du PIB national, a connu un essor spectaculaire depuis les années 1960. Le groupe parlementaire qui défend ses intérêts a encore gagné du terrain au Congrès lors des élections législatives du 5 octobre.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/15/au-bresil-comment-l-agro-industrie-etend-son-influence-au-detriment-de-l-environnement_6821822_3234.html",
-      "published": "Il y a 13 h"
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Les émissaires de Trump en Biélorussie pour un échange de prisonniers russes et ukrainiens",
+      "summary": "Les émissaires américains Steve Witkoff et Jared Kushner sont arrivés mercredi en Biélorussie pour assister à un échange de prisonniers de guerre entre la Russie et l'Ukraine, présenté comme inédit par son ampleur et seul résultat des pourp…",
+      "link": "https://www.rfi.fr/fr/europe/20261216-les-%C3%A9missaires-de-trump-au-b%C3%A9larus-pour-un-%C3%A9change-de-prisonniers-russes-et-ukrainiens",
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Pesticides dans l’eau potable : comment l’État français «pousse à l’inaction»",
-      "summary": "Des millions de Français·es sont alimenté·es par une eau contaminée aux pesticides. Pourtant, l’État minore l’ampleur du phénomène et tarde à protéger les populations exposées, dénonce l’association Générations futures dans un nouveau rappo…",
-      "link": "https://vert.eco/sante-environnement/pesticides-dans-leau-potable-comment-letat-francais-pousse-a-linaction/",
-      "published": "Il y a 14 h"
+      "title": "«Si je n’avais pas planté, je serais mort» : à Gaza, ces paysans cultivent des terres polluées par les bombes",
+      "summary": "Vert a pu interroger des agriculteurs palestiniens qui continuent de travailler en temps de guerre. Leurs terres sont presque toutes contaminées à cause des bombardements, pointe un récent rapport d’Oxfam et de l’Observatoire des conflits e…",
+      "link": "https://vert.eco/international/si-je-navais-pas-plante-je-serais-mort-a-gaza-ces-paysans-cultivent-des-terres-polluees-par-les-bombes/",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "«Il n’a jamais abandonné» : Raoni, chef amazonien devenu icône mondiale, est mort",
-      "summary": "Décédé lundi, le cacique a consacré sa vie à défendre les droits des peuples autochtones du Brésil, dont il a exporté les combats à l’international. Portrait.",
-      "link": "https://vert.eco/international/il-na-jamais-abandonne-raoni-chef-amazonien-devenu-icone-mondiale-sest-eteint/",
-      "published": "Il y a 15 h"
+      "title": "« Conflits d’intérêts », « manque d’efficacité » : l’Autorité de la concurrence alerte sur les défaillances du modèle français de gestion des déchets",
+      "summary": "Dans un avis rendu mercredi 16 décembre, le régulateur appelle à une refonte en profondeur des filières à responsabilité élargie du producteur.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/16/conflits-d-interets-manque-d-efficacite-l-autorite-de-la-concurrence-alerte-sur-les-defaillances-du-modele-francais-de-gestion-des-dechets_6822179_3244.html",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Pesticides : comment les pouvoirs publics normalisent peu à peu la pollution de l’eau potable",
-      "summary": "Près de 40 % des Français ont été alimentés en 2025 par une eau non conforme si on réintègre des polluants dispensés du seuil réglementaire au terme d’expertises controversées.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/15/pesticides-comment-les-pouvoirs-publics-normalisent-peu-a-peu-la-pollution-de-l-eau-potable_6821780_3244.html",
-      "published": "Il y a 19 h"
+      "title": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
+      "summary": "Au terme de négociations âpres, les Vingt-Sept se sont mis d’accord pour la baisse du taux de capture des soles dans le golfe de Gascogne, la question des sardines reste pour sa part en suspens.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
+      "published": "Il y a 5 h"
     },
     {
       "id": "bonpote-0",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
+      "category": "ecolo",
+      "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
+      "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
+      "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Suède: face aux attaques hybrides, l'île de Gotland se prépare «à la fois aux crises et à la guerre»",
+      "summary": "Journée spéciale sur RFI, ce 16 décembre, consacrée aux guerres hybrides à travers le monde. L'île suédoise très touristique de Gotland, au milieu de la mer Baltique, subit depuis près de deux ans des actes de sabotage : un câble sous-marin…",
+      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261215-su%C3%A8de-face-aux-attaques-hybrides-l-%C3%AEle-de-gotland-se-pr%C3%A9pare-%C3%A0-la-fois-aux-crises-et-%C3%A0-la-guerre",
+      "published": "Il y a 15 h"
+    },
+    {
+      "id": "vert-3",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«Je n’avais jamais vu ça» : pour son premier meeting, David Lisnard trie les journalistes et bafoue la liberté de la presse",
+      "summary": "En vogue dans les sondages, David Lisnard tenait son premier meeting de campagne à Lyon, dimanche. L’équipe du candidat ultralibéral a opéré un tri entre les journalistes et privé d’accès plusieurs médias, dont Vert, le Canard enchaîné ou R…",
+      "link": "https://vert.eco/politique/je-navais-jamais-vu-ca-pour-son-premier-meeting-david-lisnard-trie-les-journalistes-et-bafoue-la-liberte-de-la-presse/",
+      "published": "Il y a 22 h"
+    },
+    {
+      "id": "bonpote-1",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
@@ -212,33 +222,23 @@
       "published": "Il y a 1 j"
     },
     {
-      "id": "bonpote-1",
+      "id": "bonpote-2",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 1 j"
-    },
-    {
-      "id": "bonpote-2",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
-      "category": "ecolo",
-      "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
-      "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
-      "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 4 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "bonpote-3",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Pourquoi la France est un paradis fiscal",
-      "summary": "À votre avis : quel est le pays qui a été décrit par le Financial Times comme « dominé, plus que tout autre en Europe de l’Ouest, par des milliardaires puissants qui paient relativement peu d’impôts » ? La France ! Le journal britannique, r…",
-      "link": "https://bonpote.com/pourquoi-la-france-est-un-paradis-fiscal/",
+      "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
+      "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
+      "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
       "published": "Il y a 5 j"
     }
   ]
