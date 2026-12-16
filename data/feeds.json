@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-16T15:02:53.816862Z",
+  "updated_at": "2026-12-16T15:52:20.716923Z",
   "items": [
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
+      "summary": "Le président de la République a accueilli mercredi une réunion de la \"coalition antibalistique\" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Noël : les catalogues de jeux pour enfants envahissent les magasins",
+      "summary": "À l'approche de Noël, les catalogues de jouets arrivent dans les maisons, ayant toujours un grand succès autant chez les enfants que chez les parents. Les pages de ces catalogues conservent tout de même, pour des raisons commerciales, des s…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-no%C3%ABl-les-catalogues-de-jeux-pour-enfants-envahissent-les-magasins",
+      "published": "Il y a 6 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Réunion à Paris : \"l'objectif de Poutine est de briser\" l'Ukraine cet hiver accuse Zelensky",
+      "summary": "L'objectif de Vladimir Poutine est de \"briser\" l'Ukraine \"cet hiver\" en ravageant les zones civiles faute de pouvoir avancer sur le front, a accusé mercredi 16 décembre depuis Paris le président ukrainien Volodymyr Zelensky. Pour soutenir K…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-r%C3%A9union-%C3%A0-paris-l-objectif-de-poutine-est-de-briser-l-ukraine-cet-hiver-accuse-zelensky",
+      "published": "Il y a 11 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Malawi : la mine de terres rares de Kangankunde débute sa production",
+      "summary": "Le ministre malawite des Mines inaugure lundi 14 décembre officiellement la mine de terres rares de Kangankunde, dans le district de Balaka, dans le sud du pays. La compagnie australienne Lindian Resources, propriétaire de la mine prévoit d…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-malawi-la-mine-de-terres-rares-de-kangankunde-d%C3%A9bute-sa-production",
+      "published": "Il y a 16 min"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Mobilisation du 19 décembre : le ministre de l'Intérieur demande aux préfets d'être \"très réactifs\" lors de cette journée \"à haut risque\"",
+      "summary": "Dans un télégramme envoyé mardi aux préfets, Laurent Nuñez s'inquiète des risques de pillages, de dégradations des bâtiments publics et de blocages des axes de circulation.",
+      "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-ministre-de-l-interieur-demande-aux-prefets-d-etre-tres-reactifs-face-a-une-journee-a-haut-risque_8331915.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 17 min"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Le Maroc nomme une ambassadrice en Israël : \"une décision historique\" (Eisenkot)",
+      "summary": "Le roi du Maroc, Mohammed VI, a nommé lundi 14 décembre pour la première fois une ambassadrice en Israël, une décision aussitôt saluée comme \"historique\" par le nouveau Premier ministre israélien, Gadi Eisenkot. La future ambassadrice est l…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-le-maroc-nomme-une-ambassadrice-en-isra%C3%ABl-une-d%C3%A9cision-historique-eisenkot",
+      "published": "Il y a 19 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Fin du suspense, Paul Seixas participera bien au Tour de France 2027",
+      "summary": "La pépite française de Decathlon CMA-CGM sera bien présente au départ de la Grande Boucle à Edimbourg (Ecosse), le 2 juillet prochain.",
+      "link": "https://www.franceinfo.fr/sports/cyclisme/paul-seixas/fin-du-suspense-paul-seixas-participera-bien-au-tour-de-france-2027_8331921.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 26 min"
+    },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
@@ -9,37 +79,7 @@
       "title": "Budget 2027 : de nombreux sénateurs de la droite et du centre quittent l'hémicycle pour dénoncer la \"mascarade budgétaire\" du gouvernement",
       "summary": "Par ce mouvement d'humeur rarissime, ils entendent manifester leur hostilité aux arbitrages du Premier ministre sur le budget, notamment l'effort demandé aux collectivités locales.",
       "link": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 min"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "En direct : le PSG affronte les Mamelodi Sundowns en finale de la Coupe intercontinentale",
-      "summary": "Les hommes de Luis Enrique affrontent mercredi à 17h, heure de Paris, l'équipe sud-africaine des Mamelodi Sundowns en finale de la Coupe intercontinentale de la Fifa. L'occasion de conclure l'année historique du club de la capitale avec un …",
-      "link": "https://www.france24.com/fr/sports/20261216-coupe-intercontinentale-le-psg-affronte-les-mamelodi-sundowns-pour-un-dernier-troph%C3%A9e-en-2026",
-      "published": "Il y a 20 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Présidentielle française 2027 : une élection sous influence ?",
-      "summary": "Le président russe, Vladimir Poutine, qui est régulièrement accusé d’attiser la guerre dite hybride contre les Européens, n’en demeure pour autant pas le seul acteur. En cette journée spéciale sur France 24, nous tentons de comprendre les e…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261216-pr%C3%A9sidentielle-fran%C3%A7aise-2027-une-%C3%A9lection-sous-influence",
-      "published": "Il y a 27 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 Le budget de l'État adopté à l'Assemblée après l'échec de nouvelles motions de censure",
-      "summary": "",
-      "link": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
-      "published": "Il y a 27 min"
+      "published": "Il y a 30 min"
     },
     {
       "id": "rfi-2",
@@ -49,36 +89,6 @@
       "title": "La France appelle «tous ceux qui peuvent» à livrer des intercepteurs balistiques à l'Ukraine",
       "summary": "Dans le cadre d'une visite de son homologue ukrainien Volodymyr Zelensky à Paris, le président français Emmanuel Macron a appelé mercredi 16 décembre les pays qui le peuvent à fournir à l'Ukraine des intercepteurs de missiles. Ces derniers …",
       "link": "https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
-      "published": "Il y a 50 min"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Guerre en Ukraine : le premier intercepteur antibalistique ukraino-européen sera testé \"au début de l'année 2027\", annonce Emmanuel Macron",
-      "summary": "Le président de la République a accueilli mercredi une réunion de la \"coalition antibalistique\" qui travaille sur le projet Freyja, qui vise à mettre au point un système de défense alternatif au Patriot américain.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 50 min"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Un message important aux Français\" : le Sénat approuve en première lecture le projet de loi contre le racisme et l'antisémitisme",
-      "summary": "Le gouvernement a salué \"un front commun\" contre la haine, tandis que des élus de gauche ont déploré un texte d'une portée limitée, qui n'aborde ni la prévention, ni l'éducation, ni les moyens financiers alloués à la lutte contre le racisme…",
-      "link": "https://www.franceinfo.fr/societe/racisme/un-message-important-aux-francais-le-senat-approuve-en-premiere-lecture-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme_8331936.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 51 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Italie : les organisations ont subi en moyenne 25 % de cyberattaques de plus que la moyenne mondiale",
-      "summary": "Les entreprises européennes resteront exposées en 2027 aux \"menaces hybrides\", telles que des cyberattaques et des campagnes d'influence, principalement en provenance de Russie, alerte jeudi 26 novembre International SOS. Retour sur les mil…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-italie-les-organisations-ont-subi-en-moyenne-25-de-cyberattaques-de-plus-que-la-moyenne-mondiale",
       "published": "Il y a 1 h"
     },
     {
@@ -89,7 +99,7 @@
       "title": "L’Union européenne continuera à exporter des déchets en Inde et en Egypte",
       "summary": "La publication de la liste des pays où l’UE continuera d’envoyer des déchets métalliques a été retardée de plusieurs semaines, ayant suscité de nombreuses discussions à Bruxelles ; elle se heurtait en particulier à une loi de 2024 favorisan…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-continuera-a-exporter-des-dechets-en-inde-et-en-egypte_6822201_3244.html",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -99,16 +109,6 @@
       "title": "Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes",
       "summary": "Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "La famille de Ginette Kolinka confirme sa présence à l'hommage national demain",
-      "summary": "Les proches de Ginette Kolinka, ancienne déportée, ont affirmé leur opposition à la présence de membres du Rassemblement national lors de l'hommage national qui lui sera rendu.",
-      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/la-famille-de-ginette-kolinka-confirme-sa-presence-a-l-hommage-national-de-jeudi_8331876.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
     },
     {
@@ -119,7 +119,7 @@
       "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
       "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la mer sans la vider. Et vous allez voir, le résultat est assez bluffant !",
       "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-1",
@@ -129,7 +129,7 @@
       "title": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
       "summary": "Au dernier jour de sa visite à La Réunion, Marine Le Pen a été chahutée par une quarantaine d'opposants lors de son bref passage devant un monument en mémoire de l'abolition de l'esclavage. « Des gens indignes » et « d'extrême gauche », s'e…",
       "link": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-1",
@@ -146,10 +146,10 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Les émissaires de Trump en Biélorussie pour un échange de prisonniers russes et ukrainiens",
-      "summary": "Les émissaires américains Steve Witkoff et Jared Kushner sont arrivés mercredi en Biélorussie pour assister à un échange de prisonniers de guerre entre la Russie et l'Ukraine, présenté comme inédit par son ampleur et seul résultat des pourp…",
+      "title": "Kiev et Moscou échangent 502 prisonniers de guerre en présence des émissaires américains en Biélorussie",
+      "summary": "Kiev et Moscou ont procédé mercredi 16 décembre en Biélorussie à un nouvel échange de prisonniers de guerre, portant sur 502 personnes de chaque camp, en présence des émissaires américains Steve Witkoff et Jared Kushner. L'échange est le ré…",
       "link": "https://www.rfi.fr/fr/europe/20261216-les-%C3%A9missaires-de-trump-au-b%C3%A9larus-pour-un-%C3%A9change-de-prisonniers-russes-et-ukrainiens",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "vert-2",
@@ -159,7 +159,7 @@
       "title": "«Si je n’avais pas planté, je serais mort» : à Gaza, ces paysans cultivent des terres polluées par les bombes",
       "summary": "Vert a pu interroger des agriculteurs palestiniens qui continuent de travailler en temps de guerre. Leurs terres sont presque toutes contaminées à cause des bombardements, pointe un récent rapport d’Oxfam et de l’Observatoire des conflits e…",
       "link": "https://vert.eco/international/si-je-navais-pas-plante-je-serais-mort-a-gaza-ces-paysans-cultivent-des-terres-polluees-par-les-bombes/",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -179,7 +179,7 @@
       "title": "L’UE conclut un accord sur les quotas de pêche en 2027, avec une baisse pour la sole",
       "summary": "Au terme de négociations âpres, les Vingt-Sept se sont mis d’accord pour la baisse du taux de capture des soles dans le golfe de Gascogne, la question des sardines reste pour sa part en suspens.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/16/l-union-europeenne-conclut-un-accord-sur-les-quotas-de-peche-en-2027-avec-une-baisse-pour-la-sole_6822176_3244.html",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "bonpote-0",
@@ -199,7 +199,7 @@
       "title": "Suède: face aux attaques hybrides, l'île de Gotland se prépare «à la fois aux crises et à la guerre»",
       "summary": "Journée spéciale sur RFI, ce 16 décembre, consacrée aux guerres hybrides à travers le monde. L'île suédoise très touristique de Gotland, au milieu de la mer Baltique, subit depuis près de deux ans des actes de sabotage : un câble sous-marin…",
       "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261215-su%C3%A8de-face-aux-attaques-hybrides-l-%C3%AEle-de-gotland-se-pr%C3%A9pare-%C3%A0-la-fois-aux-crises-et-%C3%A0-la-guerre",
-      "published": "Il y a 15 h"
+      "published": "Il y a 16 h"
     },
     {
       "id": "vert-3",
