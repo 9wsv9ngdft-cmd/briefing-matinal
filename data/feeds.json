@@ -1,15 +1,35 @@
 {
-  "updated_at": "2026-12-17T10:45:37.195845Z",
+  "updated_at": "2026-12-17T11:30:30.768738Z",
   "items": [
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Climat : le fonds international pour les pertes et dommages va verser 83,6 millions de dollars à cinq pays vulnérables",
+      "summary": "Avec ces indemnisations, l’Arménie, la Côte d’Ivoire, la Jamaïque, la Somalie et le Vanuatu vont pouvoir renforcer leurs infrastructures ou tenter de s’adapter, par exemple, à des inondations à répétition.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
+      "published": "Il y a 1 min"
+    },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah",
-      "summary": "La famille de Ginette Kolinka assistera bien à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.",
+      "title": "Hommage national à Ginette Kolinka : Emmanuel Macron salue \"une voix contre l'oubli et le silence\"",
+      "summary": "La famille de Ginette Kolinka assiste à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.",
       "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 15 min"
+      "published": "Il y a 23 min"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Indécent\", \"indigne\" : à l'hommage national à Ginette Kolinka, la classe politique outrée par la présence d'élus du Rassemblement national",
+      "summary": "La présence d'élus du Rassemblement national à l'hommage national rendu à Ginette Kolinka aux Invalides, indigne de nombreux élus de la classe politique.",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/indecent-indigne-a-l-hommage-national-a-ginette-kolinka-la-classe-politique-outree-par-la-presence-d-elus-du-rassemblement-national_8333436.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 37 min"
     },
     {
       "id": "rfi-0",
@@ -19,56 +39,46 @@
       "title": "EN DIRECT - France: hommage national à Ginette Kolinka, survivante du camp nazi d'Auschwitz-Birkenau",
       "summary": "En France, le président Emmanuel Macron préside, jeudi 17 décembre, une cérémonie nationale d'hommage à Ginette Kolinka, l'une des dernières rescapées des camps de la mort nazis, décédée le 9 décembre à l'âge de 101 ans. Déportée à Auschwit…",
       "link": "https://www.rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Hommage à Ginette Kolinka : la présence du RN malgré l'opposition de la famille est \"totalement indigne\", réagit Éric Dupond-Moretti",
-      "summary": "L'ancien ministre de la Justice, invité de franceinfo jeudi, fustige la présence du RN à l'hommage national qui se tiendra dans la cour d'honneur des Invalides.",
-      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-la-presence-du-rn-malgre-l-opposition-de-la-famille-est-totalement-indigne-reagit-eric-dupond-moretti_8333112.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
-      "summary": "Des élèves du lycée professionnel Eugène-Montel, près de Toulouse, gardent un souvenir marquant de la rencontre avec la rescapée d'Auschwitz-Birkenau. À l'annonce de sa mort, ils mesurent l'importance de transmettre à leur tour son témoigna…",
-      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Le RN lui vole cet adieu à la nation\", déplore un des petits-fils de Ginette Kolinka, qui n'assistera pas à la cérémonie d'hommage",
-      "summary": "Les deux petits-fils de Ginette Kolinka, invités de France Inter jeudi, regrettent la participation du RN à l'hommage national rendu à leur grand-mère aux Invalides.",
-      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
-      "summary": "Le président américain Donald Trump a posé son veto mercredi à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes ava…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
+      "title": "Sexe, mensonges et semi-conducteurs: comment l’affaire Nvidia est devenue un scandale d’État",
+      "summary": "Après les auditions de Jensen Huang, le patron de Nvidia, place à Howard Lutnick, qui sera soumis à partir de ce jeudi 17 décembre aux questions des sénateurs démocrates et républicains. Avec une question cruciale : le secrétaire d'État au …",
+      "link": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261217-sexe-mensonges-et-semi-conducteurs-comment-l-affaire-nvidia-est-devenue-un-scandale-d-%C3%A9tat",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
+      "summary": "Des élèves du lycée professionnel Eugène-Montel, près de Toulouse, gardent un souvenir marquant de la rencontre avec la rescapée d'Auschwitz-Birkenau. À l'annonce de sa mort, ils mesurent l'importance de transmettre à leur tour son témoigna…",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Le RN lui vole cet adieu à la nation\", déplore un des petits-fils de Ginette Kolinka, qui n'assistera pas à la cérémonie d'hommage",
+      "summary": "Les deux petits-fils de Ginette Kolinka, invités de France Inter jeudi, regrettent la participation du RN à l'hommage national rendu à leur grand-mère aux Invalides.",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 4 h"
     },
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
-      "summary": "Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, comparable, à un endroit…",
-      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
+      "summary": "Le président américain Donald Trump a posé son veto mercredi à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes ava…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
       "published": "Il y a 5 h"
     },
     {
@@ -76,10 +86,20 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
+      "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+      "summary": "Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, comparable, à un endroit…",
+      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
       "title": "Dans le Vercors, Pont-en-Royans contraint de sacrifier un quartier en raison de la multiplication des éboulements",
       "summary": "Dans le très touristique village isérois, construit en partie à flanc de montagne, un quartier sera entièrement détruit au printemps 2027 en raison des chutes de roches du mont Baret, accentuées par le changement climatique.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/17/dans-le-vercors-pont-en-royans-contraint-de-sacrifier-un-quartier-en-raison-de-la-multiplication-des-eboulements_6822499_3244.html",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-0",
@@ -89,7 +109,7 @@
       "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
       "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodi…",
       "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "rfi-1",
@@ -99,36 +119,16 @@
       "title": "Des centaines de Congolais exposés à une radioactivité trop élevée",
       "summary": "En RDC, plusieurs centaines de personnes vivant près de mines de cobalt des provinces du Haut-Katanga et du Lualaba sont exposées à de l’uranium, parfois bien au-delà des seuils autorisés pour le public, sans être informées des dangers. RFI…",
       "link": "https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN",
-      "summary": "Elle était l'une des dernières rescapées du camp d'extermination nazi d'Auschwitz-Birkenau. Ginette Kolinka, décédée le 9 décembre à 101 ans, va recevoir un hommage national de la France ce 17 décembre dans la matinée. Emmanuel Macron prési…",
-      "link": "https://www.rfi.fr/fr/france/20261217-hommage-national-%C3%A0-ginette-kolinka-en-france-un-moment-de-recueillement-obscurci-par-le-rn",
       "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Les Techno-prophètes  », une BD qui dénonce les méfaits environnementaux de l’IA",
-      "summary": "L’ingénieur Philippe Bihouix et le dessinateur Vincent Perriot mettent en scène, dans leur nouvel album, l’extractivisme sous-jacent aux espoirs nourris par les barons de la tech de voir les services qu’ils développent régler chacun des pro…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/16/les-techno-prophetes-une-bd-qui-denonce-les-mefaits-environnementaux-de-l-ia_6822258_3232.html",
-      "published": "Il y a 16 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
-      "summary": "La cour d’appel de Bordeaux a jugé, mardi 15 décembre, que la porte-parole de l’association Alerte aux toxiques avait « dénigré » la filière viticole bordelaise. Valérie Murat envisage de se pourvoir en cassation.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
+      "title": "« Les Techno-prophètes  », une BD qui dénonce les méfaits environnementaux de l’IA",
+      "summary": "L’ingénieur Philippe Bihouix et le dessinateur Vincent Perriot mettent en scène, dans leur nouvel album, l’extractivisme sous-jacent aux espoirs nourris par les barons de la tech de voir les services qu’ils développent régler chacun des pro…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/16/les-techno-prophetes-une-bd-qui-denonce-les-mefaits-environnementaux-de-l-ia_6822258_3232.html",
       "published": "Il y a 17 h"
     },
     {
@@ -139,7 +139,7 @@
       "title": "Aubervilliers, La Courneuve, Saint-Denis… Huit communes de Seine-Saint-Denis suspendent l’installation de data centers",
       "summary": "L’intercommunalité Plaine commune (Seine-Saint-Denis), présidée par l’insoumis Bally Bagayoko, a voté à l’unanimité un moratoire sur l’installation de nouveaux centres de données, a-t-on appris ce mercredi. Les élu·es entendent mettre un co…",
       "link": "https://vert.eco/chaleurs-actuelles/aubervilliers-la-courneuve-saint-denis-huit-communes-de-seine-saint-denis-suspendent-linstallation-de-data-centers/",
-      "published": "Il y a 17 h"
+      "published": "Il y a 18 h"
     },
     {
       "id": "vert-2",
@@ -149,7 +149,7 @@
       "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
       "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la mer sans la vider. Et vous allez voir, le résultat est assez bluffant !",
       "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
-      "published": "Il y a 22 h"
+      "published": "Il y a 23 h"
     },
     {
       "id": "vert-3",
@@ -159,7 +159,7 @@
       "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
       "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord avec la municipalité socialiste au sujet du renouvellement de sa convention d'occupation, …",
       "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
-      "published": "Il y a 23 h"
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-0",
@@ -207,7 +207,7 @@
       "sourceKey": "reporterre",
       "category": "ecolo",
       "title": "« L'eau du robinet est marron » : à Mayotte, la crainte de troubles neurologiques chez les enfants",
-      "summary": "À Mayotte, un tiers des habitants sont privés d'eau du robinet, qui vire au vert ou au marron. En cause, les taux de manganèse multipliés par six, dans un territoire qui rationne l'eau depuis dix ans. Bouteilles vides à la main, Hounaïda Ma…",
+      "summary": "À Mayotte, un tiers des habitants sont privés d'eau du robinet, qui vire au vert ou au marron. En cause, les taux de manganèse multipliés par six, dans un territoire qui rationne l'eau depuis dix ans. Tsimkoura (Mayotte), reportage Bouteill…",
       "link": "https://reporterre.net/L-eau-du-robinet-est-marron-a-Mayotte-la-crainte-de-troubles-neurologiques-chez-les",
       "published": "Récent"
     },
