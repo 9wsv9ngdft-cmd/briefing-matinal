@@ -1,75 +1,105 @@
 {
-  "updated_at": "2026-12-17T18:16:38.212280Z",
+  "updated_at": "2026-12-17T22:42:07.570356Z",
   "items": [
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Hommage national à Ginette Kolinka : Le Rassemblement National rattrapé par son passé",
-      "summary": "En 2018, le Front national change de nom pour devenir le Rassemblement National, mais son passé de parti antisémite continue, malgré la stratégie de dédiabolisation, de le poursuivre. Et quand la France rend un hommage national à Ginette Ko…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261217-hommage-national-%C3%A0-ginette-kolinka-le-rassemblement-national-rattrap%C3%A9-par-son-pass%C3%A9",
-      "published": "Il y a 34 min"
-    },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Le journaliste et documentariste Serge Moati, présentateur de l'émission politique \"Ripostes\", est mort à l'âge de 80 ans",
-      "summary": "\"La famille de Serge Moati annonce son décès ce matin à l'hôpital Ambroise-Paré des suites d'un infarctus\", ont déclaré ses proches dans un communiqué transmis à l'AFP.",
-      "link": "https://www.franceinfo.fr/economie/medias/le-journaliste-et-documentariste-serge-moati-presentateur-de-l-emission-politique-ripostes-est-mort-a-l-age-de-80-ans_8333943.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 37 min"
+      "title": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+      "summary": "Le patron du Modem estime qu'il y a \"des millions de Français qui ne veulent ni des deux extrêmes, ni d'un ultra qui met à bas l'équilibre de la société français\".",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 53 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
+      "summary": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais aussi exprimer une colère face au manque d…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
+      "published": "Il y a 56 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Tunisie : des manifestations 16 ans après le début du Printemps arabe",
-      "summary": "Des milliers de manifestants se sont réunis dans les rues de Tunis. Ils dénoncent la dégradation de la situation économique et la répression visant les voix critiques à l'encontre du président Kaïs Saïed. La date n'a pas été choisie au hasa…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-tunisie-des-manifestations-16-ans-apr%C3%A8s-le-d%C3%A9but-du-printemps-arabe",
-      "published": "Il y a 42 min"
+      "title": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
+      "summary": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique intercontinental RS-28 Sarmat, surnommé \"Sata…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie",
+      "published": "Il y a 57 min"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
+      "summary": "Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi déno…",
+      "link": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Ukraine : l'UE accélère le rapprochement avec Kiev après le G20",
-      "summary": "Après un G20 auquel l'Ukraine n'a pas été conviée, l'UE a décidé de marquer le coup. Les dirigeants européens se sont affichés aux côtés du président ukrainien et ont affirmé avoir ouvert de nouveaux volets de négociations en vue de l'adhés…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-ukraine-l-ue-acc%C3%A9l%C3%A8re-le-rapprochement-avec-kiev-apr%C3%A8s-le-g20",
-      "published": "Il y a 44 min"
+      "title": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
+      "summary": "Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du P…",
+      "link": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
+      "summary": "Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu'il \"porterait préjudice aux victimes\" de Jeffrey Epstein et jugeant cette loi \"manifestement anticonstitutionnelle\".",
+      "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "France : la Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
-      "summary": "La Cour ⁠de cassation a rejeté ​mercredi 16 décembre les questions prioritaires de constitutionnalité (QPC) soumises par Marine Le ​Pen dans l'affaire dite des \"assistants parlementaires européens du Front national (FN)\".",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261217-france-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalit%C3%A9-de-marine-le-pen",
-      "published": "Il y a 45 min"
+      "title": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
+      "summary": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposit…",
+      "link": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Votre commune a-t-elle gagné ou perdu des habitants ? Visualisez l'évolution de la population chez vous depuis 1968",
-      "summary": "Les littoraux atlantique et méditerranéen continuent d'attirer des habitants, tandis qu'une vaste diagonale du nord-est au sud-ouest de l'Hexagone voit sa population diminuer. Toulouse dépasse Lyon et devient la troisième ville de France.",
-      "link": "https://www.franceinfo.fr/france/carte-votre-commune-a-t-elle-gagne-ou-perdu-des-habitants-visualisez-l-evolution-de-la-population-chez-vous-depuis-1968_8333736.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 59 min"
+      "title": "Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain",
+      "summary": "Le produit intérieur brut de l'Iran a baissé de près de 11 % en six mois, entre mars et septembre dernier, c'est-à-dire depuis la guerre lancée par Israël et les États-Unis. Le blocus américain sur le pétrole et le gaz, l'inflation et les p…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain",
+      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "États-Unis: le Congrès s'apprête à riposter après le veto de Donald Trump à une loi sur les dossiers Epstein",
-      "summary": "Le président américain a attendu les dernières minutes pour bloquer un texte qui aurait exigé la transparence du ministère de la Justice dans l'affaire Jeffrey Epstein. Adoptée à une écrasante majorité par les deux chambres du Congrès, la l…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-le-congr%C3%A8s-s-appr%C3%AAte-%C3%A0-riposter-apr%C3%A8s-le-veto-de-donald-trump-%C3%A0-une-loi-sur-les-dossiers-epstein",
-      "published": "Il y a 1 h"
+      "title": "Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant",
+      "summary": "Le Congrès américain a voté jeudi 17 décembre pour contourner formellement le veto de Donald Trump sur une loi exigeant plus de transparence dans l'affaire Epstein, infligeant un camouflet cinglant au président républicain. « Je n'ai rien à…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
+      "summary": "Le pourvoi formé par Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du FN sera bien examiné le 4 mars, car la Cour de cassation n'a pas transmis de question prioritaire de constitutionnalité au Con…",
+      "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/onvousrepond-course-a-la-presidentielle-pourvoi-en-cassation-decision-du-conseil-constitutionnel-notre-journaliste-a-repondu-a-vos-questions-sur-les-prochaines-etapes-pour-marine-le-pen_8333844.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
       "id": "rfi-1",
@@ -79,7 +109,7 @@
       "title": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion",
       "summary": "Après avoir été tenu à l'écart du G20 de Miami, Volodymyr Zelensky a trouvé à Bruxelles le soutien qu'il était venu chercher. Les Vingt-Sept ont décidé d'ouvrir d'ici à la fin de l'année tous les chapitres restants des négociations d'adhési…",
       "link": "https://www.rfi.fr/fr/europe/20261217-zelensky-%C3%A0-bruxelles-l-ue-ouvre-%C3%A0-l-ukraine-les-derniers-chapitres-de-ses-n%C3%A9gociations-d-adh%C3%A9sion",
-      "published": "Il y a 1 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -89,17 +119,7 @@
       "title": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
       "summary": "Le gouvernement veut mettre un terme à 220 000 contrats accusés de peser trop lourd sur les finances publiques. Le groupe parlementaire Ensemble pour la République entend saisir le Conseil constitutionnel sur cette disposition très largemen…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Irak: en quête de souveraineté, Bagdad face aux groupes armés et aux influences régionales",
-      "summary": "Dans l'ombre de la guerre qui bouleverse le Moyen-Orient, les autorités irakiennes continuent de lutter pour imposer la souveraineté du pays. Depuis des décennies, l'Irak est un terrain de conflit indirect entre les grandes puissances régio…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261217-irak-en-qu%C3%AAte-de-souverainet%C3%A9-bagdad-face-aux-groupes-arm%C3%A9s-et-aux-influences-r%C3%A9gionales",
-      "published": "Il y a 2 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -109,17 +129,7 @@
       "title": "Les deux derniers pandas du ZooParc de Beauval ont quitté la France pour la Chine, en attendant un nouveau couple",
       "summary": "Les deux ursidés ont quitté leur zoo jeudi avant de s’envoler pour la Chine, laissant l’Hexagone sans aucun représentant de cette espèce pour la première fois depuis 2012 jusqu’à l’arrivée d’un nouveau couple en janvier.",
       "link": "https://www.lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
-      "summary": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndica…",
-      "link": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "vert-0",
@@ -129,7 +139,7 @@
       "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
       "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de questions lui sont posées sur le sujet depuis des semaines, comme le révèle une analyse inédite…",
       "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
-      "published": "Il y a 4 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -139,27 +149,7 @@
       "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
       "summary": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a « pas pris les mesures nécessaires » pour mettre fin aux dépassements des normes dans sept régions.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: des citoyens arabes visés par une flambée de violences racistes lors de manifestations pro-Netanyahu",
-      "summary": "En Israël, la tension monte d’un cran dans la rue. Depuis plusieurs jours, des manifestations de la droite contre le gouvernement de Gadi Eisenkot dégénèrent en violences racistes contre des citoyens arabes. Après une nouvelle nuit agitée p…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261217-isra%C3%ABl-des-citoyens-arabes-vis%C3%A9s-par-une-flamb%C3%A9e-de-violences-racistes-lors-de-manifestations-pro-netanyahu",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Cinq séquences marquantes de la cérémonie d'hommage national à Ginette Kolinka, l'une des dernières survivantes de la Shoah",
-      "summary": "Le président Emmanuel Macron a honoré, jeudi, une \"voix contre l'oubli\", qui a \"rompu le silence\" sur les camps de la mort nazis.",
-      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/videos-cinq-sequences-marquantes-de-la-ceremonie-d-hommage-national-a-ginette-kolinka-l-une-des-dernieres-survivantes-de-la-shoah_8333208.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "published": "Il y a 9 h"
     },
     {
       "id": "vert-1",
@@ -169,7 +159,7 @@
       "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
       "summary": "Après les révélations de Vert sur la contamination massive de l’environnement autour de l’usine Balsan Moquette à Arthon (Indre), la Fédération de pêche locale porte plainte contre l’industriel. Elle entend faire reconnaître les atteintes c…",
       "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
-      "published": "Il y a 6 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -179,7 +169,17 @@
       "title": "Plus de 83 millions de dollars seront versés à cinq pays par le fonds international pour les pertes et dommages causés par le dérèglement climatique",
       "summary": "Avec ces indemnisations, l’Arménie, la Côte d’Ivoire, la Jamaïque, la Somalie et le Vanuatu vont pouvoir renforcer leurs infrastructures ou tenter de s’adapter, par exemple, à des inondations à répétition.",
       "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 11 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
+      "summary": "La famille Mulliez a revendu la marque Pimkie à des repreneurs en 2023. \"Cash Investigation\" révèle les dessous de cette vente totalement confidentielle, et très particulière puisqu’il s’agit d’une vente dite \"à prix négatif\". Les Mulliez o…",
+      "link": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 13 h"
     },
     {
       "id": "vert-2",
@@ -189,7 +189,7 @@
       "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
       "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodi…",
       "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
-      "published": "Il y a 13 h"
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-3",
