@@ -1,74 +1,24 @@
 {
-  "updated_at": "2026-12-16T23:21:59.976394Z",
+  "updated_at": "2026-12-17T10:45:37.195845Z",
   "items": [
     {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Le Canada implique l'Iran dans des tirs contre la communauté juive et un consulat américain",
-      "summary": "Le Renseignement canadien a affirmé lundi que des fusillades depuis des véhicules, menées cette année contre des commerces juifs, des synagogues et le consulat américain à Toronto, portent la marque de modes d'action iraniens, et que des pr…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261216-canada-implique-iran-tirs-contre-communaute-juive-un-consulat-americain",
-      "published": "Il y a 6 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "G20 : Donald Trump a-t-il insulté Emmanuel Macron et humilié Andy Burnham ?",
-      "summary": "Alors que le sommet du G20 organisé par les États-Unis s’est clôturé par une déclaration finale muette sur le climat et la guerre en Ukraine, deux polémiques virales enflamment les réseaux sociaux. Donald Trump s'en serait pris directement …",
-      "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261216-g20-donald-trump-a-t-il-insult%C3%A9-emmanuel-macron-et-humili%C3%A9-andy-burnham",
-      "published": "Il y a 42 min"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Les dessous de l'accord commercial «historique» signé entre l'Union européenne et l'Inde",
-      "summary": "À l'occasion de la venue à Bruxelles, mercredi 16 décembre, du Premier ministre Narendra Modi pour un dîner officiel avec les Vingt-Sept, prévu dans la soirée à l'issue de la cérémonie de signature, l'Inde et l'Union européenne ont signé un…",
-      "link": "https://www.rfi.fr/fr/europe/20261216-les-dessous-de-l-accord-commercial-historique-sign%C3%A9-entre-l-union-europ%C3%A9enne-et-l-inde",
-      "published": "Il y a 53 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
-      "summary": "Les dirigeants européens réunis en sommet lundi ont formellement nommé l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne en remplacement de Christine Lagarde. Ils ont aussi approuvé l'entrée au di…",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "L'Espagnol Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE",
-      "summary": "Les dirigeants européens ont formellement nommé, mercredi 16 décembre, l'économiste espagnol Pablo Hernandez de Cos à la présidence de la Banque centrale européenne (BCE), où il remplacera en février 2027 la Française Christine Lagarde, a i…",
-      "link": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-2",
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Sébastien Lecornu active deux derniers 49.3 sur le budget de l'Etat et le budget de la Sécu pour 2027, leur adoption définitive attendue vendredi",
-      "summary": "L'adoption définitive des textes budgétaires aura lieu après d'ultimes discussions parlementaires et l'examen de nouvelles motions de censure que les groupes de gauche devraient déposer.",
-      "link": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-active-deux-derniers-49-3-sur-le-budget-de-l-etat-et-le-budget-de-la-secu-pour-2027-leur-adoption-definitive-attendue-vendredi_8332641.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "Hommage national à Ginette Kolinka : suivez la cérémonie consacrée à la survivante de la Shoah",
+      "summary": "La famille de Ginette Kolinka assistera bien à la cérémonie présidée par Emmanuel Macron, malgré la présence critiquée du Rassemblement national.",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/direct-hommage-national-a-ginette-kolinka-suivez-la-ceremonie-consacree-a-la-survivante-de-la-shoah-a-partir-de-11h30-aux-invalides_8331504.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 15 min"
     },
     {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
-      "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pou…",
-      "link": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
+      "title": "EN DIRECT - France: hommage national à Ginette Kolinka, survivante du camp nazi d'Auschwitz-Birkenau",
+      "summary": "En France, le président Emmanuel Macron préside, jeudi 17 décembre, une cérémonie nationale d'hommage à Ginette Kolinka, l'une des dernières rescapées des camps de la mort nazis, décédée le 9 décembre à l'âge de 101 ans. Déportée à Auschwit…",
+      "link": "https://www.rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau",
       "published": "Il y a 1 h"
     },
     {
@@ -76,29 +26,9 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Ce serait un aveu d'illégitimité républicaine\" : pourquoi Marine Le Pen et le RN n'entendent pas s'effacer de l'hommage à Ginette Kolinka, contre l'avis de la famille",
-      "summary": "Après avoir choisi par le passé de ne pas assister à certaines cérémonies officielles, Marine Le Pen entend désormais refuser toute mise à l'écart de son parti, au risque de raviver les critiques sur son héritage historique et sa légitimité…",
-      "link": "https://www.franceinfo.fr/politique/front-national/ce-serait-un-aveu-d-illegitimite-republicaine-pourquoi-marine-le-pen-et-le-rn-n-entendent-pas-s-effacer-de-l-hommage-a-ginette-kolinka-contre-l-avis-de-la-famille_8332452.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-      "summary": "La Cour de cassation a refusé, mercredi 16 décembre 2026, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. C'est un revers pour la candidate d'extrême droite…",
-      "link": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
-      "summary": "La plus haute juridiction française a examiné, mercredi, les questions prioritaires de constitutionnalité déposées dans le cadre du recours en cassation de Marine Le Pen, après sa condamnation en appel pour détournement de fonds publics eur…",
-      "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-[lestitres]",
+      "title": "Hommage à Ginette Kolinka : la présence du RN malgré l'opposition de la famille est \"totalement indigne\", réagit Éric Dupond-Moretti",
+      "summary": "L'ancien ministre de la Justice, invité de franceinfo jeudi, fustige la présence du RN à l'hommage national qui se tiendra dans la cour d'honneur des Invalides.",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-la-presence-du-rn-malgre-l-opposition-de-la-famille-est-totalement-indigne-reagit-eric-dupond-moretti_8333112.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
     },
     {
@@ -106,19 +36,39 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Dumas",
-      "summary": "L'humoriste, qui avait provoqué un grave accident de voiture en février 2023 et avait été condamné à deux ans de prison ferme, s'est confié sur la chaîne YouTube de la journaliste et réalisatrice Mireille Dumas. Franceinfo diffuse des extra…",
-      "link": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html#xtor=RSS-3-[lestitres]",
+      "title": "\"Raconter ce qu'elle a dit et ne rien déformer\" : des lycéens marqués par leur rencontre avec Ginette Kolinka",
+      "summary": "Des élèves du lycée professionnel Eugène-Montel, près de Toulouse, gardent un souvenir marquant de la rencontre avec la rescapée d'Auschwitz-Birkenau. À l'annonce de sa mort, ils mesurent l'importance de transmettre à leur tour son témoigna…",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/reportage-raconter-ce-qu-elle-a-dit-et-ne-rien-deformer-des-lyceens-marques-par-leur-rencontre-avec-ginette-kolinka_8333028.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Le RN lui vole cet adieu à la nation\", déplore un des petits-fils de Ginette Kolinka, qui n'assistera pas à la cérémonie d'hommage",
+      "summary": "Les deux petits-fils de Ginette Kolinka, invités de France Inter jeudi, regrettent la participation du RN à l'hommage national rendu à leur grand-mère aux Invalides.",
+      "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-lui-vole-cet-adieu-a-la-nation-un-des-petits-fils-n-assistera-pas-a-la-ceremonie_8333055.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
+      "summary": "Le président américain Donald Trump a posé son veto mercredi à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes ava…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein",
+      "published": "Il y a 4 h"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Les Techno-prophètes  », une BD qui dénonce les méfaits environnementaux de l’IA",
-      "summary": "L’ingénieur Philippe Bihouix et le dessinateur Vincent Perriot mettent en scène, dans leur nouvel album, l’extractivisme sous-jacent aux espoirs nourris par les barons de la tech de voir les services qu’ils développent régler chacun des pro…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/16/les-techno-prophetes-une-bd-qui-denonce-les-mefaits-environnementaux-de-l-ia_6822258_3232.html",
+      "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+      "summary": "Des documents confidentiels, obtenus par « Le Monde » et ses partenaires de Lighthouse Reports et issues de cabinets d’audit congolais, attestent d’une pollution radioactive majeure liée à l’activité minière en RDC, comparable, à un endroit…",
+      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
       "published": "Il y a 5 h"
     },
     {
@@ -126,9 +76,39 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
-      "summary": "La cour d’appel de Bordeaux a jugé, mardi 15 décembre, que la porte-parole de l’association Alerte aux toxiques avait « dénigré » la filière viticole bordelaise. Valérie Murat envisage de se pourvoir en cassation.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
+      "title": "Dans le Vercors, Pont-en-Royans contraint de sacrifier un quartier en raison de la multiplication des éboulements",
+      "summary": "Dans le très touristique village isérois, construit en partie à flanc de montagne, un quartier sera entièrement détruit au printemps 2027 en raison des chutes de roches du mont Baret, accentuées par le changement climatique.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/17/dans-le-vercors-pont-en-royans-contraint-de-sacrifier-un-quartier-en-raison-de-la-multiplication-des-eboulements_6822499_3244.html",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
+      "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodi…",
+      "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Des centaines de Congolais exposés à une radioactivité trop élevée",
+      "summary": "En RDC, plusieurs centaines de personnes vivant près de mines de cobalt des provinces du Haut-Katanga et du Lualaba sont exposées à de l’uranium, parfois bien au-delà des seuils autorisés pour le public, sans être informées des dangers. RFI…",
+      "link": "https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN",
+      "summary": "Elle était l'une des dernières rescapées du camp d'extermination nazi d'Auschwitz-Birkenau. Ginette Kolinka, décédée le 9 décembre à 101 ans, va recevoir un hommage national de la France ce 17 décembre dans la matinée. Emmanuel Macron prési…",
+      "link": "https://www.rfi.fr/fr/france/20261217-hommage-national-%C3%A0-ginette-kolinka-en-france-un-moment-de-recueillement-obscurci-par-le-rn",
       "published": "Il y a 6 h"
     },
     {
@@ -136,70 +116,50 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
-      "summary": "Les eurodéputés ont adopté, mardi 15 décembre, un amendement permettant aux constructeurs de voitures de luxe de déroger à la trajectoire de réduction du carbone. Mais c’est surtout la création d’une nouvelle catégorie réglementaire de voit…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Aubervilliers, La Courneuve, Saint-Denis… Huit communes de Seine-Saint-Denis suspendent l’installation de data centers",
-      "summary": "L’intercommunalité Plaine commune (Seine-Saint-Denis), présidée par l’insoumis Bally Bagayoko, a voté à l’unanimité un moratoire sur l’installation de nouveaux centres de données, a-t-on appris ce mercredi. Les élu·es entendent mettre un co…",
-      "link": "https://vert.eco/chaleurs-actuelles/aubervilliers-la-courneuve-saint-denis-huit-communes-de-seine-saint-denis-suspendent-linstallation-de-data-centers/",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Haïtiens expulsés des États-Unis: «Dans de telles conditions, il est difficile de reconstruire sa vie»",
-      "summary": "Depuis la levée du statut de protection temporaire (TPS), fin juillet, plus d'un millier d'Haïtiens ont été expulsés des États-Unis. L'organisation Human Rights Watch a recueilli les témoignages de plusieurs d'entre eux, de retour dans un p…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-ha%C3%AFtiens-expuls%C3%A9s-des-%C3%A9tats-unis-dans-de-telles-conditions-il-est-difficile-de-reconstruire-sa-vie",
-      "published": "Il y a 6 h"
+      "title": "« Les Techno-prophètes  », une BD qui dénonce les méfaits environnementaux de l’IA",
+      "summary": "L’ingénieur Philippe Bihouix et le dessinateur Vincent Perriot mettent en scène, dans leur nouvel album, l’extractivisme sous-jacent aux espoirs nourris par les barons de la tech de voir les services qu’ils développent régler chacun des pro…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/16/les-techno-prophetes-une-bd-qui-denonce-les-mefaits-environnementaux-de-l-ia_6822258_3232.html",
+      "published": "Il y a 16 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Sur le sentiment de perte du futur, les années 1970 ont une leçon à nous transmettre »",
-      "summary": "Une forme d’anxiété se développe aujourd’hui, à mesure que l’avenir semble devenir illisible. Il y a un demi-siècle pourtant, les menaces nucléaires, écologiques, énergétiques, sociales, démographique, n’ont pas conduit nos aînés à renoncer…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/16/sur-le-sentiment-de-perte-du-futur-les-annees-1970-ont-une-lecon-a-nous-transmettre_6822232_3232.html",
-      "published": "Il y a 7 h"
+      "title": "« Une procédure bâillon » : Valérie Murat condamnée en appel à une amende de 125 000 euros pour avoir alerté sur les pesticides dans les vins de Bordeaux",
+      "summary": "La cour d’appel de Bordeaux a jugé, mardi 15 décembre, que la porte-parole de l’association Alerte aux toxiques avait « dénigré » la filière viticole bordelaise. Valérie Murat envisage de se pourvoir en cassation.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/16/une-procedure-baillon-valerie-murat-condamnee-en-appel-a-une-amende-de-125-000-euros-pour-avoir-alerte-sur-les-pesticides-dans-les-vins-de-bordeaux_6822248_3244.html",
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
-      "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la mer sans la vider. Et vous allez voir, le résultat est assez bluffant !",
-      "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
-      "published": "Il y a 11 h"
+      "title": "Aubervilliers, La Courneuve, Saint-Denis… Huit communes de Seine-Saint-Denis suspendent l’installation de data centers",
+      "summary": "L’intercommunalité Plaine commune (Seine-Saint-Denis), présidée par l’insoumis Bally Bagayoko, a voté à l’unanimité un moratoire sur l’installation de nouveaux centres de données, a-t-on appris ce mercredi. Les élu·es entendent mettre un co…",
+      "link": "https://vert.eco/chaleurs-actuelles/aubervilliers-la-courneuve-saint-denis-huit-communes-de-seine-saint-denis-suspendent-linstallation-de-data-centers/",
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
-      "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord avec la municipalité socialiste au sujet du renouvellement de sa convention d'occupation, …",
-      "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
-      "published": "Il y a 12 h"
+      "title": "Un pavé de saumon sans poisson ? La recette du trompe-l’œil de Mélanie en véganie",
+      "summary": "Dans sa chronique gourmande et protéinée pour Vert, Mélanie en véganie vous partage sa recette de filet de tofu façon «pavé de saumon», pour goûter la mer sans la vider. Et vous allez voir, le résultat est assez bluffant !",
+      "link": "https://vert.eco/label-vert/un-pave-de-saumon-sans-poisson-la-recette-du-trompe-loeil-de-melanie-en-veganie/",
+      "published": "Il y a 22 h"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Si je n’avais pas planté, je serais mort» : à Gaza, ces paysans cultivent des terres polluées par les bombes",
-      "summary": "Vert a pu interroger des agriculteurs palestiniens qui continuent de travailler en temps de guerre. Leurs terres sont presque toutes contaminées à cause des bombardements, pointe un récent rapport d’Oxfam et de l’Observatoire des conflits e…",
-      "link": "https://vert.eco/international/si-je-navais-pas-plante-je-serais-mort-a-gaza-ces-paysans-cultivent-des-terres-polluees-par-les-bombes/",
-      "published": "Il y a 13 h"
+      "title": "L’association Banlieues climat contrainte par la mairie de quitter ses locaux à Saint-Ouen : «Si tu n’es pas manipulable, on te coupe la tête»",
+      "summary": "Dans cette ville du nord de Paris, l'association d'écologie populaire a dû quitter les locaux qu'elle occupait depuis 2024. Elle dénonce un désaccord avec la municipalité socialiste au sujet du renouvellement de sa convention d'occupation, …",
+      "link": "https://vert.eco/rapports-de-force/lassociation-banlieues-climat-contrainte-par-la-mairie-de-quitter-ses-locaux-a-saint-ouen-si-tu-nes-pas-manipulable-on-te-coupe-la-tete/",
+      "published": "Il y a 23 h"
     },
     {
       "id": "bonpote-0",
@@ -209,7 +169,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 15 h"
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-1",
@@ -229,7 +189,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-3",
@@ -239,7 +199,47 @@
       "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
       "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
       "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 5 j"
+      "published": "Il y a 6 j"
+    },
+    {
+      "id": "reporterre-0",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "« L'eau du robinet est marron » : à Mayotte, la crainte de troubles neurologiques chez les enfants",
+      "summary": "À Mayotte, un tiers des habitants sont privés d'eau du robinet, qui vire au vert ou au marron. En cause, les taux de manganèse multipliés par six, dans un territoire qui rationne l'eau depuis dix ans. Bouteilles vides à la main, Hounaïda Ma…",
+      "link": "https://reporterre.net/L-eau-du-robinet-est-marron-a-Mayotte-la-crainte-de-troubles-neurologiques-chez-les",
+      "published": "Récent"
+    },
+    {
+      "id": "reporterre-1",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "David Lisnard, le candidat de la droite qui fustige « l'écototalitarisme, le wokisme et tous ces délires »",
+      "summary": "Il est désormais connu pour son arrachage de bouchon de bouteille d'eau, afin de symboliser l'« ineptie » des normes environnementales. Le programme écologique de l'ultralibéral David Lisnard se résume en sa confiance en l'« innovation ». C…",
+      "link": "https://reporterre.net/David-Lisnard-le-candidat-de-la-droite-qui-fustige-l-ecototalitarisme-le-wokisme-et-tous",
+      "published": "Récent"
+    },
+    {
+      "id": "reporterre-2",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire",
+      "summary": "Avec son calendrier écologiste, Reporterre vous invite à rompre avec l'accélérationnisme ambiant pour faire place à la diversité des rythmes du vivant. Reprendre le contrôle de notre temps, n'est-ce pas une bonne résolution ? Nous entrons d…",
+      "link": "https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps",
+      "published": "Récent"
+    },
+    {
+      "id": "reporterre-3",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
+      "category": "ecolo",
+      "title": "Les futurs réacteurs nucléaires EPR2 devront mieux anticiper les manques d'eau",
+      "summary": "Le nucléaire devra davantage anticiper les tensions sur la ressource en eau. Dans un rapport publié le 16 décembre, le Haut-commissariat à la stratégie et au plan ( HCSP ) estime que le changement climatique ne rend pas impossible l'implant…",
+      "link": "https://reporterre.net/Les-futurs-reacteurs-nucleaires-EPR2-devront-mieux-anticiper-les-manques-d-eau",
+      "published": "Récent"
     }
   ]
 }
