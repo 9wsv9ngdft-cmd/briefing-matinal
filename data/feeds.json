@@ -1,74 +1,104 @@
 {
-  "updated_at": "2026-12-17T22:42:07.570356Z",
+  "updated_at": "2026-12-18T10:18:42.099072Z",
   "items": [
     {
-      "id": "franceinfo-1",
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
-      "summary": "Le patron du Modem estime qu'il y a \"des millions de Français qui ne veulent ni des deux extrêmes, ni d'un ultra qui met à bas l'équilibre de la société français\".",
-      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 53 min"
+      "title": "Meurtre de Thomas à Crépol : la justice valide le renvoi des accusés devant les assises avec la circonstance aggravante de racisme",
+      "summary": "Dans sa décision rendue vendredi, la chambre de l'instruction de la cour d'appel de Grenoble a retenu le caractère raciste du meurtre. L'avocat de trois mineurs mis en examen a annoncé dans la foulée un recours en cassation.",
+      "link": "https://www.franceinfo.fr/faits-divers/meurtre-de-thomas-a-crepol/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-retenue-contre-les-accuses_8332077.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Des milliers de personnes ont manifesté à Tunis pour dénoncer la politique du pouvoir",
-      "summary": "En Tunisie, entre 2000 et 3000 personnes ont répondu à l'appel de la centrale syndicale l'UGTT et neuf organisations de la société civile pour commémorer le 16ème anniversaire de la révolution mais aussi exprimer une colère face au manque d…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261217-des-milliers-de-personnes-ont-manifest%C3%A9-%C3%A0-tunis-pour-d%C3%A9noncer-la-politique-du-pouvoir",
-      "published": "Il y a 56 min"
+      "title": "Israël : Jean-Noël Barrot va rencontrer le nouveau chef de la diplomatie israélienne",
+      "summary": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, rencontrera dimanche en Israël son homologue Yaïr Lapid, a annoncé vendredi le ministère israélien. Une première visite diplomatique entre les deux pays depuis l'investiture du…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
+      "published": "Il y a 8 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\"",
+      "summary": "Les projets prévoient notamment la construction de logements dans trois nouvelles colonies récemment établies dans le nord de la Cisjordanie occupée.",
+      "link": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 14 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Burkina Faso : Ibrahim Traoré a-t-il vraiment reçu des missiles Satan 2 de la Russie ?",
-      "summary": "Après le grand défilé militaire organisé à Ouagadougou pour le 66e anniversaire de l’indépendance, des images virales affirment que le Burkina Faso aurait reçu de la Russie le missile balistique intercontinental RS-28 Sarmat, surnommé \"Sata…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261217-burkina-faso-ibrahim-traor%C3%A9-a-t-il-vraiment-re%C3%A7u-des-missiles-satan-2-de-la-russie",
-      "published": "Il y a 57 min"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Procès Bolloré: la défense plaide la relaxe et dénonce une procédure «pour faire tomber» le milliardaire",
-      "summary": "Au dernier jour du procès de Vincent Bolloré à Paris, ses avocats ont plaidé la relaxe jeudi 17 décembre. Ils estiment que le dossier de corruption présumée du président togolais Faure Gnassingbé est vide de preuves. La défense a aussi déno…",
-      "link": "https://www.rfi.fr/fr/france/20261217-proc%C3%A8s-bollor%C3%A9-la-d%C3%A9fense-plaide-la-relaxe-et-d%C3%A9nonce-une-proc%C3%A9dure-pour-faire-tomber-le-milliardaire",
-      "published": "Il y a 1 h"
+      "title": "L'actu en dessin : au G20 de Miami, Trump penche sérieusement pour Poutine",
+      "summary": "Le sommet du G20 qu'organisait Donald Trump chez lui, en Floride, les 14 et 15 décembre, a tourné à l'opération séduction vis-à-vis de Moscou concernant la guerre en Ukraine. Au grand dam des alliés européens.",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-actu-en-dessin-g20-miami-trump-penche-s%C3%A9rieusement-pour-poutine",
+      "published": "Il y a 21 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Ce qu'il faut savoir sur la Chambre des Lords, que le Premier ministre britannique veut abolir",
-      "summary": "Le Premier ministre britannique Andy Burnham a annoncé jeudi vouloir remplacer la Chambre des lords, chambre haute du Royaume-Uni, par un Sénat élu. Le point d'orgue de plusieurs décennies de réformes. Cinq choses à savoir sur ce corps du P…",
-      "link": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
-      "published": "Il y a 1 h"
+      "title": "Manifestation à Tunis, affrontements au Soudan du Sud, rejet du recours marocain par le TAS : l'hebdo Afrique",
+      "summary": "",
+      "link": "https://www.france24.com/fr/afrique/20261218-manifestation-%C3%A0-tunis-affrontements-au-soudan-du-sud-rejet-du-recours-marocain-par-le-tas-l-hebdo-afrique",
+      "published": "Il y a 27 min"
     },
     {
-      "id": "franceinfo-0",
+      "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Affaire Epstein : le Congrès américain contourne à la quasi-unanimité le veto de Donald Trump, qui s'opposait à une loi visant plus de transparence",
-      "summary": "Le président républicain avait bloqué le texte mercredi soir juste avant son entrée en vigueur, affirmant qu'il \"porterait préjudice aux victimes\" de Jeffrey Epstein et jugeant cette loi \"manifestement anticonstitutionnelle\".",
-      "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/le-congres-americain-contourne-a-la-quasi-unanimite-le-veto-de-donald-trump-qui-s-opposait-a-une-loi-visant-plus-de-transparence-dans-l-affaire-epstein_8334078.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "Mobilisation du 19 décembre : l'appel à manifester \"n'a pas grand-chose à voir avec la mobilisation lycéenne\", affirme le ministre de l'Education nationale",
+      "summary": "L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges, à l'occasion d'une nouvelle journée de manifestation samedi.",
+      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 32 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Côte d'Ivoire : la justice invalide l'élection de Thiam, à la tête du principal parti d'opposition",
-      "summary": "La justice ivoirienne a annulé jeudi l'élection du banquier international Tidjane Thiam à la tête du PDCI, le principal parti d'opposition en Côte d'Ivoire, et ordonné la désignation d'un chef par intérim. Un nouveau coup dur pour l'opposit…",
-      "link": "https://www.france24.com/fr/afrique/20261217-c%C3%B4te-ivoire-justice-invalide-%C3%A9lection-thiam-t%C3%AAte-principal-parti-opposition",
+      "title": "Malgré la guerre, l'Ukraine rave encore",
+      "summary": "Dans l'Ukraine en guerre, la techno est devenue, pour toute une génération, une manière de tenir debout. De Kiev à Kharkiv, malgré les couvre-feux, les coupures d'électricité et les bombardements, civils et militaires se retrouvent sur les …",
+      "link": "https://www.france24.com/fr/%C3%A9missions/reporters/20261218-malgr%C3%A9-la-guerre-l-ukraine-rave-encore-techno",
+      "published": "Il y a 51 min"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Le chanteur et compositeur français William Sheller est mort à l'âge de 80 ans",
+      "summary": "Chanteur classieux et mélancolique, voilà l’image que l’on retient de William Sheller. Avec un sens hors pair des mélodies et des harmonies, cet artiste discret a construit une œuvre éclectique, reflet de ses révolutions intérieures nourrie…",
+      "link": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le chanteur William Sheller, connu notamment pour son titre \"Un homme heureux\", est mort à l'âge de 80 ans",
+      "summary": "Le chanteur s'est éteint jeudi, a annoncé sa fille Johanna Hand sur Facebook.",
+      "link": "https://www.franceinfo.fr/culture/musique/chanson-francaise/le-chanteur-william-sheller-connu-notamment-pour-son-titre-un-homme-heureux-est-mort-a-l-age-de-80-ans_5638556.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "bonpote-0",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
+      "category": "ecolo",
+      "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
+      "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
+      "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
       "published": "Il y a 2 h"
     },
     {
@@ -76,9 +106,9 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Iran: l'économie s'effondre sous l'effet de la guerre et du blocus américain",
-      "summary": "Le produit intérieur brut de l'Iran a baissé de près de 11 % en six mois, entre mars et septembre dernier, c'est-à-dire depuis la guerre lancée par Israël et les États-Unis. Le blocus américain sur le pétrole et le gaz, l'inflation et les p…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261217-iran-l-%C3%A9conomie-s-effondre-sous-l-effet-de-la-guerre-et-du-blocus-am%C3%A9ricain",
+      "title": "UE: le processus d'adhésion de l'Ukraine, vraie négociation ou posture diplomatique?",
+      "summary": "Le processus d'adhésion de l'Ukraine à l'Union européenne connait une nouvelle étape ce vendredi 18 décembre à Dublin. Les 27 ont officiellement convenu d'ouvrir les derniers des 35 chapitres de négociations, portant sur les questions agric…",
+      "link": "https://www.rfi.fr/fr/europe/20261218-ue-le-processus-d-adh%C3%A9sion-de-l-ukraine-vraie-n%C3%A9gociation-ou-posture-diplomatique",
       "published": "Il y a 2 h"
     },
     {
@@ -86,133 +116,113 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant",
-      "summary": "Le Congrès américain a voté jeudi 17 décembre pour contourner formellement le veto de Donald Trump sur une loi exigeant plus de transparence dans l'affaire Epstein, infligeant un camouflet cinglant au président républicain. « Je n'ai rien à…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Course à la présidentielle, pourvoi en cassation, décision du Conseil constitutionnel… Notre journaliste a répondu à vos questions sur les prochaines étapes pour Marine Le Pen",
-      "summary": "Le pourvoi formé par Marine Le Pen contre sa condamnation en appel dans l'affaire des assistants d'eurodéputés du FN sera bien examiné le 4 mars, car la Cour de cassation n'a pas transmis de question prioritaire de constitutionnalité au Con…",
-      "link": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/onvousrepond-course-a-la-presidentielle-pourvoi-en-cassation-decision-du-conseil-constitutionnel-notre-journaliste-a-repondu-a-vos-questions-sur-les-prochaines-etapes-pour-marine-le-pen_8333844.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Zelensky à Bruxelles: l'UE ouvre à l'Ukraine les derniers chapitres de ses négociations d'adhésion",
-      "summary": "Après avoir été tenu à l'écart du G20 de Miami, Volodymyr Zelensky a trouvé à Bruxelles le soutien qu'il était venu chercher. Les Vingt-Sept ont décidé d'ouvrir d'ici à la fin de l'année tous les chapitres restants des négociations d'adhési…",
-      "link": "https://www.rfi.fr/fr/europe/20261217-zelensky-%C3%A0-bruxelles-l-ue-ouvre-%C3%A0-l-ukraine-les-derniers-chapitres-de-ses-n%C3%A9gociations-d-adh%C3%A9sion",
-      "published": "Il y a 6 h"
+      "title": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
+      "summary": "Le pont reliant la Russie à la péninsule de Crimée annexée par Moscou en 2014 a de nouveau été pris pour cible par une attaque ukrainienne, a annoncé vendredi 18 décembre le chef des autorités locales nommé par Moscou. Inauguré en 2018, cet…",
+      "link": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
+      "published": "Il y a 2 h"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
-      "summary": "Le gouvernement veut mettre un terme à 220 000 contrats accusés de peser trop lourd sur les finances publiques. Le groupe parlementaire Ensemble pour la République entend saisir le Conseil constitutionnel sur cette disposition très largemen…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
-      "published": "Il y a 6 h"
+      "title": "La transition énergétique toujours difficilement accessible aux moins aisés, selon l’Institut de l’économie pour le climat",
+      "summary": "S’équiper d’une voiture électrique, rénover thermiquement son logement ou installer une pompe à chaleur reste très onéreux pour les ménages les moins favorisés, malgré les aides existantes. C’est le constat d’une étude publiée vendredi par …",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/18/la-transition-energetique-toujours-difficilement-accessible-aux-moins-aises-selon-l-institut-de-l-economie-pour-le-climat_6822775_3244.html",
+      "published": "Il y a 4 h"
     },
     {
       "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Les deux derniers pandas du ZooParc de Beauval ont quitté la France pour la Chine, en attendant un nouveau couple",
-      "summary": "Les deux ursidés ont quitté leur zoo jeudi avant de s’envoler pour la Chine, laissant l’Hexagone sans aucun représentant de cette espèce pour la première fois depuis 2012 jusqu’à l’arrivée d’un nouveau couple en janvier.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/17/les-deux-derniers-pandas-du-zoo-de-beauval-ont-quitte-la-france-pour-la-chine-en-attendant-un-nouveau-couple_6822561_3210.html",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
-      "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de questions lui sont posées sur le sujet depuis des semaines, comme le révèle une analyse inédite…",
-      "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
-      "published": "Il y a 8 h"
+      "title": "Engrais et soja : les angles morts de la « souveraineté » agricole française",
+      "summary": "« La France sous dépendances » (2/8). La France importe plus de 70 % de ses engrais, que les conflits en Ukraine et au Moyen-Orient ont renchéri, et dépend de ses importations pour l’alimentation animale, en particulier des poulets, dont el…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html",
+      "published": "Il y a 4 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Pollution de l’eau potable : la France condamnée par la justice européenne pour son inaction contre les nitrates",
-      "summary": "Selon les informations du « Monde », la Cour de justice de l’Union européenne estime dans un arrêt rendu, jeudi, que l’Etat français n’a « pas pris les mesures nécessaires » pour mettre fin aux dépassements des normes dans sept régions.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/17/pollution-de-l-eau-potable-la-france-condamnee-par-la-justice-europeenne-pour-des-contaminations-aux-nitrates_6822547_3244.html",
-      "published": "Il y a 9 h"
+      "title": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
+      "summary": "Au sud-est de Limoges, une agricultrice propose une journée de soins pour ses consœurs et confrères… Dans sa « ferme bien-être », des agriculteurs réapprennent à écouter ce corps, première victime d’un métier en souffrance, particulièrement…",
+      "link": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
+      "published": "Il y a 5 h"
     },
     {
-      "id": "vert-1",
+      "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
-      "summary": "Après les révélations de Vert sur la contamination massive de l’environnement autour de l’usine Balsan Moquette à Arthon (Indre), la Fédération de pêche locale porte plainte contre l’industriel. Elle entend faire reconnaître les atteintes c…",
-      "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
-      "published": "Il y a 10 h"
+      "title": "Prairies retournées, coupes de pioches et lettres ouvertes : le ton monte entre agriculteurs et chasseurs face aux dégâts de sangliers",
+      "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations …",
+      "link": "https://vert.eco/biodiversite/prairies-retournees-coupes-de-pioches-et-lettres-ouvertes-le-ton-monte-entre-agriculteurs-et-chasseurs-face-aux-degats-de-sangliers/",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Affaire Epstein: le Congrès contourne officiellement le veto de Trump et lui inflige un revers humiliant",
+      "summary": "Le Congrès américain a voté jeudi 17 décembre pour contourner formellement le veto de Donald Trump sur une loi exigeant plus de transparence dans l'affaire Epstein, infligeant un camouflet cinglant au président républicain. « Je n'ai rien à…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261217-affaire-epstein-le-congr%C3%A8s-contourne-officiellement-le-veto-de-trump-apr%C3%A8s-un-vote-au-s%C3%A9nat",
+      "published": "Il y a 14 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Plus de 83 millions de dollars seront versés à cinq pays par le fonds international pour les pertes et dommages causés par le dérèglement climatique",
-      "summary": "Avec ces indemnisations, l’Arménie, la Côte d’Ivoire, la Jamaïque, la Somalie et le Vanuatu vont pouvoir renforcer leurs infrastructures ou tenter de s’adapter, par exemple, à des inondations à répétition.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/17/climat-le-fonds-international-pour-les-pertes-et-dommages-va-verser-83-6-millions-de-dollars-a-cinq-pays-vulnerables_6822535_3244.html",
-      "published": "Il y a 11 h"
+      "title": "Budget 2027 : le passage en force de l’Etat sur la résiliation des contrats solaires provoque une large fronde",
+      "summary": "Le gouvernement veut mettre un terme à 220 000 contrats accusés de peser trop lourd sur les finances publiques. Le groupe parlementaire Ensemble pour la République entend saisir le Conseil constitutionnel sur cette disposition très largemen…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/17/budget-2027-le-passage-en-force-de-l-etat-sur-la-resiliation-des-contrats-solaires-provoque-une-large-fronde_6822582_3244.html",
+      "published": "Il y a 17 h"
     },
     {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Pimkie : les secrets d’une vente ou comment la famille Mulliez s’est séparée de la marque",
-      "summary": "La famille Mulliez a revendu la marque Pimkie à des repreneurs en 2023. \"Cash Investigation\" révèle les dessous de cette vente totalement confidentielle, et très particulière puisqu’il s’agit d’une vente dite \"à prix négatif\". Les Mulliez o…",
-      "link": "https://www.franceinfo.fr/replay-magazine/france-2/cash-investigation/video-pimkie-les-secrets-d-une-vente-ou-comment-la-famille-mulliez-s-est-separee-de-la-marque_8324034.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 13 h"
+      "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
+      "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de questions lui sont posées sur le sujet depuis des semaines, comme le révèle une analyse inédite…",
+      "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
+      "published": "Il y a 20 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
-      "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodi…",
-      "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
-      "published": "Il y a 17 h"
+      "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
+      "summary": "Après les révélations de Vert sur la contamination massive de l’environnement autour de l’usine Balsan Moquette à Arthon (Indre), la Fédération de pêche locale porte plainte contre l’industriel. Elle entend faire reconnaître les atteintes c…",
+      "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
+      "published": "Il y a 22 h"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Aubervilliers, La Courneuve, Saint-Denis… Huit communes de Seine-Saint-Denis suspendent l’installation de data centers",
-      "summary": "L’intercommunalité Plaine commune (Seine-Saint-Denis), présidée par l’insoumis Bally Bagayoko, a voté à l’unanimité un moratoire sur l’installation de nouveaux centres de données, a-t-on appris ce mercredi. Les élu·es entendent mettre un co…",
-      "link": "https://vert.eco/chaleurs-actuelles/aubervilliers-la-courneuve-saint-denis-huit-communes-de-seine-saint-denis-suspendent-linstallation-de-data-centers/",
+      "title": "Marine Le Pen à l’Élysée en 2027, un désastre pour l’écologie, le climat et la santé des Français",
+      "summary": "En cas de victoire du Rassemblement national, l’application de ses idées en matière d’écologie entraverait la sortie des énergies fossiles, la lutte contre la précarité énergétique et l’artificialisation des sols, tout en nuisant à la biodi…",
+      "link": "https://vert.eco/politique/marine-le-pen-a-lelysee-en-2027-un-desastre-pour-lecologie-le-climat-et-la-sante-des-francais/",
       "published": "Il y a 1 j"
     },
     {
-      "id": "bonpote-0",
+      "id": "bonpote-1",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
-      "id": "bonpote-1",
+      "id": "bonpote-2",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
@@ -222,24 +232,14 @@
       "published": "Il y a 3 j"
     },
     {
-      "id": "bonpote-2",
+      "id": "bonpote-3",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
       "category": "ecolo",
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 3 j"
-    },
-    {
-      "id": "bonpote-3",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
-      "category": "ecolo",
-      "title": "Intransigeante avec HugoDécrypte, aveugle face à CNews : le pluralisme à deux vitesses de l’Arcom",
-      "summary": "HugoDécrypte, Thinkerview, Legend, Blast… Ces médias en ligne pourraient bientôt être soumis aux mêmes règles de pluralisme politique que les médias audiovisuels traditionnels en période électorale. L’annonce de l’Autorité de régulation de …",
-      "link": "https://bonpote.com/intransigeante-avec-hugodecrypte-aveugle-face-a-cnews-le-pluralisme-a-deux-vitesses-de-larcom/",
-      "published": "Il y a 6 j"
+      "published": "Il y a 4 j"
     }
   ]
 }
