@@ -1,104 +1,114 @@
 {
-  "updated_at": "2026-12-18T11:01:57.645001Z",
+  "updated_at": "2026-12-18T18:00:28.125602Z",
   "items": [
     {
-      "id": "franceinfo-0",
+      "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Je suis là pour vous aider\" : l'ex-Premier ministre Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
-      "summary": "L'ancien Premier ministre a donné une conférence de presse conjointe avec le candidat à la présidentielle, vendredi.",
-      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 11 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Finlande, le gouvernement de droite et d’extrême droite condamné à muscler son plan climat, jugé insuffisant",
-      "summary": "La Cour administrative suprême finlandaise a donné raison, jeudi 17 décembre, à deux ONG environnementales qui reprochaient à la coalition de droite et d’extrême droite d’enfreindre la loi climatique. Cette dernière prévoit d’atteindre la n…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/18/en-finlande-le-gouvernement-de-droite-et-d-extreme-droite-condamne-a-muscler-son-plan-climat-juge-insuffisant_6822807_3244.html",
-      "published": "Il y a 31 min"
+      "title": "Budget 2027 : \"On est inquiets\" du doublement de la TVA pour Canal+, réagit la Société des réalisatrices et réalisateurs de films",
+      "summary": "\"Demain ou après-demain, ça veut dire qu'un acteur comme Canal+ va probablement revoir son engagement de financement\", s'alarme Sylvain Desclous, coprésident de la Société des réalisatrices et réalisateurs de films (SRF), vendredi sur Franc…",
+      "link": "https://www.franceinfo.fr/economie/budget/budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-canal-reagit-la-societe-des-realisatrices-et-realisateurs-de-films_8335650.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 19 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Intérim en vue à la tête de l'ONU, qui peine à trouver son nouveau secrétaire général",
-      "summary": "Un onzième vote organisé cette semaine au sein du Conseil de sécurité des Nations unies n'a pas permis à cette instance de s'entendre sur une ou un candidat pour succéder à Antonio Guterres. Le temps presse pourtant, puisque son mandat de d…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-interim-nations-unies-onu-successeur-antonio-guterres-impasse",
-      "published": "Il y a 32 min"
+      "title": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
+      "summary": "La BCE a procédé jeudi à une nouvelle hausse de ses taux directeurs, à 2,75 %, la troisième consécutive en 2026, affirmant craindre un rebond d'inflation plus important que prévu l'année prochaine. Une prévision qui a de quoi surprendre alo…",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
+      "published": "Il y a 38 min"
     },
     {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Le gouvernement israélien valide la construction de 3 000 logements dans des colonies de Cisjordanie occupée, la France y voit un \"signal préoccupant\"",
-      "summary": "Les projets prévoient notamment la construction de logements dans trois nouvelles colonies récemment établies dans le nord de la Cisjordanie occupée.",
-      "link": "https://www.franceinfo.fr/monde/israel/le-gouvernement-israelien-valide-la-construction-de-3-000-logements-dans-des-colonies-de-cisjordanie-occupee-la-france-y-voit-un-signal-preoccupant_8334825.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 37 min"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Mort de William Sheller : six chansons inoubliables de l'orfèvre de la chanson française",
-      "summary": "Si son plus grand succès restera \"Un homme heureux\", William Sheller a écrit, composé et interprété des dizaines de chansons qui ont marqué la mémoire collective.",
-      "link": "https://www.franceinfo.fr/culture/musique/chanson-francaise/mort-de-william-sheller-six-chansons-inoubliables-de-l-orfevre-de-la-chanson-francaise_8334630.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 40 min"
+      "title": "Attentat antisémite de la rue Copernic en 1980: le Canada refuse d'extrader le coupable vers la France",
+      "summary": "Le Canada a refusé d'extrader vers la France Hassan Diab, condamné en 2023 à Paris en son absence pour l'attentat antisémite de la rue Copernic en 1980. L’information communiquée vendredi 18 décembre par le parquet antiterroriste français a…",
+      "link": "https://www.rfi.fr/fr/france/20261218-attentat-antis%C3%A9mite-de-la-rue-copernic-en-1980-le-canada-refuse-d-extrader-le-coupable-vers-la-france",
+      "published": "Il y a 41 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Israël : Jean-Noël Barrot va rencontrer le nouveau chef de la diplomatie israélienne",
-      "summary": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, rencontrera dimanche en Israël son homologue Yaïr Lapid, a annoncé vendredi le ministère israélien. Une première visite diplomatique entre les deux pays depuis l'investiture du…",
-      "link": "https://www.france24.com/fr/moyen-orient/20261218-isra%C3%ABl-jean-no%C3%ABl-barrot-france-va-rencontrer-nouveau-chef-diplomatie-ya%C3%AFr-lapid-gadi-eisenkot",
-      "published": "Il y a 51 min"
+      "title": "Des faux portraits des suspects du meurtre de Valentin Rey relayés en masse par l’extrême droite",
+      "summary": "Depuis le 12 décembre, un visuel généré par l’intelligence artificielle censé représenter les visages et indiquer les noms des deux suspects du meurtre de Valentin Rey à Nîmes, une semaine plus tôt, circule sur les réseaux sociaux et des si…",
+      "link": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
+      "published": "Il y a 44 min"
     },
     {
-      "id": "rfi-3",
+      "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Trump reçoit le Sud-Coréen Lee Jae-myung pour une visite axée sur la défense et les droits de douane",
-      "summary": "Après le G20, le président américain Donald Trump reçoit vendredi 18 décembre son homologue sud-coréen Lee Jae-myung pour un sommet officiel non pas à Washington, mais à Mar-a-Lago, la résidence personnelle de Donald Trump en Floride. Alors…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261218-trump-re%C3%A7oit-le-sud-cor%C3%A9en-lee-jae-myung-pour-une-visite-ax%C3%A9e-sur-la-d%C3%A9fense-et-les-droits-de-douane",
-      "published": "Il y a 1 h"
+      "title": "Serbie: pour désigner leur Premier ministre, les étudiants s'accordent sur «une méthode inclusive»",
+      "summary": "La Serbie toujours en quête d'un gouvernement, près de deux mois après les élections qui ont vu la victoire de la Liste des étudiants, mettant fin à 14 années de pouvoir d'Aleksandar Vucic, accusé entre autres de corruption. La date limite …",
+      "link": "https://www.rfi.fr/fr/europe/20261218-serbie-pour-d%C3%A9signer-leur-premier-ministre-les-%C3%A9tudiants-s-accordent-sur-une-m%C3%A9thode-inclusive",
+      "published": "Il y a 49 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "L'actu en dessin : au G20 de Miami, Trump penche sérieusement pour Poutine",
-      "summary": "Le sommet du G20 qu'organisait Donald Trump chez lui, en Floride, les 14 et 15 décembre, a tourné à l'opération séduction vis-à-vis de Moscou concernant la guerre en Ukraine. Au grand dam des alliés européens.",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-actu-en-dessin-g20-miami-trump-penche-s%C3%A9rieusement-pour-poutine",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans le dernier budget de l’ère Macron",
-      "summary": "Après l’examen des dernières motions de censure déposées par la gauche, le budget de l’État sera définitivement adopté ce vendredi. Au sein de ce texte austéritaire de fin de règne, l’écologie est réduite à peau de chagrin.",
-      "link": "https://vert.eco/politique/renovations-en-berne-plan-velo-sacrifie-emplois-supprimes-lecologie-a-la-peine-dans-le-dernier-budget-de-lere-macron/",
-      "published": "Il y a 1 h"
+      "title": "Nathalie Loiseau : \"Nous ne sommes pas en guerre, mais nous ne sommes plus en paix !\"",
+      "summary": "Cette semaine, Caroline de Camaret reçoit, au Parlement européen de Strasbourg, Nathalie Loiseau, eurodéputée Renew, présidente de la commission spéciale sur le bouclier démocratique européen et ancienne ministre chargée des Affaires europé…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix",
+      "published": "Il y a 54 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Manifestation à Tunis, affrontements au Soudan du Sud, rejet du recours marocain par le TAS : l'hebdo Afrique",
-      "summary": "",
-      "link": "https://www.france24.com/fr/afrique/20261218-manifestation-%C3%A0-tunis-affrontements-au-soudan-du-sud-rejet-du-recours-marocain-par-le-tas-l-hebdo-afrique",
+      "title": "Banques, achats en ligne, réseaux sociaux… l'UE lutte contre les arnaques",
+      "summary": "À l'approche de Noël, le Parlement européen se soucie que vous fassiez vos achats sereinement, sans vous faire arnaquer. Si vous avez l'habitude de faire une partie de vos courses en ligne, comme 345 millions d'Européens – un nombre en haus…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-banques-achats-en-ligne-r%C3%A9seaux-sociaux-l-ue-lutte-contre-les-arnaques",
+      "published": "Il y a 59 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne",
+      "summary": "Le jeune homme de 21 ans a disparu après une soirée à Kehl, ville allemande frontalière avec Strasbourg. Une information judiciaire contre X pour \"enlèvement et séquestration\" a été ouverte jeudi.",
+      "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+      "summary": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
+      "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
+      "summary": "Deux arrêtés libéralisent grandement la possibilité de tuer des canidés sauvages pour les éleveurs, sans obligation de protéger leurs troupeaux. Recours aux lunettes à visée thermique, droit de tirer dans les réserves naturelles… Les associ…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027",
+      "summary": "Les budgets de l'Etat et de la Sécurité sociale pour 2027, qui doivent être adoptés vendredi, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027.",
+      "link": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -106,20 +116,60 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Mobilisation du 19 décembre : l'appel à manifester \"n'a pas grand-chose à voir avec la mobilisation lycéenne\", affirme le ministre de l'Education nationale",
-      "summary": "L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges, à l'occasion d'une nouvelle journée de manifestation samedi.",
-      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
+      "summary": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndica…",
+      "link": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "rfi-1",
+      "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Le chanteur et compositeur français William Sheller est mort à l'âge de 80 ans",
-      "summary": "Chanteur classieux et mélancolique, voilà l’image que l’on retient de William Sheller. Avec un sens hors pair des mélodies et des harmonies, cet artiste discret a construit une œuvre éclectique, reflet de ses révolutions intérieures nourrie…",
-      "link": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans",
+      "title": "Ligue Europa: L'UEFA a la main lourde, l'OM conteste",
+      "summary": "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va conte…",
+      "link": "https://www.rfi.fr/fr/sports/20261218-ligue-europa-l-uefa-a-la-main-lourde-l-om-conteste",
       "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
+      "summary": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’alternative, l’Europe peine à se dépa…",
+      "link": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Après l’inauguration d’un tunnelier « Rachel » par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
+      "summary": "La maison d’édition Wildproject, qui a réédité « Printemps silencieux » en France, l’ouvrage phare de la biologiste américaine Rachel Carson, critique un choix qui « piétine le nom de celle dont le travail a lancé le mouvement écologiste en…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
+      "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement intense cette année et devrait atteindre son pic cet hiver. Voici quelques cartes pour (enfi…",
+      "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans le dernier budget de l’ère Macron",
+      "summary": "Après l’examen des dernières motions de censure déposées par la gauche, le budget de l’État sera définitivement adopté ce vendredi. Au sein de ce texte austéritaire de fin de règne, l’écologie est réduite à peau de chagrin.",
+      "link": "https://vert.eco/politique/renovations-en-berne-plan-velo-sacrifie-emplois-supprimes-lecologie-a-la-peine-dans-le-dernier-budget-de-lere-macron/",
+      "published": "Il y a 8 h"
     },
     {
       "id": "bonpote-0",
@@ -129,87 +179,37 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 3 h"
+      "published": "Il y a 10 h"
     },
     {
-      "id": "rfi-2",
+      "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
       "title": "UE: le processus d'adhésion de l'Ukraine, vraie négociation ou posture diplomatique?",
       "summary": "Le processus d'adhésion de l'Ukraine à l'Union européenne connait une nouvelle étape ce vendredi 18 décembre à Dublin. Les 27 ont officiellement convenu d'ouvrir les derniers des 35 chapitres de négociations, portant sur les questions agric…",
       "link": "https://www.rfi.fr/fr/europe/20261218-ue-le-processus-d-adh%C3%A9sion-de-l-ukraine-vraie-n%C3%A9gociation-ou-posture-diplomatique",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Ukraine: le pont de Crimée de nouveau attaqué, une frappe fait trois morts à Louhansk selon Moscou",
-      "summary": "Le pont reliant la Russie à la péninsule de Crimée annexée par Moscou en 2014 a de nouveau été pris pour cible par une attaque ukrainienne, a annoncé vendredi 18 décembre le chef des autorités locales nommé par Moscou. Inauguré en 2018, cet…",
-      "link": "https://www.rfi.fr/fr/europe/20261218-ukraine-le-pont-de-crim%C3%A9e-de-nouveau-attaqu%C3%A9-une-frappe-fait-trois-morts-%C3%A0-lougansk-selon-moscou",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "La transition énergétique toujours difficilement accessible aux moins aisés, selon l’Institut de l’économie pour le climat",
-      "summary": "S’équiper d’une voiture électrique, rénover thermiquement son logement ou installer une pompe à chaleur reste très onéreux pour les ménages les moins favorisés, malgré les aides existantes. C’est le constat d’une étude publiée vendredi par …",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/18/la-transition-energetique-toujours-difficilement-accessible-aux-moins-aises-selon-l-institut-de-l-economie-pour-le-climat_6822775_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Engrais et soja : les angles morts de la « souveraineté » agricole française",
-      "summary": "« La France sous dépendances » (2/8). La France importe plus de 70 % de ses engrais, que les conflits en Ukraine et au Moyen-Orient ont renchéri, et dépend de ses importations pour l’alimentation animale, en particulier des poulets, dont el…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/18/engrais-et-soja-les-angles-morts-de-la-souverainete-agricole-francaise_6822772_3234.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« J’ai un peu lâché, mais pas complètement » : dans le Limousin, une ferme offre aux paysans épuisés une journée de répit",
-      "summary": "Au sud-est de Limoges, une agricultrice propose une journée de soins pour ses consœurs et confrères… Dans sa « ferme bien-être », des agriculteurs réapprennent à écouter ce corps, première victime d’un métier en souffrance, particulièrement…",
-      "link": "https://www.lemonde.fr/m-perso/article/2026/12/18/j-ai-un-peu-lache-mais-pas-completement-dans-le-limousin-une-ferme-offre-aux-paysans-epuises-une-journee-de-repit_6822765_4497916.html",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "vert-1",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Prairies retournées, coupes de pioches et lettres ouvertes : le ton monte entre agriculteurs et chasseurs face aux dégâts de sangliers",
-      "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations …",
-      "link": "https://vert.eco/biodiversite/prairies-retournees-coupes-de-pioches-et-lettres-ouvertes-le-ton-monte-entre-agriculteurs-et-chasseurs-face-aux-degats-de-sangliers/",
-      "published": "Il y a 6 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
-      "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de questions lui sont posées sur le sujet depuis des semaines, comme le révèle une analyse inédite…",
-      "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
-      "published": "Il y a 21 h"
+      "title": "Prairies retournées, coups de pioches et lettres ouvertes : le ton monte entre agriculteurs et chasseurs face aux dégâts de sangliers",
+      "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations …",
+      "link": "https://vert.eco/biodiversite/prairies-retournees-coupes-de-pioches-et-lettres-ouvertes-le-ton-monte-entre-agriculteurs-et-chasseurs-face-aux-degats-de-sangliers/",
+      "published": "Il y a 13 h"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Pollution record aux PFAS dans l’Indre : des pêcheurs attaquent en justice l’industriel qui a contaminé une rivière",
-      "summary": "Après les révélations de Vert sur la contamination massive de l’environnement autour de l’usine Balsan Moquette à Arthon (Indre), la Fédération de pêche locale porte plainte contre l’industriel. Elle entend faire reconnaître les atteintes c…",
-      "link": "https://vert.eco/sante-environnement/pollution-record-aux-pfas-dans-lindre-des-pecheurs-attaquent-en-justice-lindustriel-qui-a-contamine-une-riviere/",
-      "published": "Il y a 22 h"
+      "title": "Pas une seule question sur le climat : avec le «phénomène Lisnard», les télés et radios font disparaître l’écologie de la campagne",
+      "summary": "Omniprésent dans les médias, le candidat de Nouvelle énergie à l’élection présidentielle ne s’exprime presque jamais sur l’écologie. Très peu de questions lui sont posées sur le sujet depuis des semaines, comme le révèle une analyse inédite…",
+      "link": "https://vert.eco/chaleurs-actuelles/pas-une-seule-question-sur-le-climat-avec-le-phenomene-lisnard-les-teles-et-radios-font-disparaitre-lecologie-de-la-campagne/",
+      "published": "Il y a 1 j"
     },
     {
       "id": "bonpote-1",
@@ -229,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 3 j"
+      "published": "Il y a 4 j"
     },
     {
       "id": "bonpote-3",
