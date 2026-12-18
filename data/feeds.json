@@ -1,104 +1,64 @@
 {
-  "updated_at": "2026-12-18T18:00:28.125602Z",
+  "updated_at": "2026-12-18T22:40:22.470142Z",
   "items": [
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Budget 2027 : \"On est inquiets\" du doublement de la TVA pour Canal+, réagit la Société des réalisatrices et réalisateurs de films",
-      "summary": "\"Demain ou après-demain, ça veut dire qu'un acteur comme Canal+ va probablement revoir son engagement de financement\", s'alarme Sylvain Desclous, coprésident de la Société des réalisatrices et réalisateurs de films (SRF), vendredi sur Franc…",
-      "link": "https://www.franceinfo.fr/economie/budget/budget-2027-on-est-inquiets-du-doublement-de-la-tva-pour-canal-reagit-la-societe-des-realisatrices-et-realisateurs-de-films_8335650.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 19 min"
+      "title": "\"Le fait de rencontrer le président ne donne aucun passe-droit\", affirme l'Elysée au sujet d'un éventuel stage d'Hamza \"La Douane\" dans les cuisines présidentielles",
+      "summary": "Jeudi soir, le collégien a raconté avoir obtenu un rendez-vous à l'Élysée le 22 décembre après avoir croisé Emmanuel et Brigitte Macron sur les Champs-Elysées, aux abords du marché de Noël. Il a affirmé que le président lui avait proposé un…",
+      "link": "https://www.franceinfo.fr/politique/le-fait-de-rencontrer-le-president-ne-donne-aucun-passe-droit-affirme-l-elysee-au-sujet-d-un-eventuel-stage-d-hamza-la-douane-dans-les-cuisines-presidentielles_8335854.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 12 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
-      "summary": "La BCE a procédé jeudi à une nouvelle hausse de ses taux directeurs, à 2,75 %, la troisième consécutive en 2026, affirmant craindre un rebond d'inflation plus important que prévu l'année prochaine. Une prévision qui a de quoi surprendre alo…",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
-      "published": "Il y a 38 min"
+      "title": "États-Unis : Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance",
+      "summary": "Aux États-Unis, Luigi Mangione a été condamné à plus de 35 ans de prison pour le meurtre de Brian Thompson, PDG d'UnitedHealthcare à New York en 2024.",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-35-ans-prison-pour-meurtre-patron-assurance",
+      "published": "Il y a 36 min"
     },
     {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Attentat antisémite de la rue Copernic en 1980: le Canada refuse d'extrader le coupable vers la France",
-      "summary": "Le Canada a refusé d'extrader vers la France Hassan Diab, condamné en 2023 à Paris en son absence pour l'attentat antisémite de la rue Copernic en 1980. L’information communiquée vendredi 18 décembre par le parquet antiterroriste français a…",
-      "link": "https://www.rfi.fr/fr/france/20261218-attentat-antis%C3%A9mite-de-la-rue-copernic-en-1980-le-canada-refuse-d-extrader-le-coupable-vers-la-france",
-      "published": "Il y a 41 min"
+      "title": "Luigi Mangione condamné à 35 ans de prison pour le meurtre d'un patron d'assurance santé américain en pleine rue à New York en 2024",
+      "summary": "Il y a deux ans, en plein cœur de Manhattan, il avait abattu froidement Brian Thompson, le PDG de UnitedHealthcare, la principale assurance santé aux États-Unis. Le jeune ingénieur est devenu pour certains le symbole d'une Amérique qui pein…",
+      "link": "https://www.franceinfo.fr/faits-divers/justice-proces/luigi-mangione-condamne-a-35-ans-de-prison-pour-le-meurtre-d-un-patron-d-assurance-sante-americain-en-pleine-rue-a-new-york-en-2024_8335845.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 49 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Des faux portraits des suspects du meurtre de Valentin Rey relayés en masse par l’extrême droite",
-      "summary": "Depuis le 12 décembre, un visuel généré par l’intelligence artificielle censé représenter les visages et indiquer les noms des deux suspects du meurtre de Valentin Rey à Nîmes, une semaine plus tôt, circule sur les réseaux sociaux et des si…",
-      "link": "https://www.france24.com/fr/france/20261218-faux-portraits-suspects-meurtre-valentin-rey-relay%C3%A9s-en-masse-par-extr%C3%AAme-droite",
-      "published": "Il y a 44 min"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Serbie: pour désigner leur Premier ministre, les étudiants s'accordent sur «une méthode inclusive»",
-      "summary": "La Serbie toujours en quête d'un gouvernement, près de deux mois après les élections qui ont vu la victoire de la Liste des étudiants, mettant fin à 14 années de pouvoir d'Aleksandar Vucic, accusé entre autres de corruption. La date limite …",
-      "link": "https://www.rfi.fr/fr/europe/20261218-serbie-pour-d%C3%A9signer-leur-premier-ministre-les-%C3%A9tudiants-s-accordent-sur-une-m%C3%A9thode-inclusive",
-      "published": "Il y a 49 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Nathalie Loiseau : \"Nous ne sommes pas en guerre, mais nous ne sommes plus en paix !\"",
-      "summary": "Cette semaine, Caroline de Camaret reçoit, au Parlement européen de Strasbourg, Nathalie Loiseau, eurodéputée Renew, présidente de la commission spéciale sur le bouclier démocratique européen et ancienne ministre chargée des Affaires europé…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-nathalie-loiseau-nous-ne-sommes-pas-en-guerre-mais-nous-ne-sommes-plus-en-paix",
-      "published": "Il y a 54 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Banques, achats en ligne, réseaux sociaux… l'UE lutte contre les arnaques",
-      "summary": "À l'approche de Noël, le Parlement européen se soucie que vous fassiez vos achats sereinement, sans vous faire arnaquer. Si vous avez l'habitude de faire une partie de vos courses en ligne, comme 345 millions d'Européens – un nombre en haus…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/ici-l-europe/20261218-banques-achats-en-ligne-r%C3%A9seaux-sociaux-l-ue-lutte-contre-les-arnaques",
-      "published": "Il y a 59 min"
+      "title": "Bilan de l'année 2026 au Café des Sports",
+      "summary": "L'année 2026 touche à sa fin. C'est l'occasion pour le \"Café des Sports\" de revenir sur les grands moments qui ont marqué le monde du sport. Une année riche en émotions, en exploits et en rebondissements. Entre une finale de Coupe d'Afrique…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261218-bilan-de-l-ann%C3%A9e-2026-au-caf%C3%A9-des-sports",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Ce que l'on sait de la disparition du Français Luka Gaugein à la sortie d'une boîte de nuit en Allemagne",
-      "summary": "Le jeune homme de 21 ans a disparu après une soirée à Kehl, ville allemande frontalière avec Strasbourg. Une information judiciaire contre X pour \"enlèvement et séquestration\" a été ouverte jeudi.",
-      "link": "https://www.franceinfo.fr/faits-divers/ce-que-l-on-sait-de-la-disparition-du-francais-luka-gaugein-a-la-sortie-d-une-boite-de-nuit-en-allemagne_8335122.html#xtor=RSS-3-[lestitres]",
+      "title": "Euro de handball : les Bleues réalisent l'exploit en éliminant la Norvège (33-32), meilleure nation mondiale, et se qualifient pour la finale",
+      "summary": "Les Françaises rejoignent l'Allemagne en finale après avoir écarté les triples championnes d'Europe en titre.",
+      "link": "https://www.franceinfo.fr/sports/handball/euro-de-handball-les-bleues-realisent-l-exploit-en-eliminant-la-norvege-33-32-meilleure-nation-mondiale-et-se-qualifient-pour-la-finale_8335812.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
-      "summary": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
-      "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
-      "summary": "Deux arrêtés libéralisent grandement la possibilité de tuer des canidés sauvages pour les éleveurs, sans obligation de protéger leurs troupeaux. Recours aux lunettes à visée thermique, droit de tirer dans les réserves naturelles… Les associ…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Affaire Epstein : les victimes peuvent désormais poursuivre le ministère de la Justice",
+      "summary": "La loi sur la transparence adoptée jeudi par le Congrès américain permet aux victimes de Jeffrey Epstein de poursuivre le ministère de la Justice en cas d'entrave à la publication du dossier d'enquête. Deux plaintes ont d'ores et déjà été d…",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
       "published": "Il y a 1 h"
     },
     {
@@ -106,50 +66,100 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Abattement fiscal des retraités, gel des APL, moyens pour les lycéens et étudiants… Voici les principales mesures qui vous concernent dans le budget 2027",
-      "summary": "Les budgets de l'Etat et de la Sécurité sociale pour 2027, qui doivent être adoptés vendredi, comportent près de 60 milliards d'euros d'économies pour ramener le déficit à 5% en 2027.",
-      "link": "https://www.franceinfo.fr/economie/budget/abattement-fiscal-des-retraites-gel-des-apl-moyens-pour-les-lyceens-et-etudiants-voici-les-principales-mesures-qui-vous-concernent-dans-le-budget-2027_8334747.html#xtor=RSS-3-[lestitres]",
+      "title": "Le ministre de l'Economie salue l'adoption d'un budget 2027 \"équilibré et ambitieux\" permettant de réduire le déficit public \"à 5% du PIB\"",
+      "summary": "Aucune des quatre dernières motions de censure de la gauche n'a été adoptée vendredi soir validant de fait les deux textes budgétaires.",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-en-meeting-en-guadeloupe-jean-luc-melenchon-s-inquiete-de-la-bonne-tenue-de-l-election-menacee-selon-lui-de-chaos_8334453.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
-      "summary": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndica…",
-      "link": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
+      "title": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+      "summary": "Les budgets de l'État et de la Sécurité sociale pour 2027 ont été définitivement adoptés vendredi 18 décembre, après l'échec des quatre dernières motions de censure de la gauche, faute du soutien du Rassemblement national. Pour ramener le d…",
+      "link": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
       "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+      "summary": "Le recours des organisateurs contre l’interdiction du parcours République-Nation, prévu samedi 19 décembre dans le cadre de la mobilisation contre la vie chère a été rejeté. La préfecture a proposé un rassemblement statique au cours de Vinc…",
+      "link": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Un juge français enquête des soupçons de «déportation» d’un avocat franco-palestinien par Israël",
+      "summary": "Un juge français a ouvert une enquête pour « déportation », un « crime de guerre », selon le Code pénal, à l’encontre d’Israël à la suite de l'expulsion en 2022 vers la France de Salah Hamouri, Franco-Palestinien né à Jérusalem. Si confirmé…",
+      "link": "https://www.rfi.fr/fr/france/20261218-un-juge-fran%C3%A7ais-enqu%C3%AAte-des-soup%C3%A7ons-de-d%C3%A9portation-d-un-avocat-franco-palestinien-par-isra%C3%ABl",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+      "summary": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Liban: le Conseil de sécurité de l'ONU autorise la Finul à continuer certaines missions en 2027",
+      "summary": "Le Conseil de sécurité de l'ONU a adopté vendredi 18 décembre une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à continuer certaines missions d'ici à sa liquidation fin 2027 et s'est donné jusqu'au 31 mars p…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261218-liban-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-autorise-la-finul-%C3%A0-continuer-certaines-missions-en-2027",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération",
+      "summary": "Ce contrat concerne la construction de trois paires d’EPR2 à Penly (Seine-Maritime), Gravelines (Nord) et Bugey (Ain), pour une mise en fonction entre 2038 et 2043.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
+      "published": "Il y a 4 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Ligue Europa: L'UEFA a la main lourde, l'OM conteste",
-      "summary": "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va conte…",
-      "link": "https://www.rfi.fr/fr/sports/20261218-ligue-europa-l-uefa-a-la-main-lourde-l-om-conteste",
-      "published": "Il y a 2 h"
+      "title": "Serbie: pour désigner leur Premier ministre, les étudiants s'accordent sur «une méthode inclusive»",
+      "summary": "La Serbie toujours en quête d'un gouvernement, près de deux mois après les élections qui ont vu la victoire de la Liste des étudiants, mettant fin à 14 années de pouvoir d'Aleksandar Vucic, accusé entre autres de corruption. La date limite …",
+      "link": "https://www.rfi.fr/fr/europe/20261218-serbie-pour-d%C3%A9signer-leur-premier-ministre-les-%C3%A9tudiants-s-accordent-sur-une-m%C3%A9thode-inclusive",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Rosatom, le géant du nucléaire russe, conforte sa position de levier d’influence du Kremlin à l’étranger",
-      "summary": "Si l’Union européenne a fermé le robinet des importations de pétrole et de gaz russes après l’invasion à grande échelle de l’Ukraine, la coopération dans le domaine du nucléaire a été maintenue. Faute d’alternative, l’Europe peine à se dépa…",
-      "link": "https://www.lemonde.fr/international/article/2026/12/18/rosatom-le-geant-du-nucleaire-russe-conforte-sa-position-de-levier-d-influence-du-kremlin-a-l-etranger_6822843_3210.html",
-      "published": "Il y a 3 h"
+      "title": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
+      "summary": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
+      "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
+      "published": "Il y a 6 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Après l’inauguration d’un tunnelier « Rachel » par David Lisnard à Cannes, les héritiers et l’éditeur de la pionnière de l’écologie dénoncent une « usurpation »",
-      "summary": "La maison d’édition Wildproject, qui a réédité « Printemps silencieux » en France, l’ouvrage phare de la biologiste américaine Rachel Carson, critique un choix qui « piétine le nom de celle dont le travail a lancé le mouvement écologiste en…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/18/apres-l-inauguration-d-un-tunnelier-rachel-carson-par-david-lisnard-a-cannes-les-heritiers-et-l-editeur-de-la-pionniere-de-l-ecologie-denoncent-une-usurpation_6822832_3244.html",
-      "published": "Il y a 4 h"
+      "title": "L’Etat assouplit encore un peu plus les règles de tirs sur les loups, accédant aux demandes des agriculteurs",
+      "summary": "Deux arrêtés libéralisent grandement la possibilité de tuer des canidés sauvages pour les éleveurs, sans obligation de protéger leurs troupeaux. Recours aux lunettes à visée thermique, droit de tirer dans les réserves naturelles… Les associ…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/18/l-etat-assouplit-encore-un-peu-plus-les-regles-de-tirs-sur-les-loups-accedant-aux-demandes-des-agriculteurs_6822855_3244.html",
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-0",
@@ -159,7 +169,7 @@
       "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
       "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement intense cette année et devrait atteindre son pic cet hiver. Voici quelques cartes pour (enfi…",
       "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
-      "published": "Il y a 7 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-1",
@@ -169,7 +179,7 @@
       "title": "Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans le dernier budget de l’ère Macron",
       "summary": "Après l’examen des dernières motions de censure déposées par la gauche, le budget de l’État sera définitivement adopté ce vendredi. Au sein de ce texte austéritaire de fin de règne, l’écologie est réduite à peau de chagrin.",
       "link": "https://vert.eco/politique/renovations-en-berne-plan-velo-sacrifie-emplois-supprimes-lecologie-a-la-peine-dans-le-dernier-budget-de-lere-macron/",
-      "published": "Il y a 8 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "bonpote-0",
@@ -179,17 +189,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "UE: le processus d'adhésion de l'Ukraine, vraie négociation ou posture diplomatique?",
-      "summary": "Le processus d'adhésion de l'Ukraine à l'Union européenne connait une nouvelle étape ce vendredi 18 décembre à Dublin. Les 27 ont officiellement convenu d'ouvrir les derniers des 35 chapitres de négociations, portant sur les questions agric…",
-      "link": "https://www.rfi.fr/fr/europe/20261218-ue-le-processus-d-adh%C3%A9sion-de-l-ukraine-vraie-n%C3%A9gociation-ou-posture-diplomatique",
-      "published": "Il y a 10 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "vert-2",
@@ -199,7 +199,7 @@
       "title": "Prairies retournées, coups de pioches et lettres ouvertes : le ton monte entre agriculteurs et chasseurs face aux dégâts de sangliers",
       "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations …",
       "link": "https://vert.eco/biodiversite/prairies-retournees-coupes-de-pioches-et-lettres-ouvertes-le-ton-monte-entre-agriculteurs-et-chasseurs-face-aux-degats-de-sangliers/",
-      "published": "Il y a 13 h"
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-3",
