@@ -1,45 +1,115 @@
 {
-  "updated_at": "2026-12-19T15:44:42.472208Z",
+  "updated_at": "2026-12-19T20:09:04.513627Z",
   "items": [
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "RDC: le FMI débloque 755 millions de dollars pour soutenir l'économie et la lutte contre Ebola",
+      "summary": "Le Fonds monétaire international desserre les cordons de la bourse pour la République démocratique du Congo. Son conseil d’administration a validé vendredi 18 décembre 2026 près de 755 millions de dollars de nouveaux décaissements, après l’…",
+      "link": "https://www.rfi.fr/fr/afrique/20261219-rdc-le-fmi-d%C3%A9bloque-755-millions-de-dollars-pour-soutenir-l-%C3%A9conomie-et-la-lutte-contre-ebola",
+      "published": "Il y a 34 min"
+    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
-      "summary": "De nouvelles frappes israéliennes sur la bande de Gaza ont fait plusieurs morts, dont des enfants, et de nombreux blessés, alors qu’un cessez-le-feu est censé être en vigueur. En visite vendredi aux abords de Gaza, le nouveau Premier minist…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
-      "published": "Il y a 5 min"
+      "title": "Le Népal réclame \"des comptes\" à Israël après la mort de quatre Casques bleus népalais en Syrie",
+      "summary": "Le chef de la diplomatie népalaise s'est rendu à Damas samedi après la mort de quatre Casques bleus népalais lors d'une frappe israélienne mercredi. Aux côtés de son homologue syrien, il a appelé l'ONU et Israël à établir les responsabilité…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261219-le-n%C3%A9pal-r%C3%A9clame-des-comptes-%C3%A0-isra%C3%ABl-apr%C3%A8s-la-mort-de-quatre-casques-bleus-n%C3%A9palais-en-syrie",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
+      "summary": "Un peu plus de 5 000 personnes ont manifesté à Paris, dans le calme malgré quelques heurts en début de soirée. Les autorités avaient déployé un dispositif très imposant pour éviter de vivre un \"17 octobre bis\".",
+      "link": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
-      "summary": "Le Nigeria a connu deux pannes majeures de son réseau électrique en l’espace de 24 heures, provoquant d’importantes coupures dans le pays. Une situation particulièrement pénalisante pour les habitants et les entreprises. Récit de Laurent Be…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
-      "published": "Il y a 8 min"
+      "title": "🔴 Manifestations en direct : 73 000 personnes mobilisées selon le ministère de l'Intérieur, des tensions en fin de journée",
+      "summary": "",
+      "link": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
+      "summary": "Le préjudice de ce piratage, révélé en novembre, a été réévalué à 220 millions d'euros, indique le parquet de Paris à l'Agence Radio France.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
+      "summary": "Le département d'État américain a ordonné vendredi 18 décembre le début d'opérations d'expulsion visant environ 4 500 réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent. C'est une nouvelle mesure de l'administration Tru…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
+      "summary": "Le phénomène météorologique a fait au moins 11 morts dans le pays sud-américain.",
+      "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
+      "summary": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
+      "published": "Il y a 3 h"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
-      "summary": "Trois ans après son accession à la présidence du PDCI-RDA, Tidjane Thiam voit son élection annulée par le tribunal de première instance d’Abidjan-Plateau. Cette nouvelle bataille judiciaire relance les interrogations sur son avenir politiqu…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
-      "published": "Il y a 9 min"
+      "title": "En Cisjordanie, les opérations israéliennes se poursuivent après une alerte sécuritaire",
+      "summary": "Une alerte des services israéliens sur la possibilité d’une attaque de grande ampleur a entraîné un renforcement des opérations en Cisjordanie. Plusieurs villes ont été encerclées, des routes fermées et des points de passage bloqués, tandis…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-en-cisjordanie-les-op%C3%A9rations-isra%C3%A9liennes-se-poursuivent-apr%C3%A8s-une-alerte-s%C3%A9curitaire",
+      "published": "Il y a 3 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Les raisons du succès des téléfilms de Noël",
-      "summary": "C'est peut-être votre rituel chaque hiver : regarder un téléfilm de Noël avec un plaid et du chocolat chaud. Mais pourquoi ces productions, aussi mielleuses et répétitives soient-elles, nous plaisent-elles tant ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime",
-      "published": "Il y a 22 min"
+      "title": "À Paris, des cortèges sauvages malgré les interdictions",
+      "summary": "Au canal Saint-Martin, la tension est montée en marge de la mobilisation du 19 décembre. Des groupes ont formé des barricades avec du mobilier urbain, tandis que des cortèges non autorisés se sont constitués malgré les interdictions et que …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-%C3%A0-paris-des-cort%C3%A8ges-sauvages-malgr%C3%A9-les-interdictions",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
+      "summary": "Alors qu’Emmanuel Macron appelle à la relance d’une filière nucléaire souveraine, la France dépend toujours à 100 % des importations d’uranium pour alimenter ses réacteurs. Où va-t-elle chercher ce minerai essentiel ? Décryptage.",
+      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
+      "published": "Il y a 4 h"
     },
     {
       "id": "franceinfo-2",
@@ -49,87 +119,47 @@
       "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
       "summary": "Le jeune homme de 21 ans n'a plus donné signe de vie depuis le 12 décembre. Une information judiciaire pour enlèvement et séquestration a été ouverte tandis que, sur place, des battues s'organisent pour tenter de le retrouver.",
       "link": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 26 min"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
-      "summary": "Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l'un d'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu'il n'y avait « …",
-      "link": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
-      "published": "Il y a 34 min"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Mobilisation du 19 décembre : 3 600 manifestants en France à 14 heures selon la police, des tensions dans plusieurs grandes villes",
-      "summary": "Les appels à manifester samedi contre la vie chère se sont multipliés dans de nombreuses villes de France.",
-      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 36 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-      "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation agricole dans six départements, dont le Gers. Mais, face au manque de neige dans les Pyréné…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Ça pique hein\" : des vidéos des caméras piétons des policiers montrent le tir de LBD qui a éborgné un lycéen à Tours",
-      "summary": "\"Libération\" a reconstitué l'intervention des forces de l'ordre le 30 septembre qui a conduit à la mutilation d’un manifestant lycéen et publie des vidéos des caméras piétons, rapporte ICI Touraine.",
-      "link": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/ca-pique-hein-des-videos-des-cameras-pietons-des-policiers-montrent-le-tir-de-lbd-qui-a-eborgne-un-lyceen-a-tours_8336547.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
-      "summary": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
-      "summary": "Un nouveau modèle d'intelligence artificielle a permis de révéler 182 documents saisis par le FBI en 2019 sur l'île de Jeffrey Epstein, qui étaient restés inexploitables jusqu'à présent.",
-      "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "EN DIRECT - Mobilisation du 19 décembre: un début de mobilisation timide face à un dispositif policier de grande ampleur",
-      "summary": "Une nouvelle journée de mobilisation classée à « haut risque » par les autorités et surnommée le « Noël du peuple » en ce premier jour de vacances scolaires se tient dans la capitale française et plusieurs autres grandes villes de France. L…",
-      "link": "https://www.rfi.fr/fr/france/20261219-ri",
-      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
-      "summary": "L'Américain de 28 ans accusé d'avoir abattu en pleine rue le directeur de l'entreprise UnitedHealthcare en 2024 a été condamné vendredi 18 décembre à un peu plus de 35 ans de prison à New York. Les proches et amis de la victime sont venus e…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
-      "published": "Il y a 9 h"
+      "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+      "summary": "Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l'un d'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu'il n'y avait « …",
+      "link": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
+      "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation agricole dans six départements, dont le Gers. Mais, face au manque de neige dans les Pyréné…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
+      "summary": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "EN DIRECT - Mobilisation du 19 décembre: 73 000 manifestants en France, une contestation en repli sous haute surveillance",
+      "summary": "Une nouvelle journée de mobilisation classée à « haut risque » par les autorités et surnommée le « Noël du peuple » en ce premier jour de vacances scolaires se tient dans la capitale française et plusieurs autres grandes villes de France. L…",
+      "link": "https://www.rfi.fr/fr/france/20261219-ri",
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-0",
@@ -139,37 +169,7 @@
       "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
       "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
       "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
-      "summary": "Chaque semaine, l’équipe du podcast « Chaleur humaine » répond à vos questions sur la transition climatique",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
-      "summary": "Une semaine après son arrivée à la tête du gouvernement israélien, Gadi Eisenkot a affirmé vendredi 18 décembre que l'armée resterait longtemps dans la bande de Gaza, faute d'avoir atteint son objectif de démanteler le Hamas. Le nouveau Pre…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
-      "published": "Il y a 16 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-      "summary": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-      "published": "Il y a 20 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "vert-1",
@@ -229,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 4 j"
+      "published": "Il y a 5 j"
     },
     {
       "id": "bonpote-3",
