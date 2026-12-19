@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-19T10:32:25.403704Z",
+  "updated_at": "2026-12-19T15:44:42.472208Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
-      "summary": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongati…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
+      "title": "Gaza : plusieurs morts, dont des enfants, dans de nouvelles frappes israéliennes",
+      "summary": "De nouvelles frappes israéliennes sur la bande de Gaza ont fait plusieurs morts, dont des enfants, et de nombreux blessés, alors qu’un cessez-le-feu est censé être en vigueur. En visite vendredi aux abords de Gaza, le nouveau Premier minist…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-gaza-plusieurs-morts-dont-des-enfants-dans-de-nouvelles-frappes-isra%C3%A9liennes",
       "published": "Il y a 5 min"
     },
     {
@@ -16,19 +16,9 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "La France signe un exploit en éliminant la Norvège en demi-finales de l’Euro",
-      "summary": "Les Bleues en finale ! L’équipe de France féminine de handball a réalisé l’exploit d’éliminer les championnes olympiques, du monde et d’Europe en titre, la Norvège, en demi-finales de l’Euro. Les Françaises se sont imposées après prolongati…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-la-france-signe-un-exploit-en-%C3%A9liminant-la-norv%C3%A8ge-en-demi-finales-de-l-euro",
-      "published": "Il y a 6 min"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, quatre personnes légèrement blessées",
-      "summary": "L'incendie a été maîtrisé, et la préfecture précise que les fumées qui se sont dégagées ne présentent \"pas de risque de toxicité\".",
-      "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-[lestitres]",
+      "title": "Nigeria : deux pannes en 24 heures plongent le réseau électrique dans la crise",
+      "summary": "Le Nigeria a connu deux pannes majeures de son réseau électrique en l’espace de 24 heures, provoquant d’importantes coupures dans le pays. Une situation particulièrement pénalisante pour les habitants et les entreprises. Récit de Laurent Be…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-nigeria-deux-pannes-en-24-heures-plongent-le-r%C3%A9seau-%C3%A9lectrique-dans-la-crise",
       "published": "Il y a 8 min"
     },
     {
@@ -36,60 +26,100 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Meurtre du patron d’UnitedHealthcare : Luigi Mangione condamné à 35 ans de prison",
-      "summary": "Luigi Mangione a été condamné vendredi à 35 ans de prison par un tribunal fédéral de New York pour le meurtre de Brian Thompson, directeur général d’UnitedHealthcare. Âgé de 28 ans, il est devenu une figure controversée aux États-Unis, cert…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-meurtre-du-patron-d-unitedhealthcare-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison",
-      "published": "Il y a 11 min"
+      "title": "Côte d’Ivoire : l’élection de Tidjane Thiam à la tête du PDCI-RDA annulée",
+      "summary": "Trois ans après son accession à la présidence du PDCI-RDA, Tidjane Thiam voit son élection annulée par le tribunal de première instance d’Abidjan-Plateau. Cette nouvelle bataille judiciaire relance les interrogations sur son avenir politiqu…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-c%C3%B4te-d-ivoire-l-%C3%A9lection-de-tidjane-thiam-%C3%A0-la-t%C3%AAte-du-pdci-rda-annul%C3%A9e",
+      "published": "Il y a 9 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Mobilisation du 19 décembre : qui se cache derrière les appels aux blocages ?",
-      "summary": "La journée du 19 décembre est placée sous haute surveillance après des appels à la mobilisation massivement relayés sur les réseaux sociaux. Des cibles précises circulent dans certaines messageries cryptées, parfois organisées par ville et …",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-mobilisation-du-19-d%C3%A9cembre-qui-se-cache-derri%C3%A8re-les-appels-aux-blocages",
-      "published": "Il y a 16 min"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "EN DIRECT - Mobilisation du 19 décembre: les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
-      "summary": "Une nouvelle journée de mobilisation classée à « haut risque » par les autorités et surnommée le « Noël du peuple » en ce premier jour de vacances scolaires doit se tenir dans la capitale française et plusieurs autres grandes villes de Fran…",
-      "link": "https://www.rfi.fr/fr/france/20261219-ri",
-      "published": "Il y a 46 min"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Mobilisation du 19 décembre : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien",
-      "summary": "Les appels à manifester samedi contre la vie chère dans de nombreuses villes de France se sont multipliés ces dernières semaines.",
-      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 58 min"
+      "title": "Les raisons du succès des téléfilms de Noël",
+      "summary": "C'est peut-être votre rituel chaque hiver : regarder un téléfilm de Noël avec un plaid et du chocolat chaud. Mais pourquoi ces productions, aussi mielleuses et répétitives soient-elles, nous plaisent-elles tant ?",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-raisons-du-succ%C3%A8s-t%C3%A9l%C3%A9films-de-no%C3%ABl-cin%C3%A9ma-culture-prime",
+      "published": "Il y a 22 min"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure \"qu'on a rassuré les marchés et répondu aux crises\"",
-      "summary": "Le ministre de l'Economie qualifie le budget adopté \"d'ambitieux\" et \"équilibré\", et affirme que \"tout le monde contribue à l'effort\".",
-      "link": "https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
+      "summary": "Le jeune homme de 21 ans n'a plus donné signe de vie depuis le 12 décembre. Une information judiciaire pour enlèvement et séquestration a été ouverte tandis que, sur place, des battues s'organisent pour tenter de le retrouver.",
+      "link": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 26 min"
     },
     {
-      "id": "rfi-3",
+      "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque",
-      "summary": "Depuis deux mois, la France vit presque sans interruption au rythme des manifestations, déclenchées par la colère des lycéens. Quel poids a ce mouvement ? Pourquoi le maintien de l'ordre s'est-il durci ? L'historien Sylvain Boulouque, spéci…",
-      "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie",
+      "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+      "summary": "Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l'un d'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu'il n'y avait « …",
+      "link": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
+      "published": "Il y a 34 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Mobilisation du 19 décembre : 3 600 manifestants en France à 14 heures selon la police, des tensions dans plusieurs grandes villes",
+      "summary": "Les appels à manifester samedi contre la vie chère se sont multipliés dans de nombreuses villes de France.",
+      "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 36 min"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
+      "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation agricole dans six départements, dont le Gers. Mais, face au manque de neige dans les Pyréné…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Ça pique hein\" : des vidéos des caméras piétons des policiers montrent le tir de LBD qui a éborgné un lycéen à Tours",
+      "summary": "\"Libération\" a reconstitué l'intervention des forces de l'ordre le 30 septembre qui a conduit à la mutilation d’un manifestant lycéen et publie des vidéos des caméras piétons, rapporte ICI Touraine.",
+      "link": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/ca-pique-hein-des-videos-des-cameras-pietons-des-policiers-montrent-le-tir-de-lbd-qui-a-eborgne-un-lyceen-a-tours_8336547.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
+      "summary": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein",
+      "summary": "Un nouveau modèle d'intelligence artificielle a permis de révéler 182 documents saisis par le FBI en 2019 sur l'île de Jeffrey Epstein, qui étaient restés inexploitables jusqu'à présent.",
+      "link": "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "EN DIRECT - Mobilisation du 19 décembre: un début de mobilisation timide face à un dispositif policier de grande ampleur",
+      "summary": "Une nouvelle journée de mobilisation classée à « haut risque » par les autorités et surnommée le « Noël du peuple » en ce premier jour de vacances scolaires se tient dans la capitale française et plusieurs autres grandes villes de France. L…",
+      "link": "https://www.rfi.fr/fr/france/20261219-ri",
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-1",
@@ -99,17 +129,7 @@
       "title": "États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare",
       "summary": "L'Américain de 28 ans accusé d'avoir abattu en pleine rue le directeur de l'entreprise UnitedHealthcare en 2024 a été condamné vendredi 18 décembre à un peu plus de 35 ans de prison à New York. Les proches et amis de la victime sont venus e…",
       "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Visualisez la recrudescence de la grippe et du Covid-19 dans l’Hexagone, à quelques jours de Noël",
-      "summary": "Les régions de l'Hexagone ont toutes été placées en état d'alerte \"épidémie\" de grippe par Santé publique France mercredi. La tendance à la hausse se poursuit également pour la bronchiolite et le Covid-19.",
-      "link": "https://www.franceinfo.fr/sante/maladie/grippe/visualisez-la-recrudescence-de-la-grippe-et-du-covid-19-dans-l-hexagone-a-quelques-jours-de-noel_8334771.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "published": "Il y a 9 h"
     },
     {
       "id": "vert-0",
@@ -119,46 +139,26 @@
       "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
       "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
       "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
-      "summary": "Chaque semaine, l’équipe du podcast « Chaleur humaine » répond à vos questions sur la transition climatique",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
-      "summary": "Une semaine après son arrivée à la tête du gouvernement israélien, Gadi Eisenkot a affirmé vendredi 18 décembre que l'armée resterait longtemps dans la bande de Gaza, faute d'avoir atteint son objectif de démanteler le Hamas. Le nouveau Pre…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-      "summary": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-      "published": "Il y a 15 h"
+      "published": "Il y a 9 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs nucléaires de nouvelle génération",
-      "summary": "Ce contrat concerne la construction de trois paires d’EPR2 à Penly (Seine-Maritime), Gravelines (Nord) et Bugey (Ain), pour une mise en fonction entre 2038 et 2043.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/18/vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-nucleaires-de-nouvelle-generation_6822878_3244.html",
+      "title": "Climat, biodiversité : six livres conseillés par les invités de « Chaleur humaine »",
+      "summary": "Chaque semaine, l’équipe du podcast « Chaleur humaine » répond à vos questions sur la transition climatique",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/19/climat-biodiversite-six-livres-conseilles-par-les-invites-de-chaleur-humaine_6823350_3244.html",
+      "published": "Il y a 10 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche»",
+      "summary": "Une semaine après son arrivée à la tête du gouvernement israélien, Gadi Eisenkot a affirmé vendredi 18 décembre que l'armée resterait longtemps dans la bande de Gaza, faute d'avoir atteint son objectif de démanteler le Hamas. Le nouveau Pre…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche",
       "published": "Il y a 16 h"
     },
     {
@@ -166,10 +166,10 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France",
-      "summary": "La nouvelle entité aura dans son panier un grand nombre de marques célèbres, comme Paysan breton, Père Dodu ou Tipiak (pour Terrena) ou Soignon, Florette ou Danao (pour Agrial).",
-      "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html",
-      "published": "Il y a 18 h"
+      "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
+      "summary": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
+      "published": "Il y a 20 h"
     },
     {
       "id": "vert-1",
