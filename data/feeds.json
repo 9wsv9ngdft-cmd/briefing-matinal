@@ -1,24 +1,44 @@
 {
-  "updated_at": "2026-12-19T23:47:29.280947Z",
+  "updated_at": "2026-12-20T09:54:07.060486Z",
   "items": [
     {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Haïti: des employés de Médecins sans frontières bloqués dans la commune de Carrefour, théâtre de violents affrontements",
-      "summary": "Après plus de deux semaines d'affrontements dans la commune de Carrefour, en Haïti, le chef des Affaires humanitaires de l'ONU a appelé vendredi 18 décembre 2026 à l'ouverture d'un « accès humanitaire sûr, rapide et sans entrave » pour port…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-ha%C3%AFti-des-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-bloqu%C3%A9s-dans-la-commune-de-carrefour-th%C3%A9%C3%A2tre-de-violents-affrontements",
-      "published": "Il y a 2 h"
+      "title": "Présidentielle 2027 : le Haut-commissaire au Plan Clément Beaune démissionnera en cas d'élection de Marine Le Pen ou de Jean-Luc Mélenchon",
+      "summary": "Il avait déjà rendu publique son intention de démissionner si Marine Le Pen était élue. Il annonce dimanche qu'il fera pareil en cas d'élection du leader insoumis.",
+      "link": "https://www.franceinfo.fr/elections/presidentielle-2027-le-haut-commissaire-au-plan-clement-beaune-demissionnera-en-cas-d-election-de-marine-le-pen-ou-de-jean-luc-melenchon_8337339.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 53 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Le mandat de la Monusco prolongé d’un an",
-      "summary": "L'ONU prolonge d'un an le mandat de ses Casques bleus en République démocratique du Congo.",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261219-le-mandat-de-la-monusco-prolong%C3%A9-d-un-an",
+      "title": "Le chef de la diplomatie française en Israël pour tenter de relancer les relations bilatérales",
+      "summary": "Le ministre français des Affaires étrangères Jean-Noël Barrot est attendu dimanche à Jérusalem pour une rencontre avec son homologue Yaïr Lapid. Paris souhaite renouer avec Israël après l'arrivée au pouvoir de Gadi Eisenkot, malgré des désa…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261220-le-chef-de-la-diplomatie-fran%C3%A7aise-barrot-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-eisenkot-netanyahu",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "En raison de la mobilisation du 19 décembre, \"les centres-villes ont été désertés par les consommateurs\", regrette la Confédération des commerçants de France",
+      "summary": "Le président de la Confédération demande une nouvelle fois au gouvernement de reculer les soldes de trois semaines.",
+      "link": "https://www.franceinfo.fr/economie/commerce/en-raison-de-la-mobilisation-du-19-decembre-les-centres-villes-ont-ete-desertes-par-les-consommateurs-regrette-la-confederation-des-commercants-de-france_8337282.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Masculinisme: derrière les influenceurs, un business bien rodé",
+      "summary": "Se sentir enfin à sa place, reprendre confiance, réincarner son rôle traditionnel dans la société : c'est ce que viennent chercher ces jeunes hommes dans les contenus masculinistes. Éclairage sur les ressorts d'un mouvement antiféministe qu…",
+      "link": "https://www.rfi.fr/fr/monde/20261220-masculinisme-des-discours-toujours-plus-s%C3%A9duisants-%C3%A0-travers-le-mondentoique",
       "published": "Il y a 2 h"
     },
     {
@@ -26,119 +46,119 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
-      "summary": "Plusieurs milliers de manifestants ont répondu à l'appel de Benjamin Netanyahu à manifester samedi soir à Tel-Aviv pour contester le gouvernement de Gadi Eisenkot. Les jours précédents, des manifestations du camp de Benjamin Netanyahu ont é…",
-      "link": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Les diasporas africaines peuvent-elles vraiment développer l'Afrique ?",
-      "summary": "Des dizaines de milliards de dollars sont envoyés chaque année par les migrants vers les pays africains. Présentées comme le sixième continent de l'Afrique, les diasporas sont régulièrement désignées comme un moteur de développement économi…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-les-diasporas-africaines-peuvent-elles-vraiment-d%C3%A9velopper-l-afrique",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Rami Abou Jamous : \"la population de Gaza est saturée de problèmes et épuisée\"",
-      "summary": "Une semaine après l'arrivée de Gadi Eisenkot au pouvoir en Israël, rien n'a changé pour l'heure dans la bande de Gaza. Le frappes se poursuivent sur l'enclave, et la situation humanitaire est toujours extrême. Les trois quarts de la populat…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261219-rami-abou-jamous-la-population-de-gaza-est-satur%C3%A9e-de-probl%C3%A8mes-et-%C3%A9puis%C3%A9e",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
-      "summary": "Un peu plus de 5 000 personnes ont manifesté à Paris, dans le calme malgré quelques heurts en début de soirée. Les autorités avaient déployé un dispositif très imposant pour éviter de vivre un \"17 octobre bis\".",
-      "link": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen pour association de malfaiteurs et blanchiment aggravé",
-      "summary": "Le préjudice de ce piratage, révélé en novembre, a été réévalué à 220 millions d'euros, indique le parquet de Paris à l'Agence Radio France.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "Ukraine en direct : au moins quatre morts dans des frappes russes à Zaporijjia",
+      "summary": "Des bombardements russes ont fait au moins quatre morts et 65 blessés à Zaporijjia, dans le sud-est de l'Ukraine, au cours des dernières 24 heures, a annoncé dimanche le président Volodymyr Zelensky. De l'autre côté de la frontière, le traf…",
+      "link": "https://www.france24.com/fr/europe/20261220-le-pont-de-crimee-de-nouveau-cible-par-une-attaque-ukrainienne-selon-moscou-guerre-ukraine-russie",
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
-      "summary": "Le département d'État américain a ordonné vendredi 18 décembre le début d'opérations d'expulsion visant environ 4 500 réfugiés somaliens qui n'ont pas obtenu le statut de résident permanent. C'est une nouvelle mesure de l'administration Tru…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens",
-      "published": "Il y a 6 h"
+      "title": "Australie: le ministère de l'Intérieur ciblé par une nouvelle cyberattaque dans le pays",
+      "summary": "Le ministère de l'Intérieur australien a annoncé, dimanche 20 décembre, enquêter sur une cyberattaque contre certains de ses services. Il s’agit de la dernière en date d'une liste croissante d'incidents qui ont touché depuis le début du moi…",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261220-australie-le-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-une-nouvelle-cyberattaque-dans-le-pays",
+      "published": "Il y a 3 h"
     },
     {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "\"La situation est catastrophique\" : les pluies torrentielles causées par le phénomène El Niño ravagent l'ouest de l'Equateur",
-      "summary": "Le phénomène météorologique a fait au moins 11 morts dans le pays sud-américain.",
-      "link": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/en-images-la-situation-est-catastrophique-les-pluies-torrentielles-causees-par-le-phenomene-el-nino-ravagent-l-ouest-de-l-equateur_8336571.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-      "summary": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
-      "summary": "Alors qu’Emmanuel Macron appelle à la relance d’une filière nucléaire souveraine, la France dépend toujours à 100 % des importations d’uranium pour alimenter ses réacteurs. Où va-t-elle chercher ce minerai essentiel ? Décryptage.",
-      "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
-      "published": "Il y a 7 h"
+      "title": "Explosion en Serbie: les renseignements américains pointent Moscou du doigt, selon le New York Times",
+      "summary": "Le renseignement américain estime que les services secrets russes sont à l'origine de l'explosion d'un site d'armement en Serbie la semaine dernière, a rapporté samedi 19 décembre le New York Times. Pour lever le voile sur l’incident, Belgr…",
+      "link": "https://www.rfi.fr/fr/europe/20261220-explosion-en-serbie-les-renseignements-am%C3%A9ricains-pointent-moscou-du-doigt-selon-le-new-york-times",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ?",
-      "summary": "Le jeune homme de 21 ans n'a plus donné signe de vie depuis le 12 décembre. Une information judiciaire pour enlèvement et séquestration a été ouverte tandis que, sur place, des battues s'organisent pour tenter de le retrouver.",
-      "link": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
+      "title": "Comment sont pris en charge les prisonniers de guerre ukrainiens de retour de captivité en Russie ?",
+      "summary": "Kiev et Moscou procèdent à d'importants échanges de prisonniers, à l'approche des trêves prévues pendant les fêtes. La plupart de ces soldats souffrent de lourds traumatismes et leurs cas nécessitent un accompagnement dans la durée.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/comment-sont-pris-en-charge-les-prisonniers-de-guerre-ukrainiens-de-retour-de-captivite-en-russie_8334780.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
     },
     {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
-      "summary": "Trois navires marchands ont été frappés par des drones vendredi 18 décembre 2026 en mer Noire, près des côtes roumaines, et le capitaine de l'un d'eux est porté disparu. Le président roumain, Nicusor Dan, a affirmé samedi qu'il n'y avait « …",
-      "link": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
-      "published": "Il y a 8 h"
+      "title": "\"On se voit trop peu pour se prendre la tête\" : à l'approche de la présidentielle, ces Français ont décidé de ne pas parler politique à Noël",
+      "summary": "Par crainte de mettre en lumière des fractures familiales, Simon, Marie-Dominique ou Pascal comptent boycotter les sujets politiques lors des fêtes de fin d'année. Un choix qui offre des moments apaisés, mais empêche aussi de se relâcher en…",
+      "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-on-se-voit-trop-peu-pour-se-prendre-la-tete-a-l-approche-de-la-presidentielle-ces-francais-ont-decide-de-ne-pas-parler-politique-a-noel_8321700.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
+      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
+      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "À Kharkiv, le collectif Some People fait revivre la culture malgré la guerre",
+      "summary": "À Kharkiv, à moins de 30 kilomètres du front avec la Russie, la guerre a poussé de nombreux habitants à l'exode. En 2023, pour retenir la jeunesse créative de la deuxième plus grande ville d'Ukraine, le collectif Some People a ouvert le Cen…",
+      "link": "https://www.france24.com/fr/europe/20261220-kharkiv-some-people-culture-guerre-ukraine",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+      "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+      "summary": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+      "published": "Il y a 4 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites",
-      "summary": "Mis en place sous Napoléon III, le détournement d’une partie des eaux de la rivière Neste vers la Gascogne a permis le développement de l’irrigation agricole dans six départements, dont le Gers. Mais, face au manque de neige dans les Pyréné…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html",
+      "title": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
+      "summary": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Explosion meurtrière en Serbie : le renseignement américain soupçonne une implication russe",
+      "summary": "Les services de renseignement américains soupçonnent le GRU russe d'être à l'origine de l'explosion d'une usine d'armement près de Belgrade, la semaine dernière, selon un article du New York Times publié samedi. La Serbie a demandé une enqu…",
+      "link": "https://www.france24.com/fr/europe/20261220-le-renseignement-am%C3%A9ricain-soup%C3%A7onne-moscou-derri%C3%A8re-l-explosion-meurtri%C3%A8re-en-serbie",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+      "summary": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre …",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
       "published": "Il y a 9 h"
     },
     {
@@ -146,33 +166,23 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Toulouse, perpétuellement embouteillée, cherche des voies de sortie",
-      "summary": "Avec la constante hausse de sa population, la ville doit accélérer la diversification de ses modes de transport pour diminuer la place de la voiture.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html",
-      "published": "Il y a 10 h"
+      "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
+      "summary": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
+      "published": "Il y a 16 h"
     },
     {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important dispositif policier",
-      "summary": "Une nouvelle journée de mobilisation contre la vie chère, classée à « haut risque » par les autorités et surnommée le « Noël du peuple », s'est tenue samedi 19 décembre 2026, premier jour des vacances scolaires, à Paris et dans plusieurs gr…",
-      "link": "https://www.rfi.fr/fr/france/20261219-ri",
-      "published": "Il y a 14 h"
-    },
-    {
-      "id": "vert-0",
+      "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
       "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
       "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
       "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
-      "published": "Il y a 17 h"
+      "published": "Il y a 1 j"
     },
     {
-      "id": "vert-1",
+      "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
@@ -182,64 +192,54 @@
       "published": "Il y a 1 j"
     },
     {
-      "id": "vert-2",
+      "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
       "title": "Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans le dernier budget de l’ère Macron",
       "summary": "Après l’examen des dernières motions de censure déposées par la gauche, le budget de l’État sera définitivement adopté ce vendredi. Au sein de ce texte austéritaire de fin de règne, l’écologie est réduite à peau de chagrin.",
       "link": "https://vert.eco/politique/renovations-en-berne-plan-velo-sacrifie-emplois-supprimes-lecologie-a-la-peine-dans-le-dernier-budget-de-lere-macron/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
+      "id": "bonpote-0",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Prairies retournées, coups de pioches et lettres ouvertes : le ton monte entre agriculteurs et chasseurs face aux dégâts de sangliers",
-      "summary": "De l’Ardèche à la Haute-Vienne en passant par l’Orne, l’ensemble des syndicats agricoles n’en finit plus d’alerter sur la prolifération de sangliers, qui peuvent causer de lourds dégâts dans les cultures. Dans leur viseur : les fédérations …",
-      "link": "https://vert.eco/biodiversite/prairies-retournees-coupes-de-pioches-et-lettres-ouvertes-le-ton-monte-entre-agriculteurs-et-chasseurs-face-aux-degats-de-sangliers/",
-      "published": "Il y a 1 j"
+      "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
+      "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
+      "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
+      "published": "Il y a 2 j"
     },
     {
-      "id": "reporterre-0",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-1",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
-      "summary": "Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Trois documentaires qui nous permettent de contempler la problématique de (très) près. Doucement mais sûrement, l'e…",
-      "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
-      "published": "Récent"
+      "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
+      "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
+      "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
+      "published": "Il y a 4 j"
     },
     {
-      "id": "reporterre-1",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-2",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
-      "summary": "En Ariège, des bénévoles de l'association Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement végétarien, et les éleveurs. Le Couserans (Ariège), reportage Il faut grimpe…",
-      "link": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
-      "published": "Récent"
+      "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
+      "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
+      "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
+      "published": "Il y a 5 j"
     },
     {
-      "id": "reporterre-2",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-3",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "16 000 gardes à vue depuis octobre : le mouvement lycéen bravera-t-il la répression ce samedi ?",
-      "summary": "Les appels à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes passés par la garde à vue ou les conseils de discipline cet automne, oseront y retourner ? Deux pages, quelqu…",
-      "link": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-3",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Les 7 coups fourrés du budget 2027 qui vont plomber l'écologie",
-      "summary": "Après des mois d'atermoiements, le budget 2027 devrait être définitivement adopté. Subventions à l'avion, taxe sous couvert de « verdissement », baisses de crédits pesant sur l'écologie… Il dissimule de nombreux reculs. Le rejet probable de…",
-      "link": "https://reporterre.net/Les-7-coups-fourres-du-budget-2027",
-      "published": "Récent"
+      "title": "Bon Pote rachète Datan",
+      "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
+      "link": "https://bonpote.com/bon-pote-rachete-datan/",
+      "published": "Il y a 6 j"
     }
   ]
 }
