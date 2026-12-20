@@ -1,64 +1,114 @@
 {
-  "updated_at": "2026-12-20T16:00:10.772707Z",
+  "updated_at": "2026-12-20T20:30:19.652297Z",
   "items": [
     {
-      "id": "rfi-2",
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "L'équipe de France sacrée championne d'Europe de handball après un récital contre l'Allemagne en finale",
+      "summary": "Les Bleues ont livré une prestation collective impressionnante pour se défaire des favorites allemandes (28-18), dimanche, en finale du tournoi.",
+      "link": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+      "summary": "",
+      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
-      "summary": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoum…",
-      "link": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
-      "published": "Il y a 21 min"
+      "title": "Handball: les Bleues écrasent l'Allemagne et remportent leur deuxième Euro",
+      "summary": "L'équipe de France de handball a fait exploser l'Allemagne dès les premières minutes de la finale de l'Euro féminin, ce dimanche 20 décembre 2026, avant de creuser l'écart et de se mettre hors de portée de ses adversaires dès la mi-temps. L…",
+      "link": "https://www.rfi.fr/fr/sports/20261220-handball-les-bleues-%C3%A9crasent-l-allemagne-et-remportent-leur-2e-euro",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
+      "summary": "L'équipe de France féminine de handball a décroché dimanche en Pologne son ⁠deuxième titre européen, ‌huit ans après ⁠le premier, grâce à sa ​large victoire ‌en finale de l'Euro féminin 2026 de handball contre l'Allemagne.",
+      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "summary": "Emmanuel Macron devrait se rendre lundi au Liban auprès des soldats français de la Finul, selon une source proche du dossier. Ce déplacement, qui n'a pas été officiellement confirmé, intervient après l'adoption par l'ONU d'une résolution fr…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Soudan : des dizaines de morts, dont enfants tués en plein match de football dans un camp",
+      "summary": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, selon l'ONU. Parmi les victimes, plusieurs enfants qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont égal…",
+      "link": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les financent et comment : un casse-tête exposé au grand jour",
+      "summary": "A Paris, la hausse récente du prix du stationnement met en lumière la fragilité du modèle de financement de l’espace public, à l’heure où l’adaptation au changement climatique fait vaciller des équilibres budgétaires ancestraux. Une étude d…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Un site gazier de Djeddah visé par une attaque des houthis, annonce la coalition dirigée par l'Arabie saoudite",
-      "summary": "La coalition qui combat les alliés de l'Iran au Yémen a annoncé dimanche une \"réponse immédiate à l'incident\".",
-      "link": "https://www.franceinfo.fr/monde/moyen-orient/un-site-gazier-a-djeddah-vise-par-une-attaque-houthie-annonce-la-coalition-dirigee-par-l-arabie-saoudite_8337618.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 23 min"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
-      "summary": "Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L'armée ukrainienne a revendiqué l'attaque. Le pont avait déjà …",
-      "link": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
-      "published": "Il y a 50 min"
+      "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+      "summary": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026.",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Deux jeunes, dont un mineur, mis en examen pour un projet d'attentat visant \"des personnalités de LFI et de tout autre bord politique\", annonce Laurent Nuñez",
-      "summary": "\"Pour l'un d’entre eux, il y a des références à l’ultradroite, voire au nazisme\", a précisé le ministre de l'Intérieur.",
-      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/deux-jeunes-hommes-mis-en-examen-pour-un-projet-d-attentat-dejoue-visant-des-personnalites-de-lfi-et-de-tout-autre-bord-politique-annonce-laurent-nunez-dans-franc-jeu_8337534.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+      "summary": "Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour \"association de malfaiteurs terroriste criminelle\".",
+      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
     },
     {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Euro de handball : les Bleues bientôt sur le toit de l'Europe ? Suivez la finale France-Allemagne avec nous à partir de 18 heures",
-      "summary": "Les Françaises devront se défaire de l'armada allemande, très impressionnante jusqu'ici, pour être sacrées championnes d'Europe, dimanche à 18h00.",
-      "link": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/direct-euro-de-handball-les-bleues-bientot-sur-le-toit-de-l-europe-suivez-la-finale-france-allemagne-avec-nous_8336649.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
+      "summary": "Le phénomène météorologique a provoqué, samedi, dans certaines régions du nord de l’Espagne, des vents de plus de 100 km/h et des vagues de plusieurs mètres.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Vagues hautes de 20 m, rafales de vent dépassant 110 km/h… La tempête Diane a balayé le littoral atlantique",
-      "summary": "Les fortes rafales de vent et les pluies ont fait trois blessés en Espagne, où un homme de 22 ans est par ailleurs porté disparu. Neuf départements français restent en vigilance jaune dimanche.",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
+      "title": "Israël: à Jérusalem, Jean-Noël Barrot appelle au retrait des forces israéliennes du Liban",
+      "summary": "Venu relancer les relations entre la France et Israël après l'arrivée au pouvoir de Gadi Eisenkot, le ministre français des Affaires étrangères, Jean-Noël Barrot, a appelé dimanche 20 décembre au retrait des forces israéliennes du sud du Li…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-%C3%A0-j%C3%A9rusalem-jean-no%C3%ABl-barrot-appelle-au-retrait-des-forces-isra%C3%A9liennes-du-liban",
       "published": "Il y a 4 h"
     },
     {
@@ -66,10 +116,30 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "EN DIRECT - Liban: un mort à Beyrouth en marge d'un rassemblement massif du Hezbollah contre le gouvernement",
+      "title": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
+      "summary": "Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L'armée ukrainienne a revendiqué l'attaque. Le pont avait déjà …",
+      "link": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Vagues hautes de 20 m, rafales de vent dépassant 110 km/h… La tempête Diane a balayé le littoral atlantique",
+      "summary": "Les fortes rafales de vent et les pluies ont fait trois blessés en Espagne, où un homme de 22 ans est par ailleurs porté disparu. Neuf départements français restent en vigilance jaune dimanche.",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Liban: le Hezbollah défie le gouvernement dans la rue, au moins un mort dans la contestation",
       "summary": "Le Hezbollah maintient la pression au Liban, vingt jours après le début d'un mouvement de contestation contre la décision du gouvernement de déférer devant le Conseil de justice une saisie d'explosifs destinés au mouvement pro-iranien. Ce d…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
-      "published": "Il y a 5 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-0",
@@ -79,46 +149,16 @@
       "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
       "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
       "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-      "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-      "summary": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-      "published": "Il y a 10 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Pierre Lemaitre écrit aux « boomeurs » : « La jeunesse est en grande partie révoltée contre le monde que nous avons fabriqué »",
-      "summary": "Dans une tribune au « Monde », l’écrivain demande aux membres de sa génération de se ranger du côté des jeunes qui manifestent et qui devront vivre dans le monde plus chaotique que leur laissent les plus âgés.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/20/pierre-lemaitre-ecrit-aux-boomeurs-la-jeunesse-est-en-grande-partie-revoltee-contre-le-monde-que-nous-avons-fabrique_6823678_3232.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
-      "summary": "Pour le deuxième samedi consécutif, les partisans de Benyamin Netanyahu ont manifesté à Tel-Aviv contre le nouveau gouvernement de Gadi Eisenkot. Dans un message vidéo, l'ancien Premier ministre a promis de continuer à se « battre » contre …",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot",
+      "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+      "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
       "published": "Il y a 15 h"
     },
     {
@@ -126,10 +166,10 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-      "summary": "L’incident, survenu à la mine de cuivre de Los Bronces, à quelque 65 kilomètres à l’est de Santiago, a contraint à arrêter six usines de traitement de l’eau potable en raison d’un excès de manganèse.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-      "published": "Il y a 22 h"
+      "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
+      "summary": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
+      "published": "Il y a 15 h"
     },
     {
       "id": "vert-1",
@@ -189,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 5 j"
+      "published": "Il y a 6 j"
     },
     {
       "id": "bonpote-3",
@@ -200,46 +240,6 @@
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
       "published": "Il y a 6 j"
-    },
-    {
-      "id": "reporterre-0",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
-      "summary": "En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. ⁣…",
-      "link": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-1",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Que deviennent les glaciers disparus ? Trois documentaires pour comprendre (et garder espoir)",
-      "summary": "Après la fonte des glaces, émergent de tous nouveaux écosystèmes dont les scientifiques se délectent et qu'il faut protéger. Trois documentaires qui nous permettent de contempler la problématique de (très) près. Doucement mais sûrement, l'e…",
-      "link": "https://reporterre.net/Que-deviennent-les-glaciers-disparus-Trois-documentaires-pour-comprendre-et-garder-espoir",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-2",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "Aider les ours en plantant des arbres fruitiers ? Un défi dans les Pyrénées",
-      "summary": "En Ariège, des bénévoles de l'association Ferus plantent des arbres fruitiers pour tenter de construire une cohabitation plus apaisée entre l'ours, majoritairement végétarien, et les éleveurs. Le Couserans (Ariège), reportage Il faut grimpe…",
-      "link": "https://reporterre.net/Pour-cohabiter-avec-l-ours-ils-plantent-des-arbres-fruitiers",
-      "published": "Récent"
-    },
-    {
-      "id": "reporterre-3",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
-      "category": "ecolo",
-      "title": "« Près de 9 jeunes sur 10 n'iront plus manifester » : la répression aura-t-elle raison du mouvement lycéen ?",
-      "summary": "Les appels à battre le pavé fleurissent sur les murs et en ligne ce samedi 19 décembre. Mais combien, parmi les milliers de jeunes passés par la garde à vue ou les conseils de discipline cet automne, oseront y retourner ? Deux pages, quelqu…",
-      "link": "https://reporterre.net/Pres-de-9-jeunes-sur-10-n-iront-plus-manifester-la-repression-aura-t-elle-raison-du-mouvement-lyceen-article",
-      "published": "Récent"
     }
   ]
 }
