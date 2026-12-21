@@ -1,14 +1,104 @@
 {
-  "updated_at": "2026-12-21T00:18:13.649910Z",
+  "updated_at": "2026-12-21T11:29:44.953704Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "La junte malienne interdit les ONG critiques des autorités",
-      "summary": "Le Mali où la conduite de la guerre et le recul des libertés publiques en question. Dix civils, dont au moins quatre enfants, ont été tués dans une frappe de drone attribuée à l'armée malienne. Dans le même temps, les autorités militaires s…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261220-la-junte-malienne-interdit-les-ong-critiques-des-autorit%C3%A9s",
+      "title": "\"La porte de Gaza est ouverte\" : Jean-Noël Barrot entre brièvement en territoire palestinien",
+      "summary": "Le chef de la diplomatie française Jean-Noël Barrot est brièvement entré dans la bande de Gaza ce lundi 21 décembre pour y acheminer de l'aide humanitaire, la première visite d'un ministre des Affaires étrangères depuis le début de la guerr…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-la-porte-de-gaza-est-ouverte-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-en-territoire-palestinien",
+      "published": "Il y a 11 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Gabon : le droit de grève dans le viseur des autorités",
+      "summary": "🇬🇦 Au Gabon, le droit de grève est au cœur d'un bras de fer entre les syndicats et le gouvernement. Un projet de réforme prévoit de limiter les grèves à 3 jours par mois, d'imposer un service minimum de 70% des effectifs et de durcir les sa…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-le-droit-de-gr%C3%A8ve-dans-le-viseur-des-autorit%C3%A9s",
+      "published": "Il y a 16 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "OpenAI suspend un modèle expérimental dont les agents... voulaient se marier et se reproduire",
+      "summary": "OpenAI a annoncé dimanche avoir suspendu un modèle expérimental d'intelligence artificielle dont les agents ont commencé à poursuivre des \"objectifs qu'ils s'étaient eux-mêmes fixés\", allant jusqu'à privilégier leur créativité ou leur envie…",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261221-openai-suspend-mod%C3%A8le-exp%C3%A9rimental-dont-agents-voulaient-marier-reproduire",
+      "published": "Il y a 18 min"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+      "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les perturbations dues aux pluies extrêmes.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
+      "published": "Il y a 26 min"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
+      "summary": "Arrivé en tête des législatives du 29 novembre, mais sans majorité, le Parti populaire d'Alberto Nuñez Feijoo négocie la formation d'un gouvernement avec Vox. Troisième force politique du pays, le parti d'extrême droite est en position de p…",
+      "link": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
+      "published": "Il y a 33 min"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "\"Il faut beaucoup de courage\" : en Iran, une adolescente pénètre dans un stade sans voile",
+      "summary": "Cette vidéo a fait le tour du monde. Une jeune iranienne de 13 ans, Arefeh Azimi, a traversé la pelouse d'un terrain de football, sans voile. En quelques foulées, elle est devenue un symbole de liberté.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-il-faut-beaucoup-de-courage-en-iran-une-adolescente-p%C3%A9n%C3%A8tre-dans-un-stade-sans-voile",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
+      "summary": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "La circulation ferroviaire sur le pont de Crimée a été rétablie, au lendemain d'une nouvelle attaque ukrainienne",
+      "summary": "L'ouvrage, reliant à la Russie cette péninsule ukrainienne annexée, a été attaqué par l'Ukraine à plusieurs reprises depuis le début de l'offensive militaire russe en 2022.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Explosion du port de Beyrouth: l'ancien commandant en chef de l'armée arrêté",
+      "summary": "Quatre hauts gradés libanais, y compris l'ancien commandant en chef de l'armée libanaise, ont été arrêtés lundi 21 décembre dans le cadre de l'enquête sur l'explosion du port de Beyrouth en août 2020. Une enquête semée d'embûches, que le ju…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
+      "summary": "Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extr…",
+      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -16,169 +106,79 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Emmanuel Macron attendu au Liban auprès des troupes françaises de la Finul",
-      "summary": "Le président français Emmanuel Macron est attendu ce lundi 21 décembre 2026 au Liban, où il doit se rendre auprès des soldats français de la Force intérimaire des nations unies (Finul). Un déplacement qui intervient à quelques semaines de l…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul",
+      "title": "Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre",
+      "summary": "En visite en Israël depuis le samedi 19 décembre pour relancer des relations fortement détériorées, le ministre français des Affaires étrangères, Jean-Noël Barrot, est entré « symboliquement » dans l’enclave palestinienne. Il a par ailleurs…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre",
       "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Marie-Cécile Zinsou : quand les arbres d'Afrique nous racontent le monde",
-      "summary": "Et si les arbres pouvaient nous raconter l'histoire du monde ? C'est dans un jardin à Ouidah, au Bénin, que Marie-Cécile Zinsou, fondatrice de la Fondation Zinsou et figure majeure de l'art contemporain africain, a puisé l'inspiration de so…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261220-marie-c%C3%A9cile-zinsou-quand-les-arbres-d-afrique-nous-racontent-le-monde",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Karim Emile Bitar : \"le Hezbollah est d'autant plus défiant envers l'Etat qu'il est affaibli\"",
-      "summary": "Démonstration de force ce dimanche du Hezbollah à Beyrouth, 200 000 partisans rassemblés près du siège du gouvernement. Depuis 3 semaines, le mouvement chiite conteste la volonté gouvernementale de le désarmer, et refuse toute normalisation…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261220-karim-emile-bitar-le-hezbollah-est-d-autant-plus-d%C3%A9fiant-envers-l-etat-qu-il-est-affaibli",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "L'équipe de France sacrée championne d'Europe de handball après un récital contre l'Allemagne en finale",
-      "summary": "Les Bleues ont livré une prestation collective impressionnante pour se défaire des favorites allemandes (28-18), dimanche, en finale du tournoi.",
-      "link": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-equipe-de-france-sacree-championne-d-europe-de-handball-apres-un-recital-contre-l-allemagne-en-finale_8337648.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Handball : l'équipe de France féminine sacrée championne d'Europe",
-      "summary": "",
-      "link": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour",
-      "summary": "A Paris, la hausse récente du prix du stationnement met en lumière la fragilité du modèle de financement de l’espace public, à l’heure où l’adaptation au changement climatique fait vaciller des équilibres budgétaires ancestraux. Une étude d…",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
-      "summary": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026.",
-      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
-      "summary": "Les deux suspects, des adolescents de 17 et 18 ans, ont été mis en examen pour \"association de malfaiteurs terroriste criminelle\".",
-      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Tempête Diane en Espagne : un disparu au Pays basque et un blessé devant la Sagrada Familia, à Barcelone",
-      "summary": "Le phénomène météorologique a provoqué, samedi, dans certaines régions du nord de l’Espagne, des vents de plus de 100 km/h et des vagues de plusieurs mètres.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/20/tempete-diane-en-espagne-un-disparu-au-pays-basque-et-un-blesse-devant-la-sagrada-familia-a-barcelone_6823766_3210.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "France: deux jeunes mis en examen pour un projet «terroriste» visant notamment le siège de LFI",
-      "summary": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués en France pour « association de malfaiteurs terroriste ». Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoum…",
-      "link": "https://www.rfi.fr/fr/france/20261220-france-deux-jeunes-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-si%C3%A8ge-de-lfi",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Ukraine: le pont de Crimée visé par de nouvelles frappes, l'armée ukrainienne revendique l'attaque",
-      "summary": "Le pont qui relie la Russie à la Crimée annexée a de nouveau été ciblé par des missiles et des drones ce dimanche 20 décembre 2026, affirment les autorités russes de la région. L'armée ukrainienne a revendiqué l'attaque. Le pont avait déjà …",
-      "link": "https://www.rfi.fr/fr/europe/20261220-ukraine-le-pont-de-crim%C3%A9e-vis%C3%A9-par-de-nouvelles-frappes-l-arm%C3%A9e-ukrainienne-revendique-l-attaque",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Vagues hautes de 20 m, rafales de vent dépassant 110 km/h… La tempête Diane a balayé le littoral atlantique",
-      "summary": "Les fortes rafales de vent et les pluies ont fait trois blessés en Espagne, où un homme de 22 ans est par ailleurs porté disparu. Neuf départements français restent en vigilance jaune dimanche.",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 12 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Liban: le Hezbollah défie le gouvernement dans la rue, au moins un mort dans la contestation",
-      "summary": "Le Hezbollah maintient la pression au Liban, vingt jours après le début d'un mouvement de contestation contre la décision du gouvernement de déférer devant le Conseil de justice une saisie d'explosifs destinés au mouvement pro-iranien. Ce d…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261220-en-direct-au-liban-le-hezbollah-appelle-ses-partisans-%C3%A0-manifester-dans-tout-le-pays",
-      "published": "Il y a 14 h"
-    },
-    {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
-      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
-      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
-      "published": "Il y a 18 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
-      "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de ca…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
-      "published": "Il y a 19 h"
+      "title": "VIDEO Equateur : les images d’un cimetière détruit par les inondations",
+      "summary": "Le village de San Vicente a été dévasté par des inondations meurtrières, dont le bilan est monté à 19 morts et un disparu le 20 décembre 2026, selon les autorités.",
+      "link": "https://www.lemonde.fr/planete/video/2026/12/21/equateur-les-images-d-un-cimetiere-detruit-par-les-inondations_6824053_3244.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+      "summary": "\"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la g…",
+      "link": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Liban: le Hezbollah défie le gouvernement dans la rue et refuse de céder sur son désarmement",
+      "summary": "Lors d’un rassemblement de près de 200 000 personnes, le Hezbollah et son secrétaire général, Naïm Qassem, ont réussi un véritable tour de force, montrant au gouvernement que bien qu’isolé, le parti-milice toujours d’une forte base populair…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-liban-le-hezbollah-d%C3%A9fie-le-gouvernement-dans-la-rue-et-refuse-de-c%C3%A9der-sur-son-d%C3%A9sarmement",
+      "published": "Il y a 3 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Présidentielle 2027 : « David Lisnard surjoue l’écolophobie en sacrifiant aux mises en scène caractéristiques des droites extrêmes »",
-      "summary": "Les postures sur la question environnementale adoptées par le candidat Nouvelle Energie sont le fruit de vingt ans d’un lent basculement à droite, observe dans sa chronique Stéphane Foucart, journaliste au « Monde ».",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/20/presidentielle-2027-david-lisnard-surjoue-l-ecolophobie-en-sacrifiant-aux-mises-en-scene-caracteristiques-des-droites-extremes_6823682_3232.html",
-      "published": "Il y a 19 h"
+      "title": "En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño",
+      "summary": "Ce bilan porte à 85 le nombre de morts en Equateur depuis que les autorités ont déclaré l’alerte dans le pays, à la fin d’août, en raison de l’épisode d’El Niño le plus intense jamais observé.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
+      "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
+      "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
+      "summary": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour …",
+      "link": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
-      "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
-      "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
+      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
+      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
+      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,9 +186,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
-      "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement intense cette année et devrait atteindre son pic cet hiver. Voici quelques cartes pour (enfi…",
-      "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
+      "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
+      "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
+      "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
       "published": "Il y a 2 j"
     },
     {
@@ -196,10 +196,10 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Rénovations en berne, plan vélo sacrifié, emplois supprimés : l’écologie à la peine dans le dernier budget de l’ère Macron",
-      "summary": "Après l’examen des dernières motions de censure déposées par la gauche, le budget de l’État sera définitivement adopté ce vendredi. Au sein de ce texte austéritaire de fin de règne, l’écologie est réduite à peau de chagrin.",
-      "link": "https://vert.eco/politique/renovations-en-berne-plan-velo-sacrifie-emplois-supprimes-lecologie-a-la-peine-dans-le-dernier-budget-de-lere-macron/",
-      "published": "Il y a 2 j"
+      "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
+      "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement intense cette année et devrait atteindre son pic cet hiver. Voici quelques cartes pour (enfi…",
+      "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-0",
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 4 j"
+      "published": "Il y a 5 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 6 j"
+      "published": "Il y a 7 j"
     }
   ]
 }
