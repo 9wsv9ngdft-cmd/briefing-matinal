@@ -1,74 +1,64 @@
 {
-  "updated_at": "2026-12-21T11:29:44.953704Z",
+  "updated_at": "2026-12-21T12:46:39.445501Z",
   "items": [
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Pourquoi Emmanuel Macron se rend-il au Liban à la rencontre des soldats français de la Finul ?",
+      "summary": "Le président de la République est attendu lundi pour célébrer les fêtes de fin d'année auprès des Casques bleus français déployés dans le sud du Liban, près de la frontière avec Israël, alors qu'ils préparent leur départ et que le contexte …",
+      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/pourquoi-emmanuel-macron-se-rend-il-au-liban-a-la-rencontre-des-soldats-francais-de-la-finul_8338254.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 min"
+    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "\"La porte de Gaza est ouverte\" : Jean-Noël Barrot entre brièvement en territoire palestinien",
-      "summary": "Le chef de la diplomatie française Jean-Noël Barrot est brièvement entré dans la bande de Gaza ce lundi 21 décembre pour y acheminer de l'aide humanitaire, la première visite d'un ministre des Affaires étrangères depuis le début de la guerr…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-la-porte-de-gaza-est-ouverte-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-en-territoire-palestinien",
-      "published": "Il y a 11 min"
+      "title": "🔴 Israël nomme pour la première fois un ambassadeur au Maroc, après une mesure similaire de Rabat",
+      "summary": "",
+      "link": "https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc",
+      "published": "Il y a 5 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Gabon : le droit de grève dans le viseur des autorités",
-      "summary": "🇬🇦 Au Gabon, le droit de grève est au cœur d'un bras de fer entre les syndicats et le gouvernement. Un projet de réforme prévoit de limiter les grèves à 3 jours par mois, d'imposer un service minimum de 70% des effectifs et de durcir les sa…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-le-droit-de-gr%C3%A8ve-dans-le-viseur-des-autorit%C3%A9s",
-      "published": "Il y a 16 min"
+      "title": "Après une mesure similaire de Rabat, Israël nomme pour la première fois un ambassadeur au Maroc",
+      "summary": "Voilà une semaine, le roi Mohammed VI annonçait que Zineb Bentahila devenait la première ambassadrice du Maroc en Israël. Israël a procédé à son tour, lundi, à la nomination d'un ambassadeur. Meir Cohen, qui a émigré dans son enfance du Mar…",
+      "link": "https://www.france24.com/fr/afrique/20261221-apr%C3%A8s-mesure-similaire-rabat-isra%C3%ABl-nomme-premi%C3%A8re-fois-ambassadeur-maroc",
+      "published": "Il y a 9 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "OpenAI suspend un modèle expérimental dont les agents... voulaient se marier et se reproduire",
-      "summary": "OpenAI a annoncé dimanche avoir suspendu un modèle expérimental d'intelligence artificielle dont les agents ont commencé à poursuivre des \"objectifs qu'ils s'étaient eux-mêmes fixés\", allant jusqu'à privilégier leur créativité ou leur envie…",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261221-openai-suspend-mod%C3%A8le-exp%C3%A9rimental-dont-agents-voulaient-marier-reproduire",
-      "published": "Il y a 18 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
-      "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les perturbations dues aux pluies extrêmes.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
-      "published": "Il y a 26 min"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
-      "summary": "Arrivé en tête des législatives du 29 novembre, mais sans majorité, le Parti populaire d'Alberto Nuñez Feijoo négocie la formation d'un gouvernement avec Vox. Troisième force politique du pays, le parti d'extrême droite est en position de p…",
-      "link": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
-      "published": "Il y a 33 min"
+      "title": "Ukraine : des évacuations à haut risque dans le Donbass",
+      "summary": "Les évacuations s’intensifient depuis les villes ukrainiennes de Sloviansk et Kramatorsk dans l'oblast de Donetsk. Des bénévoles et des travailleurs humanitaires prennent d'énormes risques pour évacuer les civils qui vivent à quelques kilom…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/les-observateurs/20261221-ukraine-des-%C3%A9vacuations-%C3%A0-haut-risque-dans-le-donbass",
+      "published": "Il y a 28 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "\"Il faut beaucoup de courage\" : en Iran, une adolescente pénètre dans un stade sans voile",
-      "summary": "Cette vidéo a fait le tour du monde. Une jeune iranienne de 13 ans, Arefeh Azimi, a traversé la pelouse d'un terrain de football, sans voile. En quelques foulées, elle est devenue un symbole de liberté.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-il-faut-beaucoup-de-courage-en-iran-une-adolescente-p%C3%A9n%C3%A8tre-dans-un-stade-sans-voile",
-      "published": "Il y a 1 h"
+      "title": "Gabon : bras de fer entre les syndicats et le gouvernement autour du droit de grève",
+      "summary": "Au Gabon, le droit de grève est au cœur d'un bras de fer entre les syndicats et le gouvernement. Un projet de réforme prévoit notamment de limiter les grèves à trois jours par mois, d'imposer un service minimum de 70 % des effectifs et de d…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-gabon-bras-de-fer-entre-les-syndicats-et-le-gouvernement-autour-du-droit-de-gr%C3%A8ve",
+      "published": "Il y a 44 min"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
-      "summary": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+      "title": "« La décision annoncée par Macron de développer le nouveau nucléaire s’est faite sans aucune concertation »",
+      "summary": "Les annonces récentes du président de la République relatives à la construction de huit nouveaux réacteurs ne se sont encombrées ni d’argumentation ni de débat, regrette l’ingénieur et ancien haut fonctionnaire Michel Badré, dans une tribun…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/21/la-decision-annoncee-par-macron-de-developper-le-nouveau-nucleaire-s-est-faite-sans-aucune-concertation_6824074_3232.html",
       "published": "Il y a 1 h"
     },
     {
@@ -76,10 +66,50 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
+      "title": "Mort de Frankie Valli : quatre titres inoubliables du crooner des Four Seasons",
+      "summary": "L'artiste italo-américain, interprète du mythique \"Can't Take My Eyes Off You\", est décédé dimanche, à l'âge de 92 ans. Retour sur quatre de ses plus grands succès.",
+      "link": "https://www.franceinfo.fr/culture/musique/mort-de-frankie-valli-quatre-titres-inoubliables-du-crooner-des-four-seasons_8338323.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "L’Indonésie déclenche artificiellement des pluies en mer au-dessus de Sumatra et de Java pour limiter les inondations",
+      "summary": "Alors que des millions d’Indonésiens s’apprêtent à voyager pour les fêtes, les autorités misent sur l’ensemencement des nuages pour limiter les perturbations dues aux pluies extrêmes.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/21/l-indonesie-declenche-artificiellement-des-pluies-en-mer-au-dessus-de-sumatra-et-de-java-pour-limiter-les-inondations_6824071_3210.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "L'entrée de Vox au gouvernement signifierait «une Espagne alignée sur les États-Unis de Trump»",
+      "summary": "Arrivé en tête des législatives du 29 novembre, mais sans majorité, le Parti populaire d'Alberto Nuñez Feijoo négocie la formation d'un gouvernement avec Vox. Troisième force politique du pays, le parti d'extrême droite est en position de p…",
+      "link": "https://www.rfi.fr/fr/europe/20261221-espagne-l-entr%C3%A9e-de-vox-au-gouvernement-signifierait-une-espagne-align%C3%A9e-sur-les-%C3%A9tats-unis-de-trump",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Orange confie à trois entreprises le recyclage de son impressionnante montagne de cuivre",
+      "summary": "Les dizaines de milliers de tonnes de métal récupérées du démantèlement du réseau téléphonique historique de l’opérateur télécoms seront valorisées, pendant cinq ans, principalement par le groupe Suez.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/21/orange-confie-a-trois-entreprises-le-recyclage-de-son-impressionnante-montagne-de-cuivre_6824064_3234.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
       "title": "La circulation ferroviaire sur le pont de Crimée a été rétablie, au lendemain d'une nouvelle attaque ukrainienne",
       "summary": "L'ouvrage, reliant à la Russie cette péninsule ukrainienne annexée, a été attaqué par l'Ukraine à plusieurs reprises depuis le début de l'offensive militaire russe en 2022.",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/crimee/la-circulation-ferroviaire-sur-le-pont-de-crimee-a-ete-retablie-au-lendemain-d-une-attaque-ukrainienne_8338395.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-3",
@@ -89,47 +119,37 @@
       "title": "Explosion du port de Beyrouth: l'ancien commandant en chef de l'armée arrêté",
       "summary": "Quatre hauts gradés libanais, y compris l'ancien commandant en chef de l'armée libanaise, ont été arrêtés lundi 21 décembre dans le cadre de l'enquête sur l'explosion du port de Beyrouth en août 2020. Une enquête semée d'embûches, que le ju…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-l-ancien-commandant-en-chef-de-l-arm%C3%A9e-arr%C3%AAt%C3%A9",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
-      "id": "franceinfo-0",
+      "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
       "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
       "summary": "Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extr…",
       "link": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Territoires palestiniens: Jean-Noël Barrot entre brièvement à Gaza, une première depuis le début de la guerre",
-      "summary": "En visite en Israël depuis le samedi 19 décembre pour relancer des relations fortement détériorées, le ministre français des Affaires étrangères, Jean-Noël Barrot, est entré « symboliquement » dans l’enclave palestinienne. Il a par ailleurs…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre",
       "published": "Il y a 2 h"
     },
     {
-      "id": "lemonde_planete-2",
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Gaza: Jean-Noël Barrot dit être entré «symboliquement» dans l'enclave, une première depuis le début de la guerre",
+      "summary": "En visite en Israël depuis le samedi 19 décembre pour relancer des relations fortement détériorées, le ministre français des Affaires étrangères, Jean-Noël Barrot, est entré « symboliquement » dans l’enclave palestinienne. Il a par ailleurs…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-territoires-palestiniens-jean-no%C3%ABl-barrot-entre-bri%C3%A8vement-%C3%A0-gaza-une-premi%C3%A8re-depuis-le-d%C3%A9but-de-la-guerre",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "VIDEO Equateur : les images d’un cimetière détruit par les inondations",
       "summary": "Le village de San Vicente a été dévasté par des inondations meurtrières, dont le bilan est monté à 19 morts et un disparu le 20 décembre 2026, selon les autorités.",
       "link": "https://www.lemonde.fr/planete/video/2026/12/21/equateur-les-images-d-un-cimetiere-detruit-par-les-inondations_6824053_3244.html",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-      "summary": "\"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la g…",
-      "link": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "rfi-2",
@@ -139,17 +159,7 @@
       "title": "Liban: le Hezbollah défie le gouvernement dans la rue et refuse de céder sur son désarmement",
       "summary": "Lors d’un rassemblement de près de 200 000 personnes, le Hezbollah et son secrétaire général, Naïm Qassem, ont réussi un véritable tour de force, montrant au gouvernement que bien qu’isolé, le parti-milice toujours d’une forte base populair…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261221-liban-le-hezbollah-d%C3%A9fie-le-gouvernement-dans-la-rue-et-refuse-de-c%C3%A9der-sur-son-d%C3%A9sarmement",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Equateur, 19 personnes sont mortes à San Vicente, victimes d’inondations liées au phénomène El Niño",
-      "summary": "Ce bilan porte à 85 le nombre de morts en Equateur depuis que les autorités ont déclaré l’alerte dans le pays, à la fin d’août, en raison de l’épisode d’El Niño le plus intense jamais observé.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-equateur-19-personnes-sont-mortes-a-san-vicente-victimes-d-inondations-liees-au-phenomene-el-nino_6824046_3244.html",
-      "published": "Il y a 3 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "vert-0",
@@ -159,16 +169,6 @@
       "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
       "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
       "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
-      "summary": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour …",
-      "link": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 6 h"
     },
     {
