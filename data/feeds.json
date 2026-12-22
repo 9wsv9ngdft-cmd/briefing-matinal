@@ -1,84 +1,94 @@
 {
-  "updated_at": "2026-12-21T21:34:12.780405Z",
+  "updated_at": "2026-12-22T10:58:42.323675Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "🔴 ONU : la Guyanienne Catherine Pollard désignée pour assurer la présidence par intérim",
-      "summary": "",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
-      "published": "Il y a 15 min"
+      "title": "Le Premier ministre israélien Eisenkot se rend aux États-Unis pour rencontrer Donald Trump",
+      "summary": "Le président américain Donald Trump reçoit ⁠le 22 décembre dans sa résidence ​de Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot pour leur première rencontre en personne, lors de laquelle les deux dirigeants pourraient façonn…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-premier-ministre-isra%C3%A9lien-eisenkot-se-rend-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+      "published": "Il y a 9 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Le Conseil de sécurité de l'ONU désigne Catherine Pollard pour prendre la direction par intérim",
-      "summary": "La haute responsable de l'ONU Catherine Pollard a été choisie par le Conseil de sécurité, lundi, pour prendre le poste de dirigeante par intérim des Nations unies. Si l'Assemblée générale des l'organisation la confirme, elle succédera du 1e…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
-      "published": "Il y a 15 min"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays",
-      "summary": "Un haut responsable des Kataëb Hezbollah, groupe armé irakien proche de Téhéran, a été tué lundi 21 décembre 2026 dans une frappe dans le sud de l'Irak. Menée contre une voiture, la frappe a également tué trois Iraniens. Le Premier ministre…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays",
-      "published": "Il y a 18 min"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conseille d'avoir des espèces chez soi",
-      "summary": "Les incidents informatiques signalés par les banques à la BCE ont doublé en 2026, passant de 45 à 90, a précisé lundi une responsable de la BCE.",
-      "link": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 20 min"
+      "title": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
+      "summary": "Après un déplacement hautement symbolique auprès des Casques bleus français dans le sud du Liban, Emmanuel Macron doit rencontrer mardi 22 décembre à Beyrouth le président Joseph Aoun, mis sous pression par le Hezbollah qui refuse de se lai…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
+      "published": "Il y a 17 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "D'où vient le pain d'épices ?",
-      "summary": "C'est un incontournable pour les fêtes de fin d'année. Mais connaissez-vous l'origine du pain d'épices, une recette moins européenne que ce que l'on pourrait croire ?",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-d-o%C3%B9-vient-pain-d-%C3%A9pices-no%C3%ABl-histoire-chine-asie-culture-prime",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une \"nouvelle mission multinationale\" après la Finul",
-      "summary": "Le chef de l'Etat s'est rendu lundi sur la base militaire de Deir Kifa, au Liban, pour partager un dîner de Noël avec les des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul).",
-      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_8339099.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "Le Conseil de sécurité de l'ONU recommande Catherine Pollard pour prendre la direction par intérim",
+      "summary": "Le Conseil de sécurité de l'ONU, ne parvenant pas à désigner un nouveau secrétaire général, s'est accordé le 21 décembre pour recommander Catherine Pollard, une haute responsable chargée de la gestion de l'organisation, pour assurer la dire…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-recommande-catherine-pollard-pour-prendre-la-direction-par-int%C3%A9rim",
+      "published": "Il y a 35 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Explosion en Serbie : une enquête internationale pour redonner confiance dans la justice et en l'UE",
-      "summary": "Après une catastrophe industrielle d'une ampleur inégalée à Baric, la Serbie accueille une équipe d'enquêteurs européens lundi, alors que les renseignements américains ont accusé la Russie d'avoir saboté une usine d'explosifs. L'événement a…",
-      "link": "https://www.france24.com/fr/europe/20261221-explosion-serbie-enqu%C3%AAte-internationale-pour-redonner-confiance-justice-et-union-europeenne-ue-russie",
+      "title": "Handball : le retour des championnes d'Europe à Paris",
+      "summary": "Grâce à un récital contre l'Allemagne et la prestation immense de la gardienne Laura Glauser, dimanche en finale (28-18), les Bleues ont été sacrées championnes d'Europe pour la deuxième fois de leur histoire, à Katowice.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-handball-le-retour-des-championnes-d-europe-%C3%A0-paris",
+      "published": "Il y a 40 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Les saisies de cocaïne restent \"à un niveau complètement inédit\" depuis 2025, indique le chef de l'Office antistupéfiants",
+      "summary": "Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en plus d'importance.",
+      "link": "https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 55 min"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
+      "summary": "Survenue le 4 août 2020, l'explosion a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville. L'enquête judiciaire a mis du temps à aboutir.",
+      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 56 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci quitte le parti Les Ecologistes après l'accord avec La France insoumise",
+      "summary": "Lundi, l'élu marseillais avait déjà annoncé renoncer à sa fonction de porte-parole du parti, contestant déjà le soutien à la candidature de Jean-Luc Mélenchon. Il doit rencontrer Raphaël Glucksmann dans la journée.",
+      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
-      "id": "rfi-1",
+      "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul",
-      "summary": "Le président français Emmanuel Macron s'est exprimé ce lundi 21 décembre devant les troupes françaises de la Force intérimaire des Nations unies au Liban (Finul), au Liban, à l'occasion du traditionnel repas de Noël auprès des forces armées…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
+      "title": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
+      "summary": "Moins de deux semaines après sa prestation de serment, le nouveau Premier ministre israélien de centre droit, Gadi Eisenkot, se rend aux États-Unis. Dans la villa de Donald Trump ​de Mar-a-Lago, en Floride, il tentera ce mardi 22 décembre d…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Les Bleues \"encore sur un petit nuage\" après leur sacre face à l'Allemagne à l'Euro de handball",
+      "summary": "La défenseuse Oriane Ondono raconte sur France Inter mardi avoir encore du mal à redescendre après la victoire des Bleues à l'Euro de handball. Un titre qui qualifie les Françaises directement aux JO de Los Angeles en 2028.",
+      "link": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/les-bleues-encore-sur-un-petit-nuage-apres-leur-sacre-face-a-l-allemagne-a-l-euro-de-handball_8339744.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
     },
     {
@@ -86,19 +96,39 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Chasse : quatre accidents mortels depuis le début de la saison, selon l’Office français de la biodiversité",
-      "summary": "L’an dernier à la même époque, 54 accidents de chasse, dont trois mortels, avaient été constatés par l’organisme public. La saison complète 2025-2026 s’est soldée par 92 accidents, dont quatre mortels.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/21/chasse-quatre-accidents-mortels-depuis-le-debut-de-la-saison-selon-l-office-francais-de-la-biodiversite_6824118_3244.html",
+      "title": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
+      "summary": "Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres de données. Les raccordements sont le plus souvent envisagés comme une solution de secours …",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Davide Faranda, climatologue: «on ne fait pas le lien entre le climat et les colères sociales»",
+      "summary": "Intensification des effets du réchauffement, liens avec El Niño, crise au Giec, campagne électorale en France… RFI brosse avec le chercheur les grandes thématiques climatiques dans ce dernier grand entretien de l’année.",
+      "link": "https://www.rfi.fr/fr/environnement/20261222-davide-faranda-climatologue-on-ne-fait-pas-le-lien-entre-le-climat-et-les-col%C3%A8res-sociales",
       "published": "Il y a 3 h"
     },
     {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "\"On ne peut pas les obliger à rester loin d'un ordinateur\" : entre prévention et sanction, la France tente d'empêcher les mineurs de basculer dans la cybercriminalité",
-      "summary": "Face à des cyberdélinquants de plus en plus jeunes, l'Education nationale et la justice tentent de dissuader le plus grand nombre en valorisant leurs compétences, et d'\"extraire du numérique\" ceux qui sont déjà passés à l'acte.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html#xtor=RSS-3-[lestitres]",
+      "title": "Moyen-Orient et Afrique du Nord: en 2026, les conflits servent-ils de prétexte pour faire taire les critiques?",
+      "summary": "La répression de voix dissidentes dans la région et les pratiques autoritaires utilisées par les gouvernements, loin de s'améliorer, se sont intensifiées au cours de l'année écoulée, alerte Amnesty International.",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261222-moyen-orient-et-afrique-du-nord-en-2026-les-conflits-servent-ils-de-pr%C3%A9texte-pour-faire-taire-les-critiques",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
+      "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
+      "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
       "published": "Il y a 4 h"
     },
     {
@@ -106,29 +136,9 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "En Savoie, la route des gorges de l’Arly, l’une des plus coûteuses de France, de nouveau fermée pour l’hiver",
-      "summary": "Un éboulement de 3 000 mètres cubes s’est produit sur ce tronçon de la RD 1212, le 30 novembre. Le conseil départemental a dépensé plus de 40 millions d’euros en travaux depuis 2016 pour cette voie, sujette à des fermetures à répétition.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-savoie-la-route-des-gorges-de-l-arly-l-une-des-plus-couteuses-de-france-de-nouveau-fermee-pour-l-hiver_6824104_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Royaume-Uni: prison à vie pour le principal accusé de l'«affaire Pelicot» britannique",
-      "summary": "Philip Young, un Britannique reconnu coupable d'avoir drogué et violé son ex-femme, Joanne Young, et de l'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d'une période de sûreté…",
-      "link": "https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun",
-      "summary": "Le juge libanais en charge de l'enquête sur l'énorme explosion au port de Beyrouth en 2020 a entamé ce 21 décembre une procédure contre l'ancien président Michel Aoun, a indiqué à l'AFP une source judiciaire, une première dans l'histoire du…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-proc%C3%A9dure-contre-l-ancien-pr%C3%A9sident-michel-aoun",
+      "title": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
+      "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-Calédonie, l’association SOS Mangroves NC met la dernière main à un chantier de replantati…",
+      "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
       "published": "Il y a 6 h"
     },
     {
@@ -136,49 +146,39 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
-      "summary": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l’abattre s’il représente un danger pour les personnes ou le bétail.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
-      "published": "Il y a 7 h"
+      "title": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
+      "summary": "Après les feux massifs qui ont touché particulièrement l’île de Bornéo, de juillet à novembre, des villes sont maintenant frappées par des inondations facilitées par la combustion de la végétation.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+      "summary": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays …",
+      "link": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
+      "published": "Il y a 8 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« La décision annoncée par Macron de développer le nouveau nucléaire s’est faite sans aucune concertation »",
-      "summary": "Les annonces récentes du président de la République relatives à la construction de huit nouveaux réacteurs ne se sont encombrées ni d’argumentation ni de débat, regrette l’ingénieur et ancien haut fonctionnaire Michel Badré, dans une tribun…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/21/la-decision-annoncee-par-macron-de-developper-le-nouveau-nucleaire-s-est-faite-sans-aucune-concertation_6824074_3232.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numérique\", explique une spécialiste",
-      "summary": "Deux jeunes hommes soupçonnés d'avoir préparé un attentat sont suspectés d'appartenir à la mouvance du nihilisme violent. Laurence Bindner, associée fondatrice de JOS Project, revient pour franceinfo sur la définition de cette mouvance extr…",
-      "link": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
-      "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
-      "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
-      "published": "Il y a 15 h"
+      "title": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+      "summary": "Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
+      "published": "Il y a 9 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
-      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
-      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
+      "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
+      "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
+      "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,9 +186,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
-      "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
-      "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
+      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
+      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
+      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
       "published": "Il y a 2 j"
     },
     {
@@ -196,9 +196,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Incendies en Indonésie, sécheresse au Brésil, inondations au Pérou… Tout savoir sur El Niño, l’«enfant terrible» du climat",
-      "summary": "Les catastrophes climatiques de ces dernières semaines portent la marque de l’anomalie océanique El Niño. Ce phénomène naturel est particulièrement intense cette année et devrait atteindre son pic cet hiver. Voici quelques cartes pour (enfi…",
-      "link": "https://vert.eco/climat/incendies-en-indonesie-secheresse-au-bresil-inondations-au-perou-tout-savoir-sur-el-nino-lenfant-terrible-du-climat/",
+      "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
+      "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
+      "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
       "published": "Il y a 3 j"
     },
     {
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 3 j"
+      "published": "Il y a 4 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 5 j"
+      "published": "Il y a 6 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 7 j"
+      "published": "Il y a 8 j"
     }
   ]
 }
