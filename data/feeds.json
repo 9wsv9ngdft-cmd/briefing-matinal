@@ -1,74 +1,114 @@
 {
-  "updated_at": "2026-12-22T12:29:38.028313Z",
+  "updated_at": "2026-12-22T19:51:19.536917Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Serbie : après les explosions, Moscou et les Occidentaux en rivalité",
-      "summary": "Après les explosions meurtrières dans une usine d'armement en Serbie, des soupçons visant les services secrets russes placent Belgrade au coeur de rivalités entre Moscou et les Occidentaux. La Russie a dit espérer recevoir une invitation si…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-serbie-apr%C3%A8s-les-explosions-moscou-et-les-occidentaux-en-rivalit%C3%A9",
-      "published": "Il y a 10 min"
+      "title": "Pourquoi le scandale Nvidia fait-il trembler les États-Unis dans la course à l'IA ?",
+      "summary": "En novembre, la révélation de la relation extraconjugale entre Jensen Huang, PDG de Nvidia, et Alice Huang prend une tournure géopolitique. La cheffe d'entreprise est, en effet, soupçonnée de travailler pour les renseignements chinois. Conv…",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-pourquoi-scandale-nvidia-trump-huang-fait-trembler-%C3%A9tats-unis-course-ia",
+      "published": "Il y a 34 min"
     },
     {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Qui est Catherine Pollard, choisie par le Conseil de sécurité de l'ONU comme secrétaire générale par intérim ?",
-      "summary": "Cette haute responsable, entrée à l'ONU en 1989, ne doit rester en poste que durant deux mois, en attendant que les Etats s'entendent sur le nom du successeur d'Antonio Guterres.",
-      "link": "https://www.franceinfo.fr/monde/onu/qui-est-catherine-pollard-choisie-par-le-conseil-de-securite-de-l-onu-comme-secretaire-generale-par-interim_8339789.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 16 min"
+      "title": "L'enquête pour corruption visant Thales pour un «marché d'armement avec l'Indonésie» classée sans suite",
+      "summary": "Une enquête pour corruption présumée ouverte en 2024 visant Thales, pour un contrat d'armement avec l'Indonésie en 2014, a été classée sans suite, a indiqué mardi Pascal Prache, à la tête du parquet national financier (PNF).",
+      "link": "https://www.rfi.fr/fr/europe/20261222-l-enqu%C3%AAte-pour-corruption-visant-thales-pour-un-march%C3%A9-d-armement-avec-l-indon%C3%A9sie-class%C3%A9e-sans-suite",
+      "published": "Il y a 41 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Israël : Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
-      "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre, doit rencontrer mardi 22 décembre pour la première fois le président américain Donald Trump à Mar-a-Lago, en Floride, avec l'Iran en tête de l'ordre du jou…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-isra%C3%ABl-eisenkot-va-rencontrer-donald-trump-pour-la-premi%C3%A8re-fois-%C3%A0-mar-a-lago",
-      "published": "Il y a 18 min"
+      "title": "Kenya : Nairobi accueille son tout premier marché de Noël",
+      "summary": "🇰🇪 Nairobi accueille son premier marché de Noël. Chalets, illuminations et spectacles attirent les visiteurs à quelques jours des fêtes. Une occasion pour les entreprises kenyanes, mais le concept ne fait pas encore l’unanimité.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-tout-premier-march%C3%A9-de-no%C3%ABl",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Face à la menace américaine, «Cuba est très isolée sur le plan militaire»",
+      "summary": "La crainte d’une intervention américaine grandit à Cuba. Les États-Unis poursuivent des exercices militaires initiés le lundi 21 décembre près de Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration Trump ét…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Kenya : Nairobi accueille son premier marché de Noël",
-      "summary": "Et à quelques jours de Noël, direction le Kenya, où la magie des fêtes se décline désormais en expérience immersive : chalets en bois, illuminations féeriques, spectacles et animations pour les enfants. Nairobi accueille son tout premier ma…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-kenya-nairobi-accueille-son-premier-march%C3%A9-de-no%C3%ABl",
-      "published": "Il y a 22 min"
+      "title": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+      "summary": "Emmanuel Macron s’est exprimé au micro de France 24 sur le tarmac de l’aéroport de Beyrouth à l’issue d’une visite de deux jours au Liban auprès des Casques bleus français et lors de laquelle il s’est entretenu avec son homologue Joseph Aou…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Égypte : Le chanteur Mohamed Mounir est mort à l'âge de 72 ans",
-      "summary": "Le chanteur ​Mohamed Mounir, considéré comme un pionnier de la pop égyptienne, est décédé à l'âge de 72 ​ans, ‌a annoncé le ⁠ministère égyptien de la Culture.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9gypte-le-chanteur-mohamed-mounir-est-mort-%C3%A0-l-%C3%A2ge-de-72-ans",
-      "published": "Il y a 25 min"
+      "title": "La Namibie menacée par une nouvelle crise de l'eau",
+      "summary": "🇳🇦 À Windhoek, une nouvelle crise de l’eau menace. Les trois principaux barrages ne seraient remplis qu’à 40%. Malgré les solutions développées par la Namibie,le phénomène El Niño pourrait aggraver la situation.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-namibie-menac%C3%A9e-par-une-nouvelle-crise-de-l-eau",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Une mesure de bon sens\" : on vous explique pourquoi il est recommandé de garder (un peu) d'argent liquide chez soi, pas seulement face aux cyberattaques",
+      "summary": "La Banque centrale européenne a récemment conseillé de garder une petite réserve d'argent à son domicile afin de faire face à d'éventuelles perturbations du secteur bancaire en cas de cyberattaque. Un conseil qui ne se limite pas à cette se…",
+      "link": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
-      "summary": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire générale de l’Organisation météorologique mondiale.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
-      "published": "Il y a 1 h"
+      "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+      "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
+      "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Les saisies de cocaïne restent \"à un niveau complètement inédit\" depuis 2025, indique le chef de l'Office antistupéfiants",
-      "summary": "Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en plus d'importance.",
-      "link": "https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]",
+      "title": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine",
+      "summary": "Le président Volodymyr Zelensky a indiqué mardi 22 décembre avoir discuté au téléphone avec son homologue américain Donald Trump, à la veille du premier des trois cessez-le-feu qui doivent entrer en vigueur en Ukraine, à l'occasion des fête…",
+      "link": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
+      "summary": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers …",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
+      "summary": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
       "published": "Il y a 2 h"
     },
     {
@@ -76,19 +116,19 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
-      "summary": "Survenue le 4 août 2020, l'explosion a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville. L'enquête judiciaire a mis du temps à aboutir.",
-      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-[lestitres]",
+      "title": "Intelligence artificielle, puces électroniques… Comment la guerre entre Washington et Pékin menace les intérêts européens",
+      "summary": "Au cœur de la rivalité technologique entre les Etats-Unis et la Chine, les semi-conducteurs sont devenus un enjeu stratégique majeur. En exigeant de ses alliés qu'ils suivent ses restrictions contre Pékin, Washington place l'Europe dans une…",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/intelligence-artificielle-puces-electroniques-comment-la-guerre-entre-washington-et-pekin-menace-les-interets-europeens_8340320.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 2 h"
     },
     {
-      "id": "franceinfo-0",
+      "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci quitte le parti Les Ecologistes après l'accord avec La France insoumise",
-      "summary": "Lundi, l'élu marseillais avait déjà annoncé renoncer à sa fonction de porte-parole du parti, contestant déjà le soutien à la candidature de Jean-Luc Mélenchon. Il doit rencontrer Raphaël Glucksmann dans la journée.",
-      "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+      "title": "La prolongation des soldes d'hiver est-elle vraiment utile ?",
+      "summary": "Après un autonome difficile pour les commerces, notamment en raison des manifestations successives, le gouvernement a décidé d'allonger la durée des soldes d'hiver, mais avec la concurrence en ligne, les soldes attirent-ils toujours ?",
+      "link": "https://www.franceinfo.fr/economie/commerce/la-prolongation-des-soldes-d-hivers-est-elle-vraiment-utile_8340158.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 3 h"
     },
     {
@@ -96,40 +136,30 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Gadi Eisenkot face à Donald Trump: reconstruire la relation spéciale entre Israël et Washington",
-      "summary": "Moins de deux semaines après sa prestation de serment, le nouveau Premier ministre israélien de centre droit, Gadi Eisenkot, se rend aux États-Unis. Dans la villa de Donald Trump ​de Mar-a-Lago, en Floride, il tentera ce mardi 22 décembre d…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261222-gadi-eisenkot-face-%C3%A0-donald-trump-reconstruire-la-relation-sp%C3%A9ciale-entre-isra%C3%ABl-et-washington",
+      "title": "Procès de la mort du footballeur Diego Maradona: dix, neuf et huit ans de prison pour les trois professionnels de santé",
+      "summary": "Le neurochirurgien Leopoldo Luque, 45 ans, à l'époque médecin de confiance de Maradona, a été condamné à dix ans de prison et 10 ans d'interdiction d'exercer. La psychiatre Agustina Cosachov, 41 ans, à neuf ans de prison et neuf ans d'inter…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-proc%C3%A8s-de-la-mort-du-footballeur-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-professionnels-de-sant%C3%A9",
       "published": "Il y a 3 h"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
-      "summary": "Le transporteur gazier NaTran (ex-GRTgaz) indique avoir reçu « une dizaine de sollicitations » entre 2025 et 2026 de la part d’opérateurs de centres de données. Les raccordements sont le plus souvent envisagés comme une solution de secours …",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
+      "title": "Chaleur renouvelable : les dépôts de demandes pour le fonds chaleur reprendront « d’ici fin janvier »",
+      "summary": "Le 3 novembre, le gouvernement avait annoncé une suspension du dispositif, en raison du « nombre important de projets déposés en 2026 ». Le nouveau budget de l’Etat prévoit une baisse de l’enveloppe, passant de 800 millions d’euros cette an…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/22/chaleur-renouvelable-les-depots-de-nouvelles-demandes-pour-le-fonds-chaleur-reprendront-d-ici-fin-janvier_6824528_3244.html",
       "published": "Il y a 4 h"
     },
     {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Davide Faranda, climatologue: «on ne fait pas le lien entre le climat et les colères sociales»",
-      "summary": "Intensification des effets du réchauffement, liens avec El Niño, crise au Giec, campagne électorale en France… RFI brosse avec le chercheur les grandes thématiques climatiques dans ce dernier grand entretien de l’année.",
-      "link": "https://www.rfi.fr/fr/environnement/20261222-davide-faranda-climatologue-on-ne-fait-pas-le-lien-entre-le-climat-et-les-col%C3%A8res-sociales",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Moyen-Orient et Afrique du Nord: en 2026, les conflits servent-ils de prétexte pour faire taire les critiques?",
-      "summary": "La répression de voix dissidentes dans la région et les pratiques autoritaires utilisées par les gouvernements, loin de s'améliorer, se sont intensifiées au cours de l'année écoulée, alerte Amnesty International.",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261222-moyen-orient-et-afrique-du-nord-en-2026-les-conflits-servent-ils-de-pr%C3%A9texte-pour-faire-taire-les-critiques",
-      "published": "Il y a 6 h"
+      "title": "Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+      "summary": "Le jeune militant anti-narcotrafic avait annoncé un peu plus tôt mardi quitter Les Ecologistes en raison de l'alliance que le parti a nouée avec La France insoumise.",
+      "link": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-0",
@@ -139,37 +169,7 @@
       "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
       "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
       "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Comment on a redonné vie à une mangrove disparue en Nouvelle-Calédonie",
-      "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité. En Nouvelle-Calédonie, l’association SOS Mangroves NC met la dernière main à un chantier de replantati…",
-      "link": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/22/comment-on-a-redonne-vie-a-une-mangrove-disparue-en-nouvelle-caledonie_6824305_6125299.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Indonésie, une saison d’incendies hors norme, amplifiés par El Niño, aux lourdes conséquences sanitaires",
-      "summary": "Après les feux massifs qui ont touché particulièrement l’île de Bornéo, de juillet à novembre, des villes sont maintenant frappées par des inondations facilitées par la combustion de la végétation.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/22/en-indonesie-une-saison-d-incendies-hors-norme-amplifies-par-el-nino-aux-lourdes-consequences-sanitaires_6824306_3244.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
-      "summary": "Le Fonds monétaire international (FMI) a annoncé lundi 22 décembre 2026 l'approbation finale, par son conseil d'administration, d'une aide de 2 milliards de dollars pour le Sénégal, une étape attendue depuis longtemps pour soutenir le pays …",
-      "link": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars",
-      "published": "Il y a 10 h"
+      "published": "Il y a 13 h"
     },
     {
       "id": "vert-1",
@@ -229,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 7 j"
+      "published": "Il y a 8 j"
     },
     {
       "id": "bonpote-3",
