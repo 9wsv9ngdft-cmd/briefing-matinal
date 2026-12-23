@@ -1,14 +1,94 @@
 {
-  "updated_at": "2026-12-23T01:09:34.830724Z",
+  "updated_at": "2026-12-23T11:08:55.782635Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Ukraine en direct : tirs de missiles balistiques russes sur Kiev, frappes meurtrières sur Zaporijjia",
-      "summary": "Des missiles balistiques russes ont été tirés sur Kiev mardi soir, peu avant le premier de trois cessez-le-feu prévus pour les fêtes, tandis que des frappes sur Zaporijjia, dans le sud de l'Ukraine, ont fait six morts, selon les autorités. …",
-      "link": "https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia",
+      "title": "Le nouveau Premier ministre israélien Eisenkot a rencontré Trump pour un premier échange",
+      "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot a rencontré Donald Trump mardi 22 décembre à la résidence Mar-a-Lago, en Floride. \"C'est un honneur d'être ici avec le président Trump, le meilleur ami d'Israël. J'aimerais vous remercier …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-le-nouveau-premier-ministre-isra%C3%A9lien-eisenkot-a-rencontr%C3%A9-trump-pour-un-premier-%C3%A9change",
+      "published": "Il y a 22 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Liban : la mobilisation du Hezbollah s'intensifie à Beyrouth",
+      "summary": "Des partisans du Hezbollah ont bloqué mercredi 23 des axes routiers dans Beyrouth, notamment celui menant à l'aéroport de la capitale libanaise, intensifiant un mouvement de contestation antigouvernemental qui dure depuis le 1er décembre. \"…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-liban-la-mobilisation-du-hezbollah-s-intensifie-%C3%A0-beyrouth",
+      "published": "Il y a 27 min"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Clint Eastwood, l’hommage du monde du cinéma à l’un des siens",
+      "summary": "Acteur, réalisateur, producteur : à Hollywood, Clint Eastwood aura porté toutes les casquettes. Il laisse des scènes de films légendaires à jamais gravées sur la pellicule, mais également des souvenirs dans la vie de ceux qui ont eu le priv…",
+      "link": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens",
+      "published": "Il y a 28 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Clint Eastwood, géant du cinéma américain, est mort à 96 ans",
+      "summary": "L’acteur et réalisateur américain Clint Eastwood est décédé ce mardi à l’âge de 96 ans. Ce géant du 7e art laisse derrière lui une vaste filmographie, de ses débuts en tant que cowboy dans l’Ouest américain à des films réalisés derrière la …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-clint-eastwood-g%C3%A9ant-du-cin%C3%A9ma-am%C3%A9ricain-est-mort-%C3%A0-96-ans-n%C3%A9crologie",
+      "published": "Il y a 35 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Mort de Clint Eastwood : \"Il faisait le pont entre le cinéma classique hollywoodien et le cinéma moderne\", affirme le patron du festival de Cannes",
+      "summary": "Thierry Frémaux a salué la mémoire d'une \"des plus grandes légendes de Hollywood\".",
+      "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/direct-mort-de-clint-eastwood-l-homme-a-l-ecran-est-devenu-mon-ami-mon-professeur-reagit-arnold-schwarzenegger_8340941.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 40 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "On vous raconte 96 anecdotes que vous ignorez sans doute sur Clint Eastwood, géant du cinéma mort à 96 ans",
+      "summary": "L'acteur et cinéaste américain, connu pour ses rôles de cow-boy, de flic brutal ou de vieillard faussement misanthrope, est mort mardi, a annoncé une agente de la famille.",
+      "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/on-vous-revele-96-anecdotes-que-vous-ignorez-sans-doute-sur-clint-eastwood-geant-d-hollywood-mort-a-96-ans_8341205.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 58 min"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Guerre en Ukraine : frappes russes meurtrières à quelques heures de la trêve de Noël",
+      "summary": "La Russie a tiré plusieurs vagues de missiles sur l'Ukraine au cours de la nuit de mardi à mercredi 23 décembre, faisant au moins deux morts à Kiev et y provoquant des coupures de courant, à quelques heures de l'entrée en vigueur d'un cesse…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-guerre-en-ukraine-frappes-russes-meurtri%C3%A8res-%C3%A0-quelques-heures-de-la-tr%C3%AAve-de-no%C3%ABl",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Clint Eastwood, légende du cinéma américain, est mort à l'âge de 96 ans",
+      "summary": "Chasseur de primes au regard azur chez Sergio Leone, incarnation de l'inspecteur le plus trouble du cinéma chez Don Siegel ou réalisateur de films très personnels, Clint Eastwood est pour toujours inscrit au Panthéon du cinéma.",
+      "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/clint-eastwood-legende-du-cinema-americain-est-mort-a-l-age-de-96-ans_4074195.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "EN DIRECT - Ukraine: frappes russes meurtrières et Kiev privée d'électricité à la veille de la trêve de Noël",
+      "summary": "La Russie a bombardé intensément plusieurs zones d'Ukraine dans la nuit de mardi à mercredi 23 décembre, faisant au moins 14 morts, dont neuf à Zaporijjia et deux à Kiev, selon un bilan de Reuters, à quelques heures de l'entrée en vigueur d…",
+      "link": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
       "published": "Il y a 1 h"
     },
     {
@@ -16,169 +96,89 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "La Moldavie accueille de plus en plus de Transnistriens qui fuient la crise économique",
-      "summary": "La Transnistrie est un territoire séparatiste russophone de moins de 300 000 habitants, situé dans l'est de la Moldavie. Depuis la guerre du début des années 1990, cette région échappe au contrôle du gouvernement moldave, malgré sa reconnai…",
-      "link": "https://www.rfi.fr/fr/podcasts/reportage-international/20261222-en-transnistrie-la-crise-%C3%A9conomique-pousse-les-habitants-%C3%A0-travailler-en-moldavie",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "En Ukraine, des frappes russes font six morts à Zaporijjia, des missiles balistiques ciblent Kiev avant la trêve de Noël",
-      "summary": "Ces attaques interviennent moins de 48 heures avant que Moscou et KIev ne commencent à observer le premier de trois cessez-le-feu prévus pour les fêtes de fin d'année.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-des-frappes-russes-font-six-morts-et-neuf-blesses-a-zaporijjia_8340653.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Explosion en Serbie : le bilan passe à 20 morts, la Russie dément toute implication",
-      "summary": "La déflagration survenue le 12 décembre dans une usine d'explosifs de Baric, en Serbie, a fait 20 morts et environ 1 800 blessés, selon un nouveau bilan du ministère de l'Intérieur mardi. Alors que selon le New York Times, des drones lancés…",
-      "link": "https://www.france24.com/fr/europe/20261222-explosion-en-serbie-le-bilan-passe-%C3%A0-20-morts-la-russie-d%C3%A9ment-toute-implication",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Mobilisation populaire, désinformation et désespoir: sous la menace d'une attaque américaine, Cuba s'organise",
-      "summary": "À Cuba, la crainte d’une intervention américaine grandit. Les États-Unis vont envoyer des troupes pour un exercice militaire à Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration de Donald Trump étudie une …",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-mobilisation-populaire-d%C3%A9sinformation-et-d%C3%A9sespoir-sous-la-menace-d-une-attaque-am%C3%A9ricaine-cuba-s-organise",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\"",
-      "summary": "Le collégien de 14 ans avait annoncé qu'il avait un entretien mardi à la présidence pour une demande de stage.",
-      "link": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
-      "summary": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
-      "summary": "La Banque centrale européenne a recommandé aux résidents européens de garder une petite somme d'argent liquide chez eux, en réaction aux multiples cyberattaques ayant notamment touché le secteur financier ces derniers mois. Si aucun secteur…",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 SpaceX réussit une récupération intégrale de sa fusée Starship, une première historique",
-      "summary": "",
-      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Seizième vol d'essai du Starship: nouveau pari réussi pour SpaceX",
-      "summary": "Pour la seconde fois en un peu plus d'un mois, ce mardi 22 décembre, l'entreprise créée par le milliardaire américain Elon Musk est parvenue à faire revenir l'étage supérieur de son Starship sur une tour au sol. Le 16e vol d'essai a permis …",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex",
+      "title": "Les ambiguïtés de Donald Trump sur Cuba attisent la désinformation",
+      "summary": "Les déclarations de Donald Trump sur Cuba le week-end dernier, évoquant « quelque chose de très spectaculaire et positif » dans le pays « d'ici deux ans », alimentent depuis les spéculations sur une éventuelle intervention militaire américa…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261223-les-ambigu%C3%AFt%C3%A9s-de-donald-trump-sur-cuba-attisent-la-d%C3%A9sinformation",
       "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Face à la menace américaine, «Cuba est très isolée sur le plan militaire»",
-      "summary": "La crainte d’une intervention américaine grandit à Cuba. Les États-Unis poursuivent des exercices militaires initiés le lundi 21 décembre près de Guantánamo, la base américaine à Cuba. Selon le média américain CNN, l'administration Trump ét…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-face-%C3%A0-la-menace-am%C3%A9ricaine-cuba-est-tr%C3%A8s-isol%C3%A9e-sur-le-plan-militaire",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "A l'approche des fêtes de fin d'année, la journée de mercredi classée rouge dans le sens des départs en Auvergne-Rhône-Alpes et en Île-de-France",
-      "summary": "Des difficultés sont également prévues tout le week-end partout en France.",
-      "link": "https://www.franceinfo.fr/decouverte/vacances/la-journee-de-mercredi-classee-rouge-dans-le-sens-des-departs-en-auvergne-rhone-alpes-et-en-ile-de-france_8340557.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
-      "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
-      "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
-      "summary": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers …",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Dominique Belpomme, cancérologue qui avait alerté sur les dangers du chlordécone aux Antilles, est mort",
-      "summary": "Le cancérologue avait été l’un des premiers à alerter sur le caractère nocif et les conséquences sanitaires de l’insecticide à la Martinique et à la Guadeloupe.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/22/mort-de-dominique-belpomme-cancerologue-qui-avait-alerte-sur-les-dangers-du-chlordecone-aux-antilles_6824541_3244.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "La prolongation des soldes d'hiver est-elle vraiment utile ?",
-      "summary": "Après un autonome difficile pour les commerces, notamment en raison des manifestations successives, le gouvernement a décidé d'allonger la durée des soldes d'hiver, mais avec la concurrence en ligne, les soldes attirent-ils toujours ?",
-      "link": "https://www.franceinfo.fr/economie/commerce/la-prolongation-des-soldes-d-hivers-est-elle-vraiment-utile_8340158.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
-      "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
-      "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
-      "published": "Il y a 19 h"
+      "title": "«Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour parler d’écologie sans se fâcher",
+      "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension …",
+      "link": "https://vert.eco/rapports-de-force/les-fetes-sont-un-exercice-mental-de-patience-les-astuces-des-lecteurs-de-vert-pour-parler-decologie-sans-se-facher/",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Synonyme de cinéma\", \"cinéaste légendaire\"… Les réactions du monde du 7e art après la mort de Clint Eastwood",
+      "summary": "Les hommages pleuvent depuis la mort de Clint Eastwood, icône absolue du cinéma, parti à l'âge de 96 ans mardi soir.",
+      "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/synonyme-de-cinema-cineaste-legendaire-les-reactions-du-monde-du-cinema-apres-mort-de-clint-eastwood_8340974.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Les sangliers prolifèrent et ravagent les cultures, semant la discorde entre agriculteurs et chasseurs",
+      "summary": "Au sortir d’un été trop sec et trop chaud pour leurs exploitations, les agriculteurs font face depuis l’automne aux dégâts des sangliers sur leurs parcelles. Les destructions provoquées par cette espèce proliférante sont à la charge de fédé…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/23/les-sangliers-proliferent-et-ravagent-les-cultures-semant-la-discorde-entre-agriculteurs-et-chasseurs_6824838_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Clint Eastwood: mort à 96 ans d’un monument de l’histoire du cinéma",
+      "summary": "Harry « le charognard » n'est plus. L’acteur et réalisateur américain Clint Eastwood s’est éteint ce mercredi 23 décembre 2026 à l’âge de 96 ans, rapporte le New York Times, citant une porte-parole de la famille.",
+      "link": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-mort-%C3%A0-96-ans-d-un-monument-de-l-histoire-du-cin%C3%A9ma",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Au Pérou, au moins 23 morts dans une nouvelle coulée de boue provoquée par des pluies liées à El Niño",
+      "summary": "La catastrophe s’est déroulée lundi soir à San Gaban, dans le département de Puno, à 1 400 kilomètres au sud-est de Lima, à la suite de pluies torrentielles que les autorités attribuent au phénomène climatique El Niño.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-au-moins-23-morts-dans-une-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824569_3210.html",
+      "published": "Il y a 14 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Ce que l’on sait des trois cas de coronavirus MERS découverts en Chine",
+      "summary": "Ce virus originaire du Moyen-Orient, apparu en 2012, est plus létal mais moins contagieux que le virus responsable du syndrome respiratoire aigu sévère (SRAS).",
+      "link": "https://www.lemonde.fr/sante/article/2026/12/22/ce-que-l-on-sait-des-trois-cas-de-coronavirus-mers-decouverts-en-chine_6824548_1651302.html",
+      "published": "Il y a 17 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le « Liberty Corridor », symbole des ambitions minières contrariées de Washington en Afrique",
+      "summary": "Malgré l’autorisation de Monrovia, le groupe américain Ivanhoe Atlantic n’est pas encore parvenu à raccorder la ligne ferroviaire libérienne à sa mine de fer de Kon Kweni, en Guinée. Une sévère déconvenue pour le groupe minier et un revers …",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/22/le-liberty-corridor-symbole-des-ambitions-minieres-contrariees-de-washington-en-afrique_6824547_3212.html",
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
-      "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
-      "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
+      "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
+      "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
+      "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,9 +186,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
-      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
-      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
+      "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
+      "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
+      "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
       "published": "Il y a 2 j"
     },
     {
@@ -196,9 +196,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Notre poster pour répondre aux climatosceptiques avec science et style",
-      "summary": "Bienvenue dans la période des repas à rallonge et, parfois, des débats houleux. Face à votre tonton pénible qui pense que «les scientifiques exagèrent» sur le dérèglement climatique, Vert a créé un poster avec les contre-arguments parfaits.",
-      "link": "https://vert.eco/chaleurs-actuelles/notre-poster-pour-repondre-aux-climatosceptiques-avec-science-et-style/",
+      "title": "«Il y aura de moins en moins de bonnes années litchis» : à Madagascar, le fruit de Noël à l’épreuve de la sécheresse",
+      "summary": "Les litchis malgaches représentent 35% environ des exportations mondiales. La récolte, lancée en novembre, finit en grande partie en France sur les tables de fête. Mais sur la côte est, les pluies sont capricieuses. Les agriculteur·ices sub…",
+      "link": "https://vert.eco/climat/il-y-aura-de-moins-en-moins-de-bonnes-annees-litchis-a-madagascar-le-fruit-de-noel-a-lepreuve-de-la-secheresse/",
       "published": "Il y a 3 j"
     },
     {
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 4 j"
+      "published": "Il y a 5 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 6 j"
+      "published": "Il y a 7 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 8 j"
+      "published": "Il y a 9 j"
     }
   ]
 }
