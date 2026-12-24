@@ -1,134 +1,54 @@
 {
-  "updated_at": "2026-12-23T19:30:04.915538Z",
+  "updated_at": "2026-12-24T01:15:16.170759Z",
   "items": [
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Guerre en Ukraine : Volodymyr Zelensky s'engage \"à répondre\" si la Russie devait violer la trêve de Noël",
-      "summary": "Les bombardements russes dans la nuit de mardi à mercredi ont fait au moins deux morts à Kiev et huit dans d'autres régions du pays.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-cruaute-insensee-de-l-armee-russe-a-la-veille-de-l-entree-en-vigueur-de-la-treve-de-noel_8341193.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 15 min"
-    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "TCHAD : la protection des enfants reste un défi majeur",
-      "summary": "🇹🇩 Au Tchad, de nombreux enfants victimes de violences peinent à obtenir justice. Le Réseau international des femmes avocates tire la sonnette d’alarme. Après une enquête dans quatre villes, il interpelle les autorités.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-tchad-la-protection-des-enfants-reste-un-d%C3%A9fi-majeur",
-      "published": "Il y a 26 min"
+      "title": "Ukraine : après une journée de frappes russes massives, la trêve de Noël a commencé",
+      "summary": "La Russie et l'Ukraine ont entamé mercredi soir le premier de trois cessez-le-feu de 48 heures prévus pendant les fêtes de fin d'année, après des frappes russes qui ont fait au moins douze morts et privé 330 000 foyers d'électricité à Kiev.…",
+      "link": "https://www.france24.com/fr/europe/20261223-ukraine-russie-debut-treve-noel-frappes-russes-massives-poutine-zelensky",
+      "published": "Il y a 2 h"
     },
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
-      "summary": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
-      "published": "Il y a 31 min"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
-      "summary": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
-      "published": "Il y a 39 min"
-    },
-    {
-      "id": "franceinfo-2",
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Passionné de jazz, chanteur, compositeur… La musique, l'autre passion de Clint Eastwood",
-      "summary": "Acteur mythique et réalisateur oscarisé, Clint Eastwood a marqué l'histoire du cinéma. Mais derrière la légende du 7e art se cachait aussi un mélomane passionné, amoureux de jazz et de blues, qui a composé la musique de plusieurs de ses fil…",
-      "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/passionne-de-jazz-chanteur-compositeur-la-musique-l-autre-passion-de-clint-eastwood_8341253.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 45 min"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
-      "summary": "L’Agence nationale de sécurité sanitaire a mis en consultation son projet d’avis pendant les fêtes de fin d’année, afin de permettre l’utilisation de la flupyradifurone en traitement des semences de betteraves à sucre.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
-      "published": "Il y a 1 h"
+      "title": "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+      "summary": "Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Malawi : les mines artisanales, nouvel espoir de l'économie",
-      "summary": "🇲🇼 Au Malawi, des milliers de personnes délaissent les champs pour tenter leur chance dans les mines artisanales. À court de devises, l’État voit dans cette ruée vers l'or une manne potentielle.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-malawi-les-mines-artisanales-nouvel-espoir-de-l-%C3%A9conomie",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Mieux vaut tard que jamais\", il y a un \"défaut d’anticipation\"… Les réactions politiques au changement des dates de l'élection présidentielle",
-      "summary": "L'Elysée a annoncé mercredi l'avancée du scrutin présidentiel d'une semaine, notamment face au contexte politique délicat posé par un second tour tenu au lendemain des défilés du 1er mai.",
-      "link": "https://www.franceinfo.fr/elections/mieux-vaut-tard-que-jamais-il-y-a-un-defaut-d-anticipation-les-reactions-politiques-au-changement-des-dates-de-l-election-presidentielle_8341727.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Les temps sont durs\" : quand les appels à la solidarité familiale remplacent les listes de cadeaux pour Noël",
-      "summary": "La hausse du coût de la vie chamboule le quotidien, jusque dans la célébration de Noël. Les cadeaux deviennent alors, dans certains foyers, un moyen d'aider ses proches à faire face aux dépenses ordinaires. Mais oser en faire la demande est…",
-      "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-les-temps-sont-durs-quand-les-appels-a-la-solidarite-familiale-remplacent-les-listes-de-cadeaux-pour-noel_8325303.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "Droits de douane : la Chine et les États-Unis prolongent leur trêve commerciale jusqu'au 10 juillet",
+      "summary": "Afin d'\"éviter des interruptions évitables\" à l'économie, les États-Unis et la Chine vont prolonger jusqu'au 10 juillet la trêve sur les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi le secrétaire américain au Trés…",
+      "link": "https://www.france24.com/fr/%C3%A9co-tech/20261223-droits-de-douane-la-chine-et-les-%C3%A9tats-unis-prolongent-leur-tr%C3%AAve-commerciale-jusqu-au-10-juillet",
+      "published": "Il y a 3 h"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "RD Congo : des centaines de personnes exposées à la radioactivité des mines",
-      "summary": "🇨🇩 En RDC, des centaines de riverains de certaines mines seraient exposés à la radioactivité de l’uranium à leur insu. C'est ce que révèle une enquête internationale menée notamment par nos confrères de RFI.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261223-rd-congo-des-centaines-de-personnes-expos%C3%A9es-%C3%A0-la-radioactivit%C3%A9-des-mines",
-      "published": "Il y a 1 h"
+      "title": "Le Kenya déclare la fin de la première épidémie d'Ebola sur son sol",
+      "summary": "Les autorités kényanes ont déclaré mercredi la fin de la première épidémie d'Ebola au Kenya, qui a fait deux morts dans ce pays d'Afrique de l'Est, 42 jours après la sortie de l'hôpital du dernier patient recensé.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261223-le-kenya-d%C3%A9clare-la-fin-de-la-premi%C3%A8re-%C3%A9pid%C3%A9mie-d-ebola-sur-son-sol",
+      "published": "Il y a 3 h"
     },
     {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Aux États-Unis, la météo perturbe les transports la veille des fêtes de Noël",
-      "summary": "Les voyageurs en partance pour les fêtes de fin d'année aux États-Unis se préparaient mercredi à affronter de violentes tempêtes hivernales qui devraient entraîner des retards et des annulations de vols et rendre les routes dangereuses. Dan…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261223-aux-%C3%A9tats-unis-la-m%C3%A9t%C3%A9o-perturbe-les-transports-la-veille-des-f%C3%AAtes-de-no%C3%ABl",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Paraguay, 24 morts et 160 000 personnes touchées par les intempéries liées à El Niño",
-      "summary": "Le président, Pedro Alliana, a décrété, mercredi, le pays en état de « catastrophe climatique », afin de « mobiliser les forces armées pour contribuer aux évacuations et opérations de sauvetage, à l’acheminement de l’aide ».",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/23/paraguay-24-morts-et-160-000-personnes-touchees-par-les-intemperies-liees-a-el-nino_6824904_3244.html",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie",
-      "summary": "La Finlande a annoncé mercredi 23 décembre 2026 avoir abattu un engin volant « sans pilote », qui avait pénétré dans son espace aérien en provenance de Russie. L'incident n'a pas fait de victimes.",
-      "link": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie",
+      "title": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
+      "summary": "L'homme, pris à partie par les habitants du quartier et grièvement blessé, a été hospitalisé.",
+      "link": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 3 h"
     },
     {
@@ -136,9 +56,19 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
-      "summary": "L'élection présidentielle française est avancée d’une semaine. C'est l'Élysée qui l'a annoncé ce 23 décembre 2026. Les deux tours auront lieu les 11 et 25 avril 2027. Objectif : éviter un second tour au lendemain d’un 1er-Mai traditionnelle…",
-      "link": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
+      "title": "Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+      "summary": "Les États-Unis et la Chine vont prolonger jusqu'au 10 juillet 2027 la trêve concernant les droits de douane qu'ils s'appliquent réciproquement, a annoncé mercredi 23 décembre sur le réseau social X le secrétaire américain au Trésor, Scott B…",
+      "link": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+      "summary": "Catherine Pollard a été nommée mercredi par l'Assemblée générale de l'ONU au poste de secrétaire générale par intérim, confirmant ainsi le choix du Conseil de sécurité, qui n'est pas parvenu à désigner de nouveau secrétaire général permanen…",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
       "published": "Il y a 4 h"
     },
     {
@@ -146,20 +76,90 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Clint Eastwood, l’hommage du monde du cinéma à l’un des siens",
-      "summary": "Acteur, réalisateur, producteur : à Hollywood, Clint Eastwood aura porté toutes les casquettes. Il laisse des scènes de films légendaires à jamais gravées sur la pellicule, mais également des souvenirs dans la vie de ceux qui ont eu le priv…",
-      "link": "https://www.rfi.fr/fr/culture/20261223-clint-eastwood-l-hommage-du-monde-du-cin%C3%A9ma-%C3%A0-l-un-des-siens",
-      "published": "Il y a 8 h"
+      "title": "La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
+      "summary": "La diplomate guyanienne Catherine Pollard a été officiellement nommée secrétaire générale de l'ONU par intérim du 1er janvier au 28 février et a prêté serment mercredi 23 décembre 2026. L'Assemblée générale a confirmé le choix fait par le C…",
+      "link": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+      "summary": "Quatre atolls de la collectivité d’outre-mer de l’océan Pacifique sont menacés depuis mardi par le vent, la pluie et un risque de submersion par les vagues.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Mort de Clint Eastwood : retour sur la carrière d'une légende du cinéma",
+      "summary": "Révélé par les westerns de Sergio Leone, Clint Eastwood a marqué le cinéma américain comme acteur et réalisateur. Décoré en France, où il a tourné deux films, il entretenait un lien particulier avec le pays.",
+      "link": "https://www.franceinfo.fr/culture/cinema/clint-eastwood/mort-de-clint-eastwood-retour-sur-la-carriere-d-une-legende-du-cinema_8342009.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+      "summary": "Des précipitations particulièrement intenses touchent le pays d’Afrique de l’Est depuis plusieurs semaines, et avaient déjà causé la mort de sept personnes à Dar es-Salaam.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+      "summary": "Les opérations de recherche, de sauvetage et d’évacuation se prolongent mercredi à San Gaban, dans le sud-est du pays, particulièrement touché par les pluies torrentielles.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le projet d’avis portant dérogation d’usage d’un insecticide « tueur d’abeilles » suscite la controverse",
+      "summary": "L’Agence nationale de sécurité sanitaire a mis en consultation son projet d’avis pendant les fêtes de fin d’année, afin de permettre l’utilisation de la flupyradifurone en traitement des semences de betteraves à sucre.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/23/le-projet-d-avis-portant-derogation-d-usage-d-un-insecticide-tueur-d-abeilles-suscite-la-controverse_6824916_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"Les temps sont durs\" : quand les appels à la solidarité familiale remplacent les listes de cadeaux pour Noël",
+      "summary": "La hausse du coût de la vie chamboule le quotidien, jusque dans la célébration de Noël. Les cadeaux deviennent alors, dans certains foyers, un moyen d'aider ses proches à faire face aux dépenses ordinaires. Mais oser en faire la demande est…",
+      "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-les-temps-sont-durs-quand-les-appels-a-la-solidarite-familiale-remplacent-les-listes-de-cadeaux-pour-noel_8325303.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 7 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "EN DIRECT - Ukraine: frappes russes meurtrières sur Kiev à la veille de la trêve de Noël, le siège du CICR en flammes",
-      "summary": "La Russie a bombardé intensément l'Ukraine dans la nuit de mardi à mercredi 23 décembre, faisant au moins 14 morts, dont neuf à Zaporijjia et deux à Kiev. Plus tard dans la journée, à quelques heures de l'entrée en vigueur de la trêve de No…",
-      "link": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+      "title": "France: les deux tours de l'élection présidentielle avancés aux 11 et 25 avril 2027",
+      "summary": "L'élection présidentielle française est avancée d’une semaine. C'est l'Élysée qui l'a annoncé ce 23 décembre 2026. Les deux tours auront lieu les 11 et 25 avril 2027. Objectif : éviter un second tour au lendemain d’un 1er-Mai traditionnelle…",
+      "link": "https://www.rfi.fr/fr/france/20261223-france-l-%C3%A9lection-pr%C3%A9sidentielle-avanc%C3%A9e-aux-11-et-25-avril",
       "published": "Il y a 10 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Ukraine: à Kiev, des bombardements meurtriers avant l'entrée en vigueur de la trêve",
+      "summary": "La Russie a bombardé intensément l'Ukraine ce mercredi 23 décembre 2026, faisant au moins 14 morts, provoquant notamment un incendie au siège du Comité international de la Croix-Rouge et entraînant des coupures d'électricité pour des centai…",
+      "link": "https://www.rfi.fr/fr/europe/20261223-en-direct-bombardements-massifs-en-ukraine-plus-de-330000-foyers-sans-%C3%A9lectricit%C3%A9-apr%C3%A8s-les-frappes-sur-kiev",
+      "published": "Il y a 15 h"
     },
     {
       "id": "vert-0",
@@ -169,7 +169,7 @@
       "title": "«Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour parler d’écologie sans se fâcher",
       "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension …",
       "link": "https://vert.eco/rapports-de-force/les-fetes-sont-un-exercice-mental-de-patience-les-astuces-des-lecteurs-de-vert-pour-parler-decologie-sans-se-facher/",
-      "published": "Il y a 13 h"
+      "published": "Il y a 19 h"
     },
     {
       "id": "vert-1",
