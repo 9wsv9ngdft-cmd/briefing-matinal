@@ -1,64 +1,44 @@
 {
-  "updated_at": "2026-12-25T11:59:34.412226Z",
+  "updated_at": "2026-12-25T19:14:36.099981Z",
   "items": [
     {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Harry Potter\", ou comment traduire des mots imaginaires",
-      "summary": "\"Hogwarts\", \"Muggle\" ou encore \"Severus Snape\" : comment traduire ces noms essentiels de \"Harry Potter\" ? À l’occasion de la nouvelle série sur le monde des sorciers, testons vos connaissances sur les mots de la version anglaise et leur tra…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-harry-potter-ou-comment-traduire-des-mots-imaginaires-film-cin%C3%A9ma-litt%C3%A9rature-s%C3%A9rie-hbo-pass-culture-prime",
-      "published": "Il y a 17 min"
+      "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
+      "summary": "Stéphanie Rist rappelle que le laboratoire \"a refusé\" dans un premier temps de demander un accès précoce, préférant la procédure classique.",
+      "link": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Bangladesh: l'ex-Première ministre Sheikh Hasina rentrera par la frontière terrestre lundi 28 décembre, dit son parti",
+      "summary": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, renversée lors d'un soulèvement en 2024 puis condamnée à mort par contumace, va rentrer de son exil en Inde. Cette fois, la date, plusieurs fois reportée, est fixée au lundi 28 déce…",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261225-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-rentrera-par-la-fronti%C3%A8re-terrestre-lundi-28-d%C3%A9cembre-dit-son-parti",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats?",
+      "summary": "C'est le dernier Noël avant l'élection présidentielle, prévue au printemps 2027 en France. À cette occasion, les candidats comptent bien s'immiscer dans les dîners et festivités de fin d'année. Soucieux de faire de ces moments un enjeu de l…",
+      "link": "https://www.rfi.fr/fr/france/20261225-pr%C3%A9sidentielle-en-france-les-vid%C3%A9os-de-no%C3%ABl-un-passage-oblig%C3%A9-pour-les-candidats",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Lors de sa bénédiction de Noël, le pape Léon XIV prie pour la fin des \"ténèbres\" à Gaza, au Soudan et en Ukraine",
-      "summary": "Sur la place Saint-Pierre à Rome, le pape a eu une pensée pour les victimes de plusieurs conflits dans le monde.",
-      "link": "https://www.franceinfo.fr/monde/vatican/pape-leon-xiv/lors-de-sa-benediction-de-noel-le-pape-leon-xiv-prie-pour-la-fin-des-tenebres-a-gaza-au-soudan-et-en-ukraine_8344247.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 23 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Philippines : quatre mois et neuf messes d'affilée pour le Noël le plus long du monde",
-      "summary": "Un Noël spectaculaire est en train de se dérouler aux Philippines : le plus long du monde ! Il a commencé il y a quatre mois avec des guirlandes lumineuses et des chants de Noël… et il commence maintenant à s’intensifier juste avant le 25 d…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-philippines-quatre-mois-et-neuf-messes-d-affil%C3%A9e-pour-le-no%C3%ABl-le-plus-long-du-monde",
-      "published": "Il y a 32 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Le Père Noël à Goma pour faire oublier la guerre aux enfants... et aux adultes",
-      "summary": "Malgré la guerre, les habitants de Goma célèbrent Noël. Dans cette ville à l’Est de la RD Congo, contrôlée par les rebelles du M23 depuis janvier 2025, le Père Noël a pu redonner le sourire aux enfants. Récit de Carolyn Lamboley.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-le-p%C3%A8re-no%C3%ABl-%C3%A0-goma-pour-faire-oublier-la-guerre-aux-enfants-et-aux-adultes",
-      "published": "Il y a 35 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ?",
-      "summary": "Le commandement général des Forces armées soudanaises a accusé jeudi l’Éthiopie d’avoir servi de point de départ à deux attaques de drones contre des zones frontalières de l’Est du Soudan, dans un communiqué. Les frappes, survenues les 22 e…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-l-%C3%A9thiopie-joue-t-elle-un-r%C3%B4le-dans-la-guerre-au-soudan",
-      "published": "Il y a 50 min"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
-      "summary": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]",
+      "title": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
+      "summary": "La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle violation de l'espac…",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -66,19 +46,69 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
-      "summary": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverneur de la province de …",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
+      "summary": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks, six mois après leur dé…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
       "published": "Il y a 2 h"
     },
     {
-      "id": "franceinfo-2",
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
+      "summary": "Donald Trump s'est exprimé, le 24 décembre, sur une éventuelle opération militaire contre Cuba. Le président américain assure qu'il prendra une décision « au cours des prochaines semaines ». Il l'a fait savoir à la veille de Noël, lors d'un…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
+      "summary": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces ar…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
+      "summary": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
+      "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
+      "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
-      "summary": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
-      "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+      "summary": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
+      "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 4 h"
     },
     {
@@ -86,90 +116,60 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
-      "summary": "Le président américain a affirmé jeudi 24 décembre qu'il déciderait « au cours des prochaines semaines » d'une éventuelle intervention militaire contre Cuba, alors que Washington accentue sa pression sur l'île communiste. De son côté, La Ha…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+      "title": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
+      "summary": "En Israël, les opposants au nouveau gouvernement se préparent à manifester de nouveau, samedi 26 décembre. Ces dernières semaines, les rassemblements de ces partisans de la droite ont été émaillés de violences, contre la minorité arabe pale…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
       "published": "Il y a 4 h"
     },
     {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans",
-      "summary": "Ce vendredi 25 décembre, Poudlard rouvre ses portes pour une nouvelle génération de spectateurs. Mais entre ferveur planétaire et rejet des prises de position de J.K. Rowling sur le genre, le lancement de la série confronte les fans à un di…",
-      "link": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
-      "published": "Il y a 5 h"
+      "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
+      "summary": "🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
-      "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
-      "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "EN DIRECT - Guerre en Ukraine: Moscou accuse Kiev d'avoir violé la trêve de Noël plus de 3 000 fois",
-      "summary": "Alors que la trêve temporaire de Noël entre la Russie et l'Ukraine a ramené un semblant de calme sur le front et dans le ciel, Moscou accuse Kiev d'avoir violé plus de 3 000 fois le cessez-le-feu, en vigueur depuis mercredi soir et qui doit…",
-      "link": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-3",
+      "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques",
-      "summary": "Du changement régulier des mots de passe sécurisés à la double authentification, franceinfo revient sur les bonnes pratiques à adopter pour éviter d'exposer son nouvel appareil à un piratage.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
-      "summary": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés.",
-      "link": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
-      "published": "Il y a 6 h"
+      "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
+      "summary": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
+      "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels, sans faire de victime ni de blessé",
-      "summary": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur compte tenu de conditions météorologi…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "RDC: à Kinshasa, des inondations meurtrières font plus d'une centaine de morts",
-      "summary": "En République démocratique du Congo, au moins 115 personnes sont mortes et 12 sont portées disparues, après plusieurs jours de pluies diluviennes. La nuit du mercredi 23 au jeudi 24 décembre a été la plus meurtrière, avec 81 morts, selon un…",
-      "link": "https://www.rfi.fr/fr/afrique/20261224-rdc-%C3%A0-kinshasa-des-inondations-meurtri%C3%A8res-font-plus-d-une-centaine-de-morts",
-      "published": "Il y a 14 h"
+      "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+      "summary": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
+      "link": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
-      "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans …",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
-      "published": "Il y a 18 h"
+      "title": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
+      "summary": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
+      "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
+      "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-1",
@@ -229,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 10 j"
+      "published": "Il y a 11 j"
     },
     {
       "id": "bonpote-3",
