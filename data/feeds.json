@@ -1,104 +1,144 @@
 {
-  "updated_at": "2026-12-25T01:10:36.773639Z",
+  "updated_at": "2026-12-25T11:19:03.391305Z",
   "items": [
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels sans faire de victime, ni de blessé",
-      "summary": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur face à des conditions météorologiques…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
-      "published": "Il y a 26 min"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Un juge américain suspend le plan d'expulsion de réfugiés somaliens de l'administration Trump",
-      "summary": "Coup d’arrêt, au moins temporaire, à la politique migratoire de Donald Trump. Un juge fédéral américain a suspendu mercredi 23 décembre la décision de l’administration visant à expulser plus de 4 400 réfugiés somaliens. Arrivés depuis 2021,…",
-      "link": "https://www.rfi.fr/fr/afrique/20261224-un-juge-am%C3%A9ricain-suspend-le-plan-d-expulsion-de-r%C3%A9fugi%C3%A9s-somaliens-de-l-administration-trump",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
-      "summary": "Les autorités ont annoncé ce jeudi 24 décembre 2026 l'ouverture d'une enquête suite à une cyberattaque visant la messagerie des agents administratifs du ministère français de l'Intérieur, avec au moins une vingtaine de comptes touchés sur u…",
-      "link": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Syrie: l'explosion d'une voiture fait trois morts et sept blessés à Damas",
-      "summary": "Une explosion meurtrière est survenue à Damas ce jeudi 24 décembre, à la veille de Noël. Au moins trois personnes ont été tuées et sept autre blessées, selon le ministère de la Santé, après la détonation d’un engin dans un taxi près d’un ba…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261224-syrie-l-explosion-d-une-voiture-fait-trois-morts-et-sept-bless%C3%A9s-%C3%A0-damas",
-      "published": "Il y a 3 h"
+      "title": "Pour ses 100 ans, une résidente d'un Ehpad à Toulouse reçoit plus de 500 cartes de vœux",
+      "summary": "Claude Girard a pu souffler ses bougies jeudi entourée de ses filles, petits-enfants, arrière-petits-enfants et de deux caisses pleines de courrier contenant 536 cartes.",
+      "link": "https://www.franceinfo.fr/societe/pour-ses-100-ans-une-residente-d-un-ehpad-a-toulouse-recoit-plus-de-500-cartes-de-v-ux_8344166.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 15 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Sénégal: l'Ofnac ouvre une enquête anti-corruption après des propos d'Ousmane Sonko",
-      "summary": "Au Sénégal, les déclarations d'Ousmane Sonko sont dans le viseur de l'Office nationale de lutte contre la corruption. Ce mardi lors d'une conférence de presse, le Président de l'Assemblée nationale a révélé avoir subi une tentative de corru…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261224-s%C3%A9n%C3%A9gal-l-ofnac-ouvre-une-enqu%C3%AAte-anti-corruption-apr%C3%A8s-des-propos-d-ousmane-sonko",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le paiement en ligne des contraventions est suspendu \"à titre conservatoire\" après une suspicion de cyberattaque, annonce le ministère de l'Intérieur",
-      "summary": "Le paiement en ligne des contraventions est suspendu après une suspicion de fuite de données visant l’ANTAI. Jusqu’à 2,7 millions de références d’amendes pourraient être concernées.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+      "summary": "Les progrès de la recherche contre le cancer ouvrent-ils une nouvelle ère thérapeutique ? Peut-on raisonnablement envisager, à moyen terme, de guérir davantage de cancers, y compris les plus redoutables comme celui du pancréas ? En France, …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+      "published": "Il y a 45 min"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-      "summary": "Donald Trump a affirmé jeudi qu'il déciderait \"au cours des prochaines semaines\" d'une éventuelle intervention militaire des États-Unis contre Cuba, au moment où Washington intensifie sa pression sur l'île communiste.",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
-      "published": "Il y a 5 h"
+      "title": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+      "summary": "Atteinte d’un cancer du pancréas, Valérie Paecht lançait un appel lundi dans le 20h pour avoir accès à un traitement révolutionnaire, et vivre quelques mois supplémentaires. Elle a été entendue. Emmanuel Macron annonce ce soir qu’un accord …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+      "published": "Il y a 46 min"
     },
     {
-      "id": "franceinfo-3",
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
-      "summary": "Un homme s'en est pris aux deux bébés de son ancienne compagne après de longs mois d’absence, selon une source proche de l'enquête à franceinfo. Il a été interpellé sur place après avoir été roué de coups.",
-      "link": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "\"Il n'y a pas de repos pour un soldat\" : à Kherson, les militaires ukrainiens chassent les drones malgré la trêve de Noël",
+      "summary": "Alors qu'un cessez-le-feu a été conclu pour Noël entre la Russie et l'Ukraine, les soldats ukrainiens restent toujours à l'affût des attaques russes. franceinfo a suivi une patrouille de l’armée ukrainienne à Kherson.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/reportage-il-n-y-a-pas-de-repos-pour-un-soldat-a-kherson-les-militaires-ukrainiens-chassent-les-drones-malgre-la-treve-de-noel_8344022.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 49 min"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Le cessez-le-feu de Noël entre la Russie et l'Ukraine globalement respecté, malgré des violations",
-      "summary": "La trêve temporaire entre la Russie et l'Ukraine, mise en place à l'occasion de Noël, semble tenir jeudi, selon les propos du président russe Vladimir Poutine qui affirme qu'\"elle est respectée par les deux parties\" malgré quelques \"violati…",
-      "link": "https://www.france24.com/fr/europe/20261224-cessez-feu-noel-entre-russie-ukraine-globalement-respecte-violations-attaque-drones-missiles-europe-guerre-treve",
-      "published": "Il y a 5 h"
+      "title": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+      "summary": "Emmanuel Macron a demandé jeudi au président iranien Massoud Pezeshkian de faire \"cesser\" les \"actions hostiles\" contre la France, Paris ayant accusé notamment l'Iran d'être à l'origine de cyberattaques d'ampleur en octobre contre des réfri…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Des célébrations de Noël plus festives à Bethléem",
-      "summary": "La ville de Bethléem a donné jeudi le coup d'envoi des célébrations de Noël dans l'espoir de jours meilleurs après plusieurs années marquées par la guerre. \"Il y a des pèlerins étrangers, en petit nombre, mais l'essentiel des touristes sont…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-des-c%C3%A9l%C3%A9brations-de-no%C3%ABl-plus-festives-%C3%A0-bethl%C3%A9em",
+      "title": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
+      "summary": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261225-premier-league-%C3%A9trange-no%C3%ABl-manchester-united-entre-crise-et-festivit%C3%A9s-haaland-arsenal-ekitike",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+      "summary": "Des pluies diluviennes ont frappé la mégalopole d’environ 17 millions d’habitants au cours de la nuit de lundi à mardi, faisant 34 morts, puis pendant la nuit de mercredi à jeudi, faisant 81 morts, a déclaré le gouverneur de la province de …",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Cancer du pancréas : l'accès au Rasonque \"est le plus beau cadeau de Noël que j'aie pu recevoir\", déclare Valérie Paecht",
+      "summary": "Valérie Paecht, invitée de franceinfo vendredi, a lancé début décembre une pétition pour dénoncer les lenteurs administratives sur l'accès au traitement.",
+      "link": "https://www.franceinfo.fr/sante/cancer/l-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-est-le-plus-beau-cadeau-de-noel-que-j-aie-pu-recevoir-salue-valerie-paecht_8344028.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Donald Trump se donne quelques semaines pour décider d'une éventuelle intervention militaire contre Cuba",
+      "summary": "Le président américain a affirmé jeudi 24 décembre qu'il déciderait « au cours des prochaines semaines » d'une éventuelle intervention militaire contre Cuba, alors que Washington accentue sa pression sur l'île communiste. De son côté, La Ha…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-donald-trump-se-donne-quelques-semaines-pour-d%C3%A9cider-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "«Harry Potter»: regarder la série ou boycotter, le casse-tête des fans",
+      "summary": "Ce vendredi 25 décembre, Poudlard rouvre ses portes pour une nouvelle génération de spectateurs. Mais entre ferveur planétaire et rejet des prises de position de J.K. Rowling sur le genre, le lancement de la série confronte les fans à un di…",
+      "link": "https://www.rfi.fr/fr/culture/20261225-harry-potter-regarder-la-s%C3%A9rie-ou-boycotter-le-casse-t%C3%AAte-des-fans",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "vert-0",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
+      "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
+      "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "EN DIRECT - Guerre en Ukraine: Moscou accuse Kiev d'avoir violé la trêve de Noël plus de 3 000 fois",
+      "summary": "Alors que la trêve temporaire de Noël entre la Russie et l'Ukraine a ramené un semblant de calme sur le front et dans le ciel, Moscou accuse Kiev d'avoir violé plus de 3 000 fois le cessez-le-feu, en vigueur depuis mercredi soir et qui doit…",
+      "link": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Vous recevez ou offrez des objets connectés à Noël ? Voici sept conseils pour limiter les risques de cyberattaques",
+      "summary": "Du changement régulier des mots de passe sécurisés à la double authentification, franceinfo revient sur les bonnes pratiques à adopter pour éviter d'exposer son nouvel appareil à un piratage.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/vous-recevez-ou-offrez-des-objets-connectes-a-noel-voici-sept-conseils-pour-limiter-les-risques-de-cyberattaques_8340368.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "De Rome à Bethléem, les appels à la paix au cœur des prières de Noël",
+      "summary": "À Rome comme à Bethléem, les célébrations du réveillon de Noël ont été l'occasion d'appels à la paix et à l'espérance dans un monde meurtri par les conflits. Le pape Léon XIV, qui célèbre le deuxième Noël de son pontificat, doit prononcer c…",
+      "link": "https://www.rfi.fr/fr/monde/20261225-de-rome-%C3%A0-bethl%C3%A9em-les-appels-%C3%A0-la-paix-au-c%C5%93ur-des-pri%C3%A8res-de-no%C3%ABl",
       "published": "Il y a 5 h"
     },
     {
@@ -106,79 +146,39 @@
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
-      "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans …",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Emmanuel Macron annonce que le Rasonque, nouveau traitement contre le cancer du pancréas, pourrait être disponible \"dès janvier\"",
-      "summary": "Ce médicament est très attendu par les patients atteints d'un cancer du pancréas métastatique, car il a montré des résultats inédits en doublant la durée médiane de survie des malades.",
-      "link": "https://www.franceinfo.fr/sante/cancer/emmanuel-macron-annonce-que-le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-pourrait-etre-disponible-des-janvier-apres-l-engagement-du-laboratoire-pour-un-acces-accelere_8343161.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
+      "title": "A Kinshasa, au moins 115 morts dans des inondations provoquées par de fortes pluies",
+      "summary": "Les précipitations, combinées à un système de drainage urbain défaillant, ont fait déborder la rivière Ndjili et son affluent, qui traversent la capitale congolaise. Au moins 5 600 foyers ont été touchés.",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/25/a-kinshasa-au-moins-115-morts-dans-des-inondations-provoquees-par-de-fortes-pluies_6825235_3212.html",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Sainte-Soline : la préfecture autorise le remplissage de la mégabassine contre des mesures de « compensation »",
-      "summary": "Les autorités de l’Etat prévoient notamment la création de prairies, pour pallier la dérogation de protection d’un oiseau menacé. Les opposants à la retenue, qui avaient à nouveau manifesté en novembre, dénoncent un « passage en force ».",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/24/sainte-soline-la-prefecture-autorise-le-remplissage-de-la-megabassine-contre-des-mesures-de-compensation_6825109_3244.html",
-      "published": "Il y a 9 h"
+      "title": "En Polynésie, la dépression tropicale Zita a engendré des dégâts matériels, sans faire de victime ni de blessé",
+      "summary": "Les alertes cycloniques ont été levées, jeudi, pour les quatre atolls – Mataiva, Tikehau, Rangiroa et Makatea – placés en vigilance rouge. Des restrictions de sortie ou de circulation restent en vigueur compte tenu de conditions météorologi…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/25/en-polynesie-la-depression-tropicale-zita-a-engendre-des-degats-materiels-sans-faire-de-victime-ni-de-blesse_6825130_3244.html",
+      "published": "Il y a 10 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Aux Etats-Unis, les fêtes de Noël perturbées par de fortes pluies, de la neige et du blizzard",
-      "summary": "Le pays était coupé en deux, jeudi, avec de fortes chutes de neige dans le Nord-Ouest et le Midwest, tandis que l’Est recevait des pluies intenses. Dans la matinée, plus de 226 000 foyers et entreprises étaient privés d’électricité.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/24/aux-etats-unis-les-fetes-de-noel-perturbees-par-de-fortes-pluies-de-la-neige-et-du-blizzard_6825103_3210.html",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»",
-      "summary": "Le président ukrainien a fait état jeudi 24 décembre d'une situation « calme » dans l'ensemble en Ukraine à l'occasion du cessez-le-feu de Noël entre Moscou et Kiev, entrée en vigueur mercredi soir. Mais Volodymyr Zelensky évoque certaines …",
-      "link": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Je préfère être avec ma famille choisie\" : pourquoi certains se retrouvent entre amis pour fêter Noël",
-      "summary": "Pour éviter les \"embrouilles\" ou parce qu'ils habitent loin de leur famille, six Français racontent à quoi va ressembler leurs 24 et 25 décembre entre amis. \"Une tradition\" pour une partie d'entre eux, \"une première\" pour d'autres.",
-      "link": "https://www.franceinfo.fr/decouverte/noel/temoignages-je-prefere-etre-avec-ma-famille-choisie-pourquoi-certains-se-retrouvent-entre-amis-pour-feter-noel_8325387.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 14 h"
-    },
-    {
-      "id": "vert-0",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-      "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à …",
-      "link": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
-      "published": "Il y a 19 h"
+      "title": "JO 2030 : « Le premier poste d’émissions de CO₂ des grands événements sportifs n’est plus la construction des édifices ou les transports, mais le marketing »",
+      "summary": "S’ils souhaitent réellement « verdir » ces grand-messes sportives, le gouvernement et les organisateurs doivent être beaucoup plus regardants sur les émissions liées à la publicité, estime l’ingénieur et essayiste Laurent Castaignède, dans …",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/24/jo-2030-le-premier-poste-d-emissions-de-co-des-grands-evenements-sportifs-n-est-plus-la-construction-des-edifices-ou-les-transports-mais-le-marketing_6825116_3232.html",
+      "published": "Il y a 18 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour parler d’écologie sans se fâcher",
-      "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension …",
-      "link": "https://vert.eco/rapports-de-force/les-fetes-sont-un-exercice-mental-de-patience-les-astuces-des-lecteurs-de-vert-pour-parler-decologie-sans-se-facher/",
+      "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
+      "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à …",
+      "link": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,9 +186,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
-      "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
-      "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
+      "title": "«Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour parler d’écologie sans se fâcher",
+      "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension …",
+      "link": "https://vert.eco/rapports-de-force/les-fetes-sont-un-exercice-mental-de-patience-les-astuces-des-lecteurs-de-vert-pour-parler-decologie-sans-se-facher/",
       "published": "Il y a 2 j"
     },
     {
@@ -196,9 +196,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Ils seront vraiment dehors tout l’hiver ?» : à Lyon, la première crèche municipale en plein air intégral",
-      "summary": "Ouverte cet été, la crèche Jeanne-Barret sort de l’ordinaire : les enfants y jouent, mangent et dorment… dehors. Et ce toute l’année. Un modèle qui s’inspire des expériences scandinaves. Vert s'est rendu sur place.",
-      "link": "https://vert.eco/sante-environnement/ils-seront-vraiment-dehors-tout-lhiver-a-lyon-la-premiere-creche-municipale-en-plein-air-integral/",
+      "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
+      "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
+      "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
       "published": "Il y a 3 j"
     },
     {
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 6 j"
+      "published": "Il y a 7 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 8 j"
+      "published": "Il y a 9 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 10 j"
+      "published": "Il y a 11 j"
     }
   ]
 }
