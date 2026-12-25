@@ -1324,3 +1324,98 @@ html, body {
     align-self: center;
   }
 }
+
+/* --- NOTIFICATION « FRANCEINFO EN DIRECT » --- */
+.notif-card {
+  margin-top: 0.9rem;
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.notif-card h3 {
+  margin: 0 0 0.8rem;
+  font-size: 1.1rem;
+}
+
+.notif-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: etape;
+}
+
+.notif-steps li {
+  counter-increment: etape;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.7rem 0.3rem;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.notif-steps li::before {
+  content: counter(etape);
+  width: 1.6rem;
+  height: 1.6rem;
+  line-height: 1.6rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--surface-strong);
+  font-weight: 800;
+}
+
+.notif-steps svg,
+.notif-steps img {
+  height: 34px;
+  border-radius: 8px;
+}
+
+.notif-steps strong {
+  color: var(--text-main);
+  font-size: 0.92rem;
+  line-height: 1.2;
+}
+
+.notif-steps small,
+.notif-msg {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.notif-main {
+  width: 100%;
+  max-width: 26rem;
+  padding: 0.9rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: #ffd21f;
+  color: #1b1b1b;
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.notif-msg { margin: 0.6rem 0 0; }
+.notif-ok { margin: 0; font-weight: 700; }
+
+.notif-link {
+  margin-top: 0.4rem;
+  padding: 0.6rem 1rem;
+  border: 0;
+  background: none;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}

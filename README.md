@@ -95,3 +95,10 @@ Le bandeau d'alerte affiche la vraie vigilance Météo-France (jaune, orange ou 
 ## Pollens
 
 La pastille Pollens affiche le pollen le plus présent aujourd'hui (bouleau, aulne, graminées, armoise, ambroisie, olivier). Les données viennent d'Open-Meteo (modèle européen CAMS), sans clé. En hiver, elle indique le plus souvent « Aucun ».
+
+## Notification « franceinfo en direct »
+
+Le bouton jaune de l'écran de la maison (Waveshare 7 pouces) envoie une notification à tous les téléphones abonnés. La toucher ouvre le direct. Aucune autre appli à installer.
+
+- **iPhone** (iOS 16.4 ou plus) : dans Safari, **Partager → Sur l'écran d'accueil**, puis ouvrir l'icône et toucher **Activer**. La page montre ces 3 gestes.
+- Code : `js/notif.js` (carte en haut de la page) et `sw.js`. L'envoi passe par le Worker du dépôt `wouaf-balades` (routes `/brief/abo` et `/brief/direct`), qui ne garde que l'abonnement, sans nom.
