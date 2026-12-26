@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-25T19:14:36.099981Z",
+  "updated_at": "2026-12-26T00:59:59.981982Z",
   "items": [
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
+      "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+      "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+      "summary": "C'est un symbole fort pour la Libye. L'aéroport international a rouvert, jeudi 24 décembre à Tripoli, après plus de dix ans de fermeture en raison du conflit. C'est ce qu'a annoncé le Premier ministre du gouvernement d'unité nationale, Abde…",
+      "link": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+      "summary": "Est-ce la fin d'un bras de fer entre Meta, la maison mère de Facebook, WhatsApp et Instagram, et les Pays-Bas ? Jeudi 24 décembre, un tribunal d'Amsterdam a interdit à la vente les lunettes connectées, développées par l'entreprise, estimant…",
+      "link": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+      "summary": "Ce 25 décembre 2026, François Hollande a partagé, sur le réseau social X, une vidéo réalisée grâce à l'intelligence artificielle directement inspirée du film Retour vers le futur. Dans ce clip publié dans la nuit du 24 au 25 décembre par un…",
+      "link": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+      "summary": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l'écart. Il offre sa revan…",
+      "link": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+      "summary": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, selon un nouveau bilan officiel. Les équipes de secours, dont l'armée, sont mobilisées pour retrouver les victimes, al…",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
+      "summary": "🇲🇬 À Madagascar, attaques et vols à main armée se multiplient pendant les fêtes de fin d'année. Les malfaiteurs cherchent à réunir de l’argent pour les célébrer. Face à ce banditisme saisonnier, la police mène depuis deux mois une opération…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
+      "published": "Il y a 6 h"
+    },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
@@ -9,27 +79,7 @@
       "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
       "summary": "Stéphanie Rist rappelle que le laboratoire \"a refusé\" dans un premier temps de demander un accès précoce, préférant la procédure classique.",
       "link": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Bangladesh: l'ex-Première ministre Sheikh Hasina rentrera par la frontière terrestre lundi 28 décembre, dit son parti",
-      "summary": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, renversée lors d'un soulèvement en 2024 puis condamnée à mort par contumace, va rentrer de son exil en Inde. Cette fois, la date, plusieurs fois reportée, est fixée au lundi 28 déce…",
-      "link": "https://www.rfi.fr/fr/asie-pacifique/20261225-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-rentrera-par-la-fronti%C3%A8re-terrestre-lundi-28-d%C3%A9cembre-dit-son-parti",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Présidentielle en France: les vidéos de Noël, un passage obligé pour les candidats?",
-      "summary": "C'est le dernier Noël avant l'élection présidentielle, prévue au printemps 2027 en France. À cette occasion, les candidats comptent bien s'immiscer dans les dîners et festivités de fin d'année. Soucieux de faire de ces moments un enjeu de l…",
-      "link": "https://www.rfi.fr/fr/france/20261225-pr%C3%A9sidentielle-en-france-les-vid%C3%A9os-de-no%C3%ABl-un-passage-oblig%C3%A9-pour-les-candidats",
-      "published": "Il y a 1 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "franceinfo-0",
@@ -39,127 +89,67 @@
       "title": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
       "summary": "La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle violation de l'espac…",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
-      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
-      "summary": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks, six mois après leur dé…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
-      "summary": "Donald Trump s'est exprimé, le 24 décembre, sur une éventuelle opération militaire contre Cuba. Le président américain assure qu'il prendra une décision « au cours des prochaines semaines ». Il l'a fait savoir à la veille de Noël, lors d'un…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
-      "summary": "L'Éthiopie joue-t-elle un rôle dans la guerre au Soudan ? La tension monte entre Khartoum et Addis Abeba, à tel point que des affrontements ont éclaté à la frontière. D’après une source médicale, trois personnes ont été tuées. Les Forces ar…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Deux frères sauvent des skieurs emportés par une avalanche en Savoie",
-      "summary": "En Savoie, deux frères de 17 et 21 ans ont sauvé la vie de deux skieurs ensevelis par une avalanche hier. Retour sur les images impressionnantes de ce sauvetage en temps réel.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-deux-fr%C3%A8res-sauvent-des-skieurs-emport%C3%A9s-par-une-avalanche-en-savoie",
-      "published": "Il y a 3 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
-      "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
-      "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-      "summary": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
-      "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
-      "summary": "En Israël, les opposants au nouveau gouvernement se préparent à manifester de nouveau, samedi 26 décembre. Ces dernières semaines, les rassemblements de ces partisans de la droite ont été émaillés de violences, contre la minorité arabe pale…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
-      "published": "Il y a 4 h"
+      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+      "published": "Il y a 7 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "RD Congo : un Père Noël redonne le sourire aux enfants de Goma malgré la guerre",
-      "summary": "🇨🇩 À Goma, dans l’Est de la RDC, les habitants célèbrent Noël malgré la guerre. Le Père Noël redonne le sourire aux enfants dans cette ville contrôlée par les rebelles du M23 depuis janvier 2025.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-rd-congo-un-p%C3%A8re-no%C3%ABl-redonne-le-sourire-aux-enfants-de-goma-malgr%C3%A9-la-guerre",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
-      "summary": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
-      "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
+      "summary": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks, six mois après leur dé…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
+      "published": "Il y a 7 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
-      "summary": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
-      "link": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
-      "published": "Il y a 5 h"
+      "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
+      "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
+      "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+      "summary": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
+      "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
+      "summary": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
+      "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 10 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Agnès Maatoug, la juriste du parquet de Tulle qui fait progresser le traitement des maltraitances animales",
-      "summary": "Cette attachée de justice en Corrèze a été récompensée, le 10 décembre, du prix de droit Louis-Schweitzer, remis par la Fondation Droit animal, éthique et sciences, pour avoir œuvré à améliorer la protection des animaux par la justice.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/25/agnes-maatoug-la-juriste-du-parquet-de-tulle-qui-fait-progresser-le-traitement-des-maltraitances-animales_6825265_3244.html",
-      "published": "Il y a 6 h"
+      "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
+      "summary": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
+      "link": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
+      "published": "Il y a 11 h"
     },
     {
       "id": "vert-0",
@@ -169,7 +159,17 @@
       "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
       "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
       "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
-      "published": "Il y a 12 h"
+      "published": "Il y a 18 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "EN DIRECT - Fin de la trêve de Noël entre Moscou et Kiev, des explosions dans la capitale ukrainienne",
+      "summary": "Le cessez-le-feu de 48 heures entre l'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (UT), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus d'un…",
+      "link": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+      "published": "Il y a 18 h"
     },
     {
       "id": "vert-1",
