@@ -1,184 +1,184 @@
 {
-  "updated_at": "2026-12-26T00:59:59.981982Z",
+  "updated_at": "2026-12-26T10:48:38.059911Z",
   "items": [
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Equateur, au moins huit morts après des inondations et des glissements de terrain liés à El Niño",
-      "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
-      "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
-      "summary": "C'est un symbole fort pour la Libye. L'aéroport international a rouvert, jeudi 24 décembre à Tripoli, après plus de dix ans de fermeture en raison du conflit. C'est ce qu'a annoncé le Premier ministre du gouvernement d'unité nationale, Abde…",
-      "link": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
-      "summary": "Est-ce la fin d'un bras de fer entre Meta, la maison mère de Facebook, WhatsApp et Instagram, et les Pays-Bas ? Jeudi 24 décembre, un tribunal d'Amsterdam a interdit à la vente les lunettes connectées, développées par l'entreprise, estimant…",
-      "link": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
-      "summary": "Ce 25 décembre 2026, François Hollande a partagé, sur le réseau social X, une vidéo réalisée grâce à l'intelligence artificielle directement inspirée du film Retour vers le futur. Dans ce clip publié dans la nuit du 24 au 25 décembre par un…",
-      "link": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
-      "published": "Il y a 3 h"
-    },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
-      "summary": "Les San Antonio Spurs ont remporté leur match contre les Knicks lors du célèbre Christmas Day de la NBA, vendredi. Malgré une belle égalisation des New-Yorkais à trois minutes de la fin, Victor Wembanyama a scellé l'écart. Il offre sa revan…",
-      "link": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
-      "summary": "Au moins 73 personnes sont mortes dans la coulée de boue qui a touché lundi une localité située dans les Andes, au Pérou, selon un nouveau bilan officiel. Les équipes de secours, dont l'armée, sont mobilisées pour retrouver les victimes, al…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Madagascar : une task force mise en place pour fêter Noël en sécurité",
-      "summary": "🇲🇬 À Madagascar, attaques et vols à main armée se multiplient pendant les fêtes de fin d'année. Les malfaiteurs cherchent à réunir de l’argent pour les célébrer. Face à ce banditisme saisonnier, la police mène depuis deux mois une opération…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-madagascar-une-task-force-mise-en-place-pour-f%C3%AAter-no%C3%ABl-en-s%C3%A9curit%C3%A9",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"son feu vert\", explique la ministre de la Santé",
-      "summary": "Stéphanie Rist rappelle que le laboratoire \"a refusé\" dans un premier temps de demander un accès précoce, préférant la procédure classique.",
-      "link": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
+      "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
+      "summary": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
+      "published": "Il y a 11 min"
     },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
-      "summary": "La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle violation de l'espac…",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
+      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
+      "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
+      "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 19 min"
     },
     {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
-      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
-      "published": "Il y a 7 h"
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+      "summary": "Les Américains voyageant pour Noël devaient encore faire face à d'importantes perturbations vendredi, après des pluies intenses dans l'est et de fortes chutes de neige dans le nord-ouest et le Midwest, entraînant des milliers d'annulations …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
+      "published": "Il y a 31 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
+      "summary": "Le bilan de la coulée de boue au Pérou, liée au phénomène climatique El Niño, est monté à 73 morts contre 61 auparavant, a indiqué vendredi une autorité municipale.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
+      "published": "Il y a 33 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
-      "summary": "C’est le retour des traditionnels Christmas Games du basketball aux États-Unis et, par la même occasion, les retrouvailles de Victor Wembanyama avec New York. Au Madison Square Garden, les Spurs affrontent les Knicks, six mois après leur dé…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
-      "published": "Il y a 7 h"
+      "title": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
+      "summary": "Antony Dabila, chercheur associé à l'IESD à Lyon III, est notre invité.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus",
+      "published": "Il y a 37 min"
     },
     {
-      "id": "lemonde_planete-2",
+      "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
-      "summary": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950.",
-      "link": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
-      "published": "Il y a 9 h"
+      "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+      "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Dans un contexte de violences racistes, Israël se prépare à de nouvelles manifestations anti-Eisenkot",
+      "summary": "En Israël, la tension ne retombe pas à quelques heures d’une nouvelle manifestation de la droite et de l'extrême droite, prévue samedi 26 décembre contre le gouvernement de Gadi Eisenkot. Depuis deux semaines, les rassemblements se multipli…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-dans-un-contexte-de-violences-racistes-isra%C3%ABl-se-pr%C3%A9pare-%C3%A0-de-nouvelles-manifestations-anti-eisenkot",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-      "summary": "Selon une source proche du dossier, la piste du règlement de comptes sur fond de narcotrafic est privilégiée. Trois personnes étaient activement recherchées, vendredi après-midi.",
-      "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 9 h"
+      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+      "summary": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
+      "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+      "summary": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
       "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Tempêtes de neige, fortes pluies et vents violents... Le Noël très perturbé des Américains",
-      "summary": "Les Etats-Unis connaissent depuis quelques jours des intempéries qui viennent bouleverser les fêtes de fin d'année en entraînant des interruptions de trafic dans les transports et des coupures d'électricité.",
-      "link": "https://www.franceinfo.fr/monde/usa/en-images-tempetes-de-neige-fortes-pluies-et-vents-violents-le-noel-tres-perturbe-des-americains_8344073.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Kinshasa : les images des inondations mortelles provoquées par les fortes pluies",
-      "summary": "L’urbanisation rapide de la ville a contraint des habitants à vivre le long des berges, les rendant vulnérables aux crues soudaines provoquées par de fortes précipitations.",
-      "link": "https://www.lemonde.fr/international/video/2026/12/25/kinshasa-les-images-des-inondations-mortelles-provoquees-par-les-fortes-pluies_6825269_3210.html",
-      "published": "Il y a 11 h"
+      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+      "summary": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébast…",
+      "link": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
-      "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
-      "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
-      "published": "Il y a 18 h"
+      "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
+      "summary": "Le Rassemblement national se targue de défendre la cause animale. Et Marine Le Pen s’affiche avec veau, brebis et chatons. Une instrumentalisation pour mieux servir les ambitions et l’idéologie du parti d’extrême droite.",
+      "link": "https://vert.eco/chaleurs-actuelles/marine-le-pen-aime-les-chats-mais-le-rn-vote-pour-lelevage-intensif-lextreme-droite-est-elle-vraiment-lamie-des-animaux/",
+      "published": "Il y a 4 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "EN DIRECT - Fin de la trêve de Noël entre Moscou et Kiev, des explosions dans la capitale ukrainienne",
-      "summary": "Le cessez-le-feu de 48 heures entre l'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (UT), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus d'un…",
-      "link": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
-      "published": "Il y a 18 h"
+      "title": "Guerre en Ukraine: Vladimir Poutine annonce la conscription de 25 000 Russes",
+      "summary": "Pour l'année 2027, 286 000 Russes sont appelés sous les drapeaux afin d'effectuer leur service militaire obligatoire. C'est l'objectif chiffré dans le décret signé vendredi 25 décembre par le président Vladimir Poutine, dans le contexte de …",
+      "link": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+      "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documenta…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+      "summary": "Quelques heures seulement après avoir déclaré que l' « engin volant » abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, le gouvernement finlandais…",
+      "link": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+      "summary": "À Kinshasa, les inondations qui frappent la ville depuis mercredi 23 décembre ont pris des proportions dramatiques. Les pluies diluviennes qui se sont abattues sur la capitale congolaise ont fait au moins 115 morts et 12 disparus, selon le …",
+      "link": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+      "published": "Il y a 9 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
+      "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+      "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+      "published": "Il y a 11 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
+      "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-      "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à …",
-      "link": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
+      "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
+      "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
+      "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,9 +186,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour parler d’écologie sans se fâcher",
-      "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension …",
-      "link": "https://vert.eco/rapports-de-force/les-fetes-sont-un-exercice-mental-de-patience-les-astuces-des-lecteurs-de-vert-pour-parler-decologie-sans-se-facher/",
+      "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
+      "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à …",
+      "link": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
       "published": "Il y a 2 j"
     },
     {
@@ -196,9 +196,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«J’ai exposé mon bébé» : à Amiens, au cœur du premier service dédié aux enfants victimes de pesticides in utero",
-      "summary": "En trois ans, la consultation Pesticides et pathologies pédiatriques à l’hôpital d’Amiens a reçu 51 familles et en a orienté une trentaine vers le Fonds d’indemnisation des victimes de pesticides. D’autres consultations ouvrent à Nantes, Br…",
-      "link": "https://vert.eco/sante-environnement/jai-expose-mon-bebe-a-amiens-au-coeur-du-premier-service-dedie-aux-enfants-victimes-de-pesticides-in-utero/",
+      "title": "«Les fêtes sont un exercice mental de patience» : les astuces des lecteurs de Vert pour parler d’écologie sans se fâcher",
+      "summary": "Les fêtes de fin d’année représentent parfois des moments de frictions lorsqu’on a des sensibilités écologiques distinctes de ses proches. Heureusement, les lecteur·ices de Vert ont plus d’un tour dans leur sac pour dépasser l’appréhension …",
+      "link": "https://vert.eco/rapports-de-force/les-fetes-sont-un-exercice-mental-de-patience-les-astuces-des-lecteurs-de-vert-pour-parler-decologie-sans-se-facher/",
       "published": "Il y a 3 j"
     },
     {
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 7 j"
+      "published": "Il y a 8 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 9 j"
+      "published": "Il y a 10 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 11 j"
+      "published": "Il y a 12 j"
     }
   ]
 }
