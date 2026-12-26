@@ -1,55 +1,125 @@
 {
-  "updated_at": "2026-12-26T11:31:38.950614Z",
+  "updated_at": "2026-12-26T17:57:43.095861Z",
   "items": [
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+      "summary": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte.",
+      "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 18 min"
+    },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
-      "summary": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 21 min"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
-      "summary": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Par ces frappes, Moscou semble enterrer définitivement les appels…",
-      "link": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
-      "published": "Il y a 22 min"
+      "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+      "summary": "L'homme de 48 ans est soupçonné d'avoir tenté de projeter son ex-compagne par la fenêtre de l'appartement, avant de s'en prendre aux deux nourrissons, âgés d'à peine 3 mois et dont il n'est pas le père.",
+      "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 43 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
-      "summary": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
-      "published": "Il y a 24 min"
+      "title": "Danemark : le hygge, l'art de vivre au cœur du bonheur scandinave",
+      "summary": "Découvrez le hygge, ou l'art de vivre fondé sur le bien‑être des danois.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-danemark-le-hygge-un-art-de-vivre-et-un-sentiment-de-confort",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
-      "summary": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
-      "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 28 min"
+      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+      "summary": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire. Au moins 3 000 immeubles sont privés de chauffage.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
+      "summary": "L'artiste franco-marocain a été arrêté jeudi. La justice française le soupçonne d'avoir commandité des assassinats qui ont fait deux morts.",
+      "link": "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+      "summary": "Mamadou Djimtebaye, notre correspondant au Tchad, décrypte la situation.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Tchad : Déby promet de poursuivre les opérations contre Boko Haram",
+      "summary": "Cinquante-six militaires tchadiens ont été tués et 145 blessés lors d'une attaque jeudi du groupe jihadiste Boko Haram contre une patrouille, dans la région du lac Tchad, et des combats qui ont suivi, a annoncé vendredi soir l'armée tchadie…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-d%C3%A9by-promet-de-poursuivre-les-op%C3%A9rations-contre-boko-haram",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Serbie : une présidentielle sous le choc des explosions meurtrières",
+      "summary": "Les Serbes élisent dimanche leur président lors d'un scrutin qui doit confirmer la Liste étudiante, majoritaire au Parlement depuis octobre, malgré les explosions encore inexpliquées du 12 décembre dans une usine d'armement ayant fait au mo…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Liban: le Hezbollah bloque à nouveau les accès menant à l'aéroport de Beyrouth après une trêve à Noël",
+      "summary": "L'interruption des manifestations a été de courte durée. Samedi 26 décembre, les membres du Hezbollah sont retournés bloquer les routes menant à l'aéroport de la capitale, afin de protester contre la décision du gouvernement de porter devan…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-le-hezbollah-bloque-%C3%A0-nouveau-les-acc%C3%A8s-menant-%C3%A0-l-a%C3%A9roport-de-beyrouth-apr%C3%A8s-une-tr%C3%AAve-%C3%A0-no%C3%ABl",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Irak: les autorités mettent en garde le Kataëb Hezbollah après des menaces contre l'ambassade américaine",
+      "summary": "L'organisation Kataëb Hezbollah, un groupe pro-iranien, a appelé les habitants à s'éloigner de l'ambassade américaine à Bagdad le samedi 26 décembre, laissant supposer une éventuelle attaque. Face à cela, les autorités iraniennes avertissen…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-irak-les-autorit%C3%A9s-mettent-en-garde-le-kata%C3%ABb-hezbollah-apr%C3%A8s-des-menaces-contre-l-ambassade-am%C3%A9ricaine",
+      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "En Corée du Sud, un temple virtuel pour se ressourcer en ligne fait sensation",
-      "summary": "En Corée du Sud, un temple bouddhiste pas comme les autres fait sensation. Sansa, un temple virtuel, a attiré plus de 1,5 million de visiteurs venus se recueillir et se relaxer dans ce temple accessible depuis son téléphone. Un jeune Coréen…",
-      "link": "https://www.rfi.fr/fr/asie-pacifique/20261226-en-cor%C3%A9e-du-sud-un-temple-virtuel-pour-se-ressourcer-en-ligne-fait-sensation",
-      "published": "Il y a 32 min"
+      "title": "Israël: la justice saisie contre Benyamin Netanyahu et ses ordres de relancer la guerre contre l'Iran",
+      "summary": "Le nouveau ministre israélien de la Défense Avigdor Liberman a annoncé avoir saisi la procureure générale, lui demandant d’ouvrir une enquête pénale contre Benyamin Netanyahu : il accuse l’ancien Premier ministre d’avoir tenté de réengager …",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-la-justice-saisie-contre-benyamin-netanyahu-et-ses-ordres-de-relancer-la-guerre-contre-l-iran",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "DIRECT - Guerre en Ukraine: de possibles frappes russes «massives» avant le Nouvel an, prévient Zelensky",
+      "summary": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Les frappes visent « le chauffage, l'électricité et l'eau » selon…",
+      "link": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+      "published": "Il y a 6 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -59,47 +129,7 @@
       "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
       "summary": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de…",
       "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-      "published": "Il y a 34 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
-      "summary": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de l'ex-Première ministre renversée.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-      "published": "Il y a 38 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
-      "summary": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
-      "published": "Il y a 54 min"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
-      "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
-      "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
-      "summary": "Les Américains voyageant pour Noël devaient encore faire face à d'importantes perturbations vendredi, après des pluies intenses dans l'est et de fortes chutes de neige dans le nord-ouest et le Midwest, entraînant des milliers d'annulations …",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
-      "published": "Il y a 1 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -109,27 +139,7 @@
       "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
       "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
       "link": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Dans un contexte de violences racistes, Israël se prépare à de nouvelles manifestations anti-Eisenkot",
-      "summary": "En Israël, la tension ne retombe pas à quelques heures d’une nouvelle manifestation de la droite et de l'extrême droite, prévue samedi 26 décembre contre le gouvernement de Gadi Eisenkot. Depuis deux semaines, les rassemblements se multipli…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-dans-un-contexte-de-violences-racistes-isra%C3%ABl-se-pr%C3%A9pare-%C3%A0-de-nouvelles-manifestations-anti-eisenkot",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
-      "summary": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébast…",
-      "link": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "vert-0",
@@ -139,17 +149,7 @@
       "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
       "summary": "Le Rassemblement national se targue de défendre la cause animale. Et Marine Le Pen s’affiche avec veau, brebis et chatons. Une instrumentalisation pour mieux servir les ambitions et l’idéologie du parti d’extrême droite.",
       "link": "https://vert.eco/chaleurs-actuelles/marine-le-pen-aime-les-chats-mais-le-rn-vote-pour-lelevage-intensif-lextreme-droite-est-elle-vraiment-lamie-des-animaux/",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Guerre en Ukraine: Vladimir Poutine annonce la conscription de 25 000 Russes",
-      "summary": "Pour l'année 2027, 286 000 Russes sont appelés sous les drapeaux afin d'effectuer leur service militaire obligatoire. C'est l'objectif chiffré dans le décret signé vendredi 25 décembre par le président Vladimir Poutine, dans le contexte de …",
-      "link": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes",
-      "published": "Il y a 5 h"
+      "published": "Il y a 11 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -159,7 +159,7 @@
       "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
       "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documenta…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -169,7 +169,7 @@
       "title": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
       "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
       "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-      "published": "Il y a 12 h"
+      "published": "Il y a 18 h"
     },
     {
       "id": "vert-1",
@@ -229,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 11 j"
+      "published": "Il y a 12 j"
     },
     {
       "id": "bonpote-3",
