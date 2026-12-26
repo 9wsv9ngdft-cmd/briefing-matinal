@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Radio · Briefing Matinal</title>
+  <meta name="theme-color" content="#112018" />
+  <link rel="apple-touch-icon" href="./assets/icon-180.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.6rem; padding: 2rem 1.2rem; background: #112018; color: #edf6ef; font-family: ui-rounded, system-ui, -apple-system, sans-serif; text-align: center; }
+    h1 { font-size: 2rem; }
+    #jouer { width: 9rem; height: 9rem; border: 0; border-radius: 50%; background: #ffd21f; color: #1b1b1b; font-size: 3.4rem; line-height: 1; cursor: pointer; }
+    #jouer:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    #etat { min-height: 1.5em; font-size: 1.1rem; color: #a4c0ae; }
+    a { color: #a4c0ae; padding: .8rem; }
+  </style>
+</head>
+<body>
+  <!-- Ouverte par la notification « 📻 » de l'écran de la maison : radio.html?s=<station>. Mêmes noms courts que BRIEF_RADIO dans le Worker (dépôt wouaf-balades). -->
+  <h1 id="nom">Radio</h1>
+  <button type="button" id="jouer" aria-label="Écouter">▶</button>
+  <p id="etat" role="status">Touche pour écouter</p>
+  <a href="./">Retour au briefing</a>
+  <audio id="son" preload="none"></audio>
+  <script>
+    const RF = (id) => `https://icecast.radiofrance.fr/${id}-midfi.mp3`;
+    const STATIONS = {
+      inter: ["France Inter", RF("franceinter")], info: ["franceinfo", RF("franceinfo")], culture: ["France Culture", RF("franceculture")],
+      musique: ["France Musique", RF("francemusique")], fip: ["FIP", RF("fip")], ici: ["Ici Paris", RF("fb1071")],
+      rtl: ["RTL", "https://icecast.rtl.fr/rtl-1-44-128"], europe1: ["Europe 1", "https://europe1.lmn.fm/europe1.mp3"], rmc: ["RMC", "https://audio.bfmtv.com/rmcradio_128.mp3"],
+      nova: ["Radio Nova", "https://novazz.ice.infomaniak.ch/novazz-128.mp3"], tsf: ["TSF Jazz", "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3"],
+      classique: ["Radio Classique", "https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3"]
+    };
+    const id = new URLSearchParams(location.search).get("s");
+    const [nom, url] = STATIONS[Object.hasOwn(STATIONS, id) ? id : "inter"];
+    const son = document.getElementById("son"), bouton = document.getElementById("jouer"), etat = document.getElementById("etat");
+    let marche = false;
+    document.getElementById("nom").textContent = nom;
+    document.title = `${nom} · Radio`;
+
+    function montre(on, texte) {
+      marche = on;
+      bouton.textContent = on ? "⏸" : "▶";
+      bouton.setAttribute("aria-label", on ? "Arrêter" : "Écouter");
+      etat.textContent = texte;
+    }
+    async function ecoute() {
+      montre(true, "Je me connecte…");
+      son.src = url; // un direct se reprend toujours au présent
+      try {
+        await son.play();
+      } catch (e) {
+        if (e.name === "NotAllowedError") montre(false, "Touche pour écouter");
+        else if (e.name !== "AbortError") montre(false, "La radio ne répond pas. Réessaie dans un moment.");
+      }
+    }
+    function arrete() {
+      son.pause();
+      son.removeAttribute("src");
+      son.load();
+      montre(false, "Touche pour écouter");
+    }
+    bouton.addEventListener("click", () => (marche ? arrete() : ecoute()));
+    son.addEventListener("playing", () => montre(true, "En direct"));
+    son.addEventListener("waiting", () => { if (marche) etat.textContent = "Je me connecte…"; });
+    if ("mediaSession" in navigator) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: nom, artist: "En direct", artwork: [{ src: "./assets/icon-512.png", sizes: "512x512", type: "image/png" }] });
+      navigator.mediaSession.setActionHandler("play", ecoute);
+      navigator.mediaSession.setActionHandler("pause", arrete);
+    }
+    ecoute(); // démarre tout seul si le téléphone l'autorise, sinon le gros bouton suffit
+  </script>
+</body>
+</html>
