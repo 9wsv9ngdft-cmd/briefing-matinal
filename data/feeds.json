@@ -1,75 +1,35 @@
 {
-  "updated_at": "2026-12-26T10:48:38.059911Z",
+  "updated_at": "2026-12-26T11:31:38.950614Z",
   "items": [
     {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
-      "summary": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
-      "published": "Il y a 11 min"
-    },
-    {
-      "id": "franceinfo-0",
+      "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
-      "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
-      "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 19 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
-      "summary": "Les Américains voyageant pour Noël devaient encore faire face à d'importantes perturbations vendredi, après des pluies intenses dans l'est et de fortes chutes de neige dans le nord-ouest et le Midwest, entraînant des milliers d'annulations …",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
-      "published": "Il y a 31 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Pérou : le bilan de la coulée de boue s'alourdit à 73 morts après El Niño",
-      "summary": "Le bilan de la coulée de boue au Pérou, liée au phénomène climatique El Niño, est monté à 73 morts contre 61 auparavant, a indiqué vendredi une autorité municipale.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-73-morts-apr%C3%A8s-el-ni%C3%B1o",
-      "published": "Il y a 33 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Guerre en Ukraine : \"La trêve n’a pas survécu aux deux jours convenus\"",
-      "summary": "Antony Dabila, chercheur associé à l'IESD à Lyon III, est notre invité.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-guerre-en-ukraine-la-tr%C3%AAve-n-a-pas-surv%C3%A9cu-aux-deux-jours-convenus",
-      "published": "Il y a 37 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
-      "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
-      "published": "Il y a 1 h"
+      "title": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+      "summary": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 21 min"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Dans un contexte de violences racistes, Israël se prépare à de nouvelles manifestations anti-Eisenkot",
-      "summary": "En Israël, la tension ne retombe pas à quelques heures d’une nouvelle manifestation de la droite et de l'extrême droite, prévue samedi 26 décembre contre le gouvernement de Gadi Eisenkot. Depuis deux semaines, les rassemblements se multipli…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-dans-un-contexte-de-violences-racistes-isra%C3%ABl-se-pr%C3%A9pare-%C3%A0-de-nouvelles-manifestations-anti-eisenkot",
-      "published": "Il y a 3 h"
+      "title": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
+      "summary": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Par ces frappes, Moscou semble enterrer définitivement les appels…",
+      "link": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+      "published": "Il y a 22 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
+      "summary": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul…",
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+      "published": "Il y a 24 min"
     },
     {
       "id": "franceinfo-2",
@@ -79,16 +39,86 @@
       "title": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
       "summary": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande.",
       "link": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "published": "Il y a 28 min"
     },
     {
-      "id": "franceinfo-1",
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "En Corée du Sud, un temple virtuel pour se ressourcer en ligne fait sensation",
+      "summary": "En Corée du Sud, un temple bouddhiste pas comme les autres fait sensation. Sansa, un temple virtuel, a attiré plus de 1,5 million de visiteurs venus se recueillir et se relaxer dans ce temple accessible depuis son téléphone. Un jeune Coréen…",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261226-en-cor%C3%A9e-du-sud-un-temple-virtuel-pour-se-ressourcer-en-ligne-fait-sensation",
+      "published": "Il y a 32 min"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+      "summary": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de…",
+      "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+      "published": "Il y a 34 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
+      "summary": "Des milliers de partisans de Sheikh Hasina, certains armés de machettes, ont violemment manifesté samedi au Bangladesh à deux jours de l'hypothétique retour au pays, après deux ans d'exil en Inde, de l'ex-Première ministre renversée.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
+      "published": "Il y a 38 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
+      "summary": "Hier, partout en France, de nombreux records de température ont été enregistrés.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
+      "published": "Il y a 54 min"
+    },
+    {
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
-      "summary": "\"La capitale est visée par une attaque aux missiles balistiques\", a déclaré dès vendredi soir sur Telegram le maire de la plus grande ville ukrainienne.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-[lestitres]",
+      "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
+      "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
+      "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Neige, vent et inondations continuent de perturber le Noël des Américains",
+      "summary": "Les Américains voyageant pour Noël devaient encore faire face à d'importantes perturbations vendredi, après des pluies intenses dans l'est et de fortes chutes de neige dans le nord-ouest et le Midwest, entraînant des milliers d'annulations …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-neige-vent-et-inondations-continuent-de-perturber-le-no%C3%ABl-des-am%C3%A9ricains",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+      "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Dans un contexte de violences racistes, Israël se prépare à de nouvelles manifestations anti-Eisenkot",
+      "summary": "En Israël, la tension ne retombe pas à quelques heures d’une nouvelle manifestation de la droite et de l'extrême droite, prévue samedi 26 décembre contre le gouvernement de Gadi Eisenkot. Depuis deux semaines, les rassemblements se multipli…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261226-dans-un-contexte-de-violences-racistes-isra%C3%ABl-se-pr%C3%A9pare-%C3%A0-de-nouvelles-manifestations-anti-eisenkot",
       "published": "Il y a 4 h"
     },
     {
@@ -99,7 +129,7 @@
       "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
       "summary": "Au fur et à mesure de sa vie publique, le candidat libéral à l'Elysée s'est constitué un réseau d'amis solide et dévoué, qui va devoir s'ouvrir aux récents soutiens, parmi lesquels on trouve, en dehors de la sphère politique, Patrick Sébast…",
       "link": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "vert-0",
@@ -109,7 +139,7 @@
       "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
       "summary": "Le Rassemblement national se targue de défendre la cause animale. Et Marine Le Pen s’affiche avec veau, brebis et chatons. Une instrumentalisation pour mieux servir les ambitions et l’idéologie du parti d’extrême droite.",
       "link": "https://vert.eco/chaleurs-actuelles/marine-le-pen-aime-les-chats-mais-le-rn-vote-pour-lelevage-intensif-lextreme-droite-est-elle-vraiment-lamie-des-animaux/",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-1",
@@ -122,54 +152,24 @@
       "published": "Il y a 5 h"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
       "summary": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documenta…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
-      "summary": "Quelques heures seulement après avoir déclaré que l' « engin volant » abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, le gouvernement finlandais…",
-      "link": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
       "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
-      "summary": "À Kinshasa, les inondations qui frappent la ville depuis mercredi 23 décembre ont pris des proportions dramatiques. Les pluies diluviennes qui se sont abattues sur la capitale congolaise ont fait au moins 115 morts et 12 disparus, selon le …",
-      "link": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
-      "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
-      "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-      "published": "Il y a 11 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
-      "summary": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales.",
-      "link": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
-      "published": "Il y a 17 h"
+      "title": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
+      "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
+      "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-1",
