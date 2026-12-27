@@ -1,94 +1,24 @@
 {
-  "updated_at": "2026-12-27T11:39:30.156182Z",
+  "updated_at": "2026-12-27T18:24:07.492854Z",
   "items": [
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
-      "summary": "En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
-      "published": "Il y a 1 min"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
-      "summary": "Selon les autorités, certains fragments retrouvés dimanche \"ressemblent\" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.",
-      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
-      "summary": "Marcel Amoko, notre correspondant au Cameroun, est notre invité.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
-      "published": "Il y a 7 min"
-    },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
-      "summary": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale à Bauzemont jeudi à 2…",
-      "link": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
-      "summary": "Les précisions de notre correspondant Stéphane Amar.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
-      "published": "Il y a 37 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
-      "summary": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
-      "published": "Il y a 39 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Cuba : un navire de guerre américain repéré au large de l'île",
-      "summary": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
-      "published": "Il y a 45 min"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Des ONG accusent l’UE de contribuer à une exposition excessive aux polluants dans les aliments",
-      "summary": "Et si des aliments conformes aux normes contribuaient malgré tout à une exposition excessive aux polluants toxiques comme le cadmium, les PFAS ou encore le mercure ? C'est ce que dénoncent trois responsables d'ONG dans une tribune publiée p…",
-      "link": "https://www.rfi.fr/fr/europe/20261227-des-ong-accusent-l-ue-de-contribuer-%C3%A0-une-exposition-excessive-aux-polluants-dans-les-aliments",
-      "published": "Il y a 1 h"
+      "title": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
+      "summary": "La fillette serait tombée d'une nacelle. Transportée en urgence en hélicoptère par les pompiers à Montpellier, elle n'a pas survécu à ses blessures.",
+      "link": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 20 min"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Frappes israéliennes au Liban : le président libanais dénonce une \"dangereuse escalade\"",
-      "summary": "L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone. Le Liban fait cependant état d'une \"série de frappes\" hors de la zone visée par l'avertissement.",
-      "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]",
+      "title": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
+      "summary": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
+      "link": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -96,20 +26,120 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"Ça reste très tendu\" dans les hôpitaux, constate Samu-Urgences de France qui \"attend toujours\" des mesures de la part du gouvernement",
-      "summary": "La porte-parole de Samu-Urgences de France déplore le nombre insuffisant de lits pour accueillir les patients, cumulé à l'augmentation des appels au Samu et le manque d'assistants de régulation pour orienter les patients.",
-      "link": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html#xtor=RSS-3-[lestitres]",
+      "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
+      "summary": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
+      "link": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
+      "summary": "Tandis que Washington fait peser la menace d'une intervention militaire sur l'état insulaire, l'organisation caribéenne a proposé dimanche 27 décembre d'intervenir dans la crise afin de « désamorcer les tensions ». Elle fait part de ses pré…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "\"Die Hard\" est-il un film de Noël ?",
+      "summary": "C'est un classique de la saison des fêtes, et pourtant, chaque année, le débat fait rage : \"Die Hard\" (\"Piège de cristal\") est-il un film de Noël ? Les arguments existent des deux côtés, et même Bruce Willis (John McClane) a son mot à dire.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "En Serbie, faible participation à la présidentielle après les explosions",
+      "summary": "Les Serbes élisent dimanche leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin mobilise peu sur fond d'interrogations concernant les explosions qui ont fait vingt morts le…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
+      "summary": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations …",
+      "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "🔴 Cameroun : au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola",
+      "summary": "",
+      "link": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+      "summary": "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
+      "summary": "Une vague de températures froides s'imposera en cette fin d'année 2026, avec de la neige \"possible\" à l'aube du jour de l'An, sur les hauteurs et les côtes de la Manche.",
+      "link": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
+      "summary": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le tribunal administratif a rejeté une requête qui visait à interrompre le chantier à Ironi B…",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+      "summary": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
+      "summary": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
+      "published": "Il y a 7 h"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - Liban: Israël reprend ses frappes après avoir tué le chef militaire du Hezbollah",
-      "summary": "L'armée israélienne a procédé dimanche 27 décembre à au moins une frappe dans l'est du Liban, après avoir ordonné aux habitants d'un secteur du village de Nabi Chit, près de la frontière syrienne, d'évacuer leurs logements. Il s'agit des pr…",
+      "title": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
+      "summary": "L'armée israélienne a procédé dimanche 27 décembre à des frappes dans l'est du Liban, après avoir ordonné aux habitants d'un secteur du village de Nabi Chit, près de la frontière syrienne, d'évacuer leurs logements. Cet appel intervient apr…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "published": "Il y a 3 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-0",
@@ -119,17 +149,17 @@
       "title": "Vert grandit et vous présente ses nouvelles plumes",
       "summary": "Ces dernières semaines, Vert a accueilli cinq nouvelles recrues au sein de son équipe. On fait les présentations.",
       "link": "https://vert.eco/vert-vous-parle/vert-grandit-et-vous-presente-ses-nouvelles-plumes/",
-      "published": "Il y a 5 h"
+      "published": "Il y a 12 h"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
       "summary": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre su…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 12 h"
     },
     {
       "id": "rfi-1",
@@ -139,37 +169,7 @@
       "title": "Serbie: la transition démocratique au cœur de l'élection présidentielle",
       "summary": "Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement …",
       "link": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
-      "summary": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décem…",
-      "link": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
-      "summary": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la D…",
-      "link": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
-      "summary": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de…",
-      "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-      "published": "Il y a 1 j"
+      "published": "Il y a 12 h"
     },
     {
       "id": "vert-1",
@@ -229,7 +229,7 @@
       "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
       "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
       "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 12 j"
+      "published": "Il y a 13 j"
     },
     {
       "id": "bonpote-3",
