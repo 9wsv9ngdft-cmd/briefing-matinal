@@ -1,15 +1,75 @@
 {
-  "updated_at": "2026-12-27T18:24:07.492854Z",
+  "updated_at": "2026-12-27T22:48:24.188000Z",
   "items": [
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Liban: l'armée israélienne bombarde l'est du pays, le Hezbollah jure de poursuivre le combat",
+      "summary": "L'armée israélienne a mené dimanche 27 décembre plusieurs frappes dans l'est du Liban. Au cours de la journée, les funérailles d'un haut responsable militaire du mouvement pro-iranien tué la veille par Israël se sont tenues au sud de la cap…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
+      "published": "Il y a 20 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
+      "summary": "À Yaoundé, une bousculade a éclaté aux abords du stade militaire avant le concert du rappeur Tiakola. Le bilan officiel est de 21 morts et 31 blessés, certains sont dans un état critique. Des défaillances d'organisation sont dénoncées.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
+      "summary": "Une frappe aérienne russe a tué une personne dans la capitale ukrainienne dimanche, en plein jour, ont annoncé les autorités municipales. L'Ukraine a, elle, visé une usine fabriquant des composants pour l'armée russe avec ses missiles balis…",
+      "link": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",
+      "summary": "",
+      "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Serbie : la Liste étudiante revendique la victoire, son candidat Radomir Saicic élu président",
+      "summary": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au Parlement en novembre. Malgré une faible participation (31,8 % ‌à 19 h), Radomir Saicic \"a remporté 86,…",
+      "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
+      "summary": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Après le dépouillement de plus des deux tiers des bulletins, le candidat récolte plu…",
+      "link": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
+      "published": "Il y a 2 h"
+    },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Une enfant de 7 ans meurt dans un accident de manège au marché de Noël de La Grande-Motte",
-      "summary": "La fillette serait tombée d'une nacelle. Transportée en urgence en hélicoptère par les pompiers à Montpellier, elle n'a pas survécu à ses blessures.",
-      "link": "https://www.franceinfo.fr/faits-divers/une-enfant-de-6-ans-meurt-dans-un-accident-de-manege-au-marche-de-noel-de-la-grande-motte_8346212.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 20 min"
+      "title": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
+      "summary": "Une petite fille de 7 ans est morte ce dimanche 27 décembre à La Grande-Motte. Elle aurait chuté d’un manège. La personne chargée de la sécurité a été placée en garde à vue, tout comme le propriétaire du manège.",
+      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-2",
@@ -19,7 +79,7 @@
       "title": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
       "summary": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
       "link": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "franceinfo-1",
@@ -29,67 +89,17 @@
       "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
       "summary": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
       "link": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
-      "summary": "Tandis que Washington fait peser la menace d'une intervention militaire sur l'état insulaire, l'organisation caribéenne a proposé dimanche 27 décembre d'intervenir dans la crise afin de « désamorcer les tensions ». Elle fait part de ses pré…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "\"Die Hard\" est-il un film de Noël ?",
-      "summary": "C'est un classique de la saison des fêtes, et pourtant, chaque année, le débat fait rage : \"Die Hard\" (\"Piège de cristal\") est-il un film de Noël ? Les arguments existent des deux côtés, et même Bruce Willis (John McClane) a son mot à dire.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-die-hard-film-de-no%C3%ABl-ou-pas-cin%C3%A9ma-bruce-willis-culture-prime",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "En Serbie, faible participation à la présidentielle après les explosions",
-      "summary": "Les Serbes élisent dimanche leur président, un premier test électoral pour la Liste étudiante, majoritaire au Parlement depuis novembre. Le scrutin mobilise peu sur fond d'interrogations concernant les explosions qui ont fait vingt morts le…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-en-serbie-faible-participation-%C3%A0-la-pr%C3%A9sidentielle-apr%C3%A8s-les-explosions",
-      "published": "Il y a 2 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "RDC: à Beni, les attaques contre les structures de santé fragilisent la riposte contre Ebola",
-      "summary": "Dans l'est de la RDC, sept jeunes ont été interpellés à Beni après l'attaque, samedi 26 décembre, du centre hospitalier Sainte-Joséphine-Bakhita. Selon la police, du matériel a été détruit et un feu allumé à l'intérieur. Des manifestations …",
-      "link": "https://www.rfi.fr/fr/afrique/20261227-rdc-%C3%A0-beni-les-attaques-contre-les-structures-de-sant%C3%A9-fragilisent-la-riposte-contre-ebola",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 Cameroun : au moins 21 morts dans une bousculade avant un concert du rappeur Tiakola",
-      "summary": "",
-      "link": "https://www.france24.com/fr/afrique/20261227-cameroun-une-bousculade-fait-au-moins-9-morts-avant-un-concert-du-rappeur-tiakola-%C3%A0-yaound%C3%A9",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
-      "summary": "La marche Marseille-Trappes contre le racisme et en hommage à Pengo Bossio Wangi contre le racisme touche à sa fin.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
-      "published": "Il y a 2 h"
+      "title": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
+      "summary": "Tandis que Washington fait peser la menace d'une intervention militaire sur l'état insulaire, l'organisation caribéenne a proposé dimanche 27 décembre d'intervenir dans la crise afin de « désamorcer les tensions ». Elle fait part de ses pré…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis",
+      "published": "Il y a 5 h"
     },
     {
       "id": "franceinfo-3",
@@ -99,7 +109,7 @@
       "title": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
       "summary": "Une vague de températures froides s'imposera en cette fin d'année 2026, avec de la neige \"possible\" à l'aube du jour de l'An, sur les hauteurs et les côtes de la Manche.",
       "link": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -109,7 +119,7 @@
       "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
       "summary": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le tribunal administratif a rejeté une requête qui visait à interrompre le chantier à Ironi B…",
       "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
-      "published": "Il y a 4 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "lemonde_planete-1",
@@ -119,7 +129,7 @@
       "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
       "summary": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
       "link": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "lemonde_planete-2",
@@ -129,17 +139,17 @@
       "title": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
       "summary": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo…",
       "link": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
-      "published": "Il y a 7 h"
+      "published": "Il y a 11 h"
     },
     {
-      "id": "rfi-0",
+      "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - Liban: l'armée libanaise affirme que les frappes israéliennes dans l'est ont visé «des habitations civiles»",
-      "summary": "L'armée israélienne a procédé dimanche 27 décembre à des frappes dans l'est du Liban, après avoir ordonné aux habitants d'un secteur du village de Nabi Chit, près de la frontière syrienne, d'évacuer leurs logements. Cet appel intervient apr…",
+      "title": "DIRECT - Liban: le Hezbollah promet de «dangereuses conséquences» après la mort de son commandant",
+      "summary": "L'armée israélienne a procédé dimanche 27 décembre à des frappes dans l'est du Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "published": "Il y a 10 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "vert-0",
@@ -149,7 +159,7 @@
       "title": "Vert grandit et vous présente ses nouvelles plumes",
       "summary": "Ces dernières semaines, Vert a accueilli cinq nouvelles recrues au sein de son équipe. On fait les présentations.",
       "link": "https://vert.eco/vert-vous-parle/vert-grandit-et-vous-presente-ses-nouvelles-plumes/",
-      "published": "Il y a 12 h"
+      "published": "Il y a 16 h"
     },
     {
       "id": "lemonde_planete-3",
@@ -159,17 +169,7 @@
       "title": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
       "summary": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre su…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
-      "published": "Il y a 12 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Serbie: la transition démocratique au cœur de l'élection présidentielle",
-      "summary": "Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement …",
-      "link": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-      "published": "Il y a 12 h"
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-1",
