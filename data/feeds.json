@@ -1,25 +1,75 @@
 {
-  "updated_at": "2026-12-27T10:56:30.908831Z",
+  "updated_at": "2026-12-27T11:39:30.156182Z",
   "items": [
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Découvrez le festival de sculptures sur glace et de neige de Harbin",
+      "summary": "En Chine, le festival de sculptures sur glace et de neige de Harbin vient d'ouvrir ses portes.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-d%C3%A9couvrez-le-festival-de-sculptures-sur-glace-et-de-neige-de-harbin",
+      "published": "Il y a 1 min"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Trois drones détectés en Moldavie, une partie de l'espace aérien brièvement fermé",
+      "summary": "Selon les autorités, certains fragments retrouvés dimanche \"ressemblent\" à ceux d'un drone de type Geran, un drone d'attaque russe dérivé du Shahed iranien.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/trois-drones-detectes-en-moldavie-une-partie-de-l-espace-aerien-brievement-ferme_8345939.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Cameroun : au moins neuf morts dans une bousculade avant un concert",
+      "summary": "Marcel Amoko, notre correspondant au Cameroun, est notre invité.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert",
+      "published": "Il y a 7 min"
+    },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
       "title": "\"On sait que ce n'est pas une fugue\", affirme le père de Joy Valentin, l'adolescente disparue en pleine nuit en Meurthe-et-Moselle",
-      "summary": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a-t-il encore affirmé dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, la jeune fille avait quitté la maison familiale à Bauzemont jeudi à 2h50.",
+      "summary": "\"Elle n'est jamais sortie dans la nuit, sauf le jour de sa disparition\", a affirmé le père de la jeune fille dimanche auprès de BFMTV, alors que, pour des raisons encore inconnues, elle avait quitté la maison familiale à Bauzemont jeudi à 2…",
       "link": "https://www.franceinfo.fr/faits-divers/on-sait-que-ce-n-est-pas-une-fugue-affirme-le-pere-de-joy-valentin-l-adolescente-disparue-en-pleine-nuit-en-meurthe-et-moselle_8345906.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 14 min"
+      "published": "Il y a 8 min"
     },
     {
-      "id": "france24-0",
+      "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
-      "summary": "Teddy Riner a tenu samedi son premier meeting de campagne devant plus de 400 personnes, aux Abymes, en Guadeloupe, son île natale. Le candidat à la présidentielle, à la peine dans les sondages, a dénoncé les critiques à son égard et défendu…",
-      "link": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
-      "published": "Il y a 25 min"
+      "title": "Mobilisation antigouvernementale à Tel-Aviv : 31 policiers blessés",
+      "summary": "Les précisions de notre correspondant Stéphane Amar.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-mobilisation-antigouvernementale-%C3%A0-tel-aviv-31-policiers-bless%C3%A9s",
+      "published": "Il y a 37 min"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
+      "summary": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
+      "published": "Il y a 39 min"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Cuba : un navire de guerre américain repéré au large de l'île",
+      "summary": "Les passagers d'un bateau de croisière naviguant dans les Caraïbes ont repéré vendredi un navire de guerre américain au large de Cuba, à 12 km d'une plage située à dix heures de route de La Havane. Les exercices militaires américains se mul…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-cuba-un-navire-de-guerre-am%C3%A9ricain-rep%C3%A9r%C3%A9-au-large-de-l-%C3%AEle",
+      "published": "Il y a 45 min"
     },
     {
       "id": "rfi-2",
@@ -29,37 +79,7 @@
       "title": "Des ONG accusent l’UE de contribuer à une exposition excessive aux polluants dans les aliments",
       "summary": "Et si des aliments conformes aux normes contribuaient malgré tout à une exposition excessive aux polluants toxiques comme le cadmium, les PFAS ou encore le mercure ? C'est ce que dénoncent trois responsables d'ONG dans une tribune publiée p…",
       "link": "https://www.rfi.fr/fr/europe/20261227-des-ong-accusent-l-ue-de-contribuer-%C3%A0-une-exposition-excessive-aux-polluants-dans-les-aliments",
-      "published": "Il y a 26 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Election présidentielle en Serbie après l'explosion près de Belgrade",
-      "summary": "Les Serbes sont ⁠appelés aux urnes ​dimanche pour une élection présidentielle qui intervient après l'explosion meurtrière survenue ce mois-ci dans une ​usine d'explosifs près de Belgrade. Laurent Rouy, notre correspondant à Belgrade, analys…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-election-pr%C3%A9sidentielle-en-serbie-apr%C3%A8s-l-explosion-pr%C3%A8s-de-belgrade",
-      "published": "Il y a 28 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Présidentielles en Serbie : 6.4 millions de serbes appelés aux urnes",
-      "summary": "Jean-Arnault Derens, rédacteur en chef du Courrier des Balkans et historien, est notre invité.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-pr%C3%A9sidentielles-en-serbie-6-4-millions-de-serbes-appel%C3%A9s-aux-urnes",
-      "published": "Il y a 38 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Israël frappe un village de l'est du Liban après un ordre d'évacuation",
-      "summary": "L'armée israélienne a frappé dimanche un secteur dans l'est du Liban, selon l'Agence nationale d'information (ANI), après avoir appelé les habitants à évacuer la zone dans son premier avertissement de ce type depuis septembre. Serge Berberi…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261227-isra%C3%ABl-frappe-un-village-de-l-est-du-liban-apr%C3%A8s-un-ordre-d-%C3%A9vacuation",
-      "published": "Il y a 44 min"
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-2",
@@ -69,7 +89,7 @@
       "title": "Frappes israéliennes au Liban : le président libanais dénonce une \"dangereuse escalade\"",
       "summary": "L'Etat hébreu a frappé dimanche un secteur dans l'est du Liban, après avoir appelé les habitants à évacuer la zone. Le Liban fait cependant état d'une \"série de frappes\" hors de la zone visée par l'avertissement.",
       "link": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-frappes-israeliennes-au-liban-le-president-libanais-denonce-une-dangereuse-escalade_8345849.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 50 min"
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-1",
@@ -79,17 +99,7 @@
       "title": "\"Ça reste très tendu\" dans les hôpitaux, constate Samu-Urgences de France qui \"attend toujours\" des mesures de la part du gouvernement",
       "summary": "La porte-parole de Samu-Urgences de France déplore le nombre insuffisant de lits pour accueillir les patients, cumulé à l'augmentation des appels au Samu et le manque d'assistants de régulation pour orienter les patients.",
       "link": "https://www.franceinfo.fr/sante/hopital/ca-reste-tres-tendu-dans-les-hopitaux-constate-samu-urgences-de-france-qui-attend-toujours-des-mesures-de-la-part-du-gouvernement_8345873.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 52 min"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Un drone \"très probablement russe\" s'est écrasé en Pologne",
-      "summary": "Le drone est tombé dans un champ, loin de toute habitation, près du village de Mietkie-Kolonia, situé à environ 20 kilomètres de la frontière entre la Pologne et l'Ukraine.",
-      "link": "https://www.franceinfo.fr/monde/russie/un-drone-tres-probablement-russe-s-est-ecrase-en-pologne_8345831.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "published": "Il y a 1 h"
     },
     {
       "id": "rfi-0",
@@ -99,7 +109,7 @@
       "title": "DIRECT - Liban: Israël reprend ses frappes après avoir tué le chef militaire du Hezbollah",
       "summary": "L'armée israélienne a procédé dimanche 27 décembre à au moins une frappe dans l'est du Liban, après avoir ordonné aux habitants d'un secteur du village de Nabi Chit, près de la frontière syrienne, d'évacuer leurs logements. Il s'agit des pr…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "vert-0",
@@ -109,17 +119,17 @@
       "title": "Vert grandit et vous présente ses nouvelles plumes",
       "summary": "Ces dernières semaines, Vert a accueilli cinq nouvelles recrues au sein de son équipe. On fait les présentations.",
       "link": "https://vert.eco/vert-vous-parle/vert-grandit-et-vous-presente-ses-nouvelles-plumes/",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
-      "id": "lemonde_planete-0",
+      "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
       "summary": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre su…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "rfi-1",
@@ -129,17 +139,17 @@
       "title": "Serbie: la transition démocratique au cœur de l'élection présidentielle",
       "summary": "Une élection présidentielle se tient dimanche 27 décembre en Serbie. Le scrutin fait suite à la démission de l'ancien président Aleksandar Vucic juste avant les législatives du 25 octobre, largement perdues par son parti. Avec un Parlement …",
       "link": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "El Niño : le Paraguay évacue des habitants cernés par les eaux ; au moins 17 morts dans un éboulement en Equateur",
       "summary": "Asuncion a décrété mercredi l’état de « catastrophe climatique », autorisant ainsi le déploiement des forces armées et leur participation aux opérations de secours. Les intempéries ont fait au moins 28 morts, dans le pays, depuis le 8 décem…",
       "link": "https://www.lemonde.fr/climat/article/2026/12/27/el-nino-le-paraguay-evacue-des-habitants-cernes-par-les-eaux-17-morts-dans-un-eboulement-en-equateur-et-13-victimes-de-la-chaleur-en-bolivie_6825328_1652613.html",
-      "published": "Il y a 7 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "rfi-3",
@@ -149,26 +159,16 @@
       "title": "Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
       "summary": "Au Cameroun, le concert du rappeur français Tiakola organisé samedi 26 décembre à Yaoundé a pris une tournure tragique. Une bousculade au stade militaire a fait au moins huit morts et plusieurs blessés, selon une source du ministère de la D…",
       "link": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
-      "summary": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de…",
-      "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
-      "published": "Il y a 23 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
-      "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+      "title": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+      "summary": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de…",
+      "link": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
       "published": "Il y a 1 j"
     },
     {
