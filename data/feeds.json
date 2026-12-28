@@ -1,24 +1,54 @@
 {
-  "updated_at": "2026-12-27T22:48:24.188000Z",
+  "updated_at": "2026-12-28T12:47:32.058633Z",
   "items": [
     {
-      "id": "rfi-1",
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Disparition de Joy Valentin : un corps a été retrouvé lors de fouilles dans le canal de la Marne au Rhin",
+      "summary": "Pour des raisons encore inconnues, l'adolescente de 15 ans avait quitté la maison familiale à Bauzemont (Meurthe-et-Moselle), près de Nancy, dans la nuit du 23 au 24 décembre.",
+      "link": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-corps-a-ete-retrouve-lors-de-fouilles-dans-le-canal-de-la-marne_8347073.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 10 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Frappes américaines sur La Havane : le président cubain dénonce une attaque \"lâche\" et avertit que ses forces armées sont \"prêtes à repousser toute agression\"",
+      "summary": "Les Etats-Unis ont lancé une série de frappes sur la capitale cubaine, lundi matin, et promettent \"une attaque beaucoup plus puissante et grave\" en cas de réplique.",
+      "link": "https://www.franceinfo.fr/monde/cuba/les-etats-unis-ont-lance-une-frappe-de-precision-contre-cuba-annonce-donald-trump_8346746.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 37 min"
+    },
+    {
+      "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Liban: l'armée israélienne bombarde l'est du pays, le Hezbollah jure de poursuivre le combat",
-      "summary": "L'armée israélienne a mené dimanche 27 décembre plusieurs frappes dans l'est du Liban. Au cours de la journée, les funérailles d'un haut responsable militaire du mouvement pro-iranien tué la veille par Israël se sont tenues au sud de la cap…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261227-liban-l-arm%C3%A9e-isra%C3%A9lienne-bombarde-l-est-du-pays-le-hezbollah-jure-de-poursuivre-le-combat",
-      "published": "Il y a 20 min"
+      "title": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
+      "summary": "Après un répit de plusieurs mois, l’aviation israélienne a mené une série de raids dans l’est du Liban et dans le sud de Beyrouth, samedi 26 et dimanche 27 décembre, tuant notamment le chef militaire du Hezbollah, Mohammad Ali Charaf. Juste…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Côte d’Ivoire, premier pays producteur au monde, l’avenir du cacao menacé par le réchauffement climatique",
+      "summary": "Face à un climat de plus en plus imprévisible et des virus qui déciment une partie des plantations, les planteurs de cacao tentent de s’adapter. Mais sans soutien concret de l’Etat, ils craignent une diminution drastique des récoltes.",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/28/en-cote-d-ivoire-premier-pays-producteur-au-monde-l-avenir-du-cacao-menace-par-le-rechauffement-climatique_6826053_3212.html",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Tiakola annule sa tournée africaine après la mort de 21 personnes avant son concert",
-      "summary": "À Yaoundé, une bousculade a éclaté aux abords du stade militaire avant le concert du rappeur Tiakola. Le bilan officiel est de 21 morts et 31 blessés, certains sont dans un état critique. Des défaillances d'organisation sont dénoncées.",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261227-tiakola-annule-sa-tourn%C3%A9e-africaine-apr%C3%A8s-la-mort-de-21-personnes-avant-son-concert",
+      "title": "L'ambassadrice de Cuba en France dénonce l'agression militaire des États-Unis",
+      "summary": "L’ambassadrice de Cuba en France, Yurielkys Sarduy-Martinez, était l’invitée de France 24 ce 28 décembre 2026, alors que les États-Unis viennent de frapper l’île. Elle dénonce une « agression militaire » illégale contre un État souverain, m…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-l-ambassadrice-de-cuba-en-france-d%C3%A9nonce-l-agression-militaire-des-%C3%A9tats-unis",
       "published": "Il y a 1 h"
     },
     {
@@ -26,9 +56,9 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Guerre en Ukraine : la russie frappe Kiev en plein jour, au moins un mort",
-      "summary": "Une frappe aérienne russe a tué une personne dans la capitale ukrainienne dimanche, en plein jour, ont annoncé les autorités municipales. L'Ukraine a, elle, visé une usine fabriquant des composants pour l'armée russe avec ses missiles balis…",
-      "link": "https://www.france24.com/fr/europe/20261227-guerre-ukraine-russie-frappe-kiev-en-plein-jour-mort-arm%C3%A9e-missiles-balistiques-escalade",
+      "title": "Cuba–États-Unis : jusqu'où Donald Trump peut-il aller ?",
+      "summary": "Thomas Posado, maître de conférences en civilisation latino-américaine à l’Université de Rouen, estime que la marge de manœuvre de Cuba face aux États-Unis est très limitée. Des négociations sont engagées depuis plusieurs mois, mais elles a…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261228-cuba%E2%80%93%C3%A9tats-unis-jusqu-o%C3%B9-donald-trump-peut-il-aller",
       "published": "Il y a 1 h"
     },
     {
@@ -36,69 +66,59 @@
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Présidentielle en Serbie : la Liste étudiante revendique la victoire de son candidat Radomir Saicic",
+      "title": "🔴 En direct : le président Miguel Diaz-Canel affirme que Cuba fera tout pour éviter une escalade militaire",
       "summary": "",
-      "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-      "published": "Il y a 2 h"
+      "link": "https://www.france24.com/fr/am%C3%A9riques/20261228-en-direct-trump-annonce-avoir-lanc%C3%A9-frappe-pr%C3%A9cision-la-havane-cuba",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Serbie : la Liste étudiante revendique la victoire, son candidat Radomir Saicic élu président",
-      "summary": "Le candidat de la Liste étudiante, Radomir Saicic, a remporté dimanche l'élection présidentielle en Serbie, selon le mouvement arrivé au Parlement en novembre. Malgré une faible participation (31,8 % ‌à 19 h), Radomir Saicic \"a remporté 86,…",
-      "link": "https://www.france24.com/fr/europe/20261227-serbie-la-liste-%C3%A9tudiante-revendique-la-victoire-son-candidat-radomir-saicic-%C3%A9lu-pr%C3%A9sident",
-      "published": "Il y a 2 h"
+      "title": "En Nouvelle-Calédonie, des centaines de convives réunis pour un réveillon solidaire",
+      "summary": "En Nouvelle-Calédonie, près de 300 convives ont participé au réveillon solidaire de Noël. Depuis huit ans, le \"bougna du cœur\" rassemble des familles de toute l'agglomération de la Vallée-du-Tir. Au menu : des dizaines de bougnas, l'embléma…",
+      "link": "https://www.france24.com/fr/%C3%A9missions/outre-mer/20261228-nouvelle-cal%C3%A9donie-centaines-convives-r%C3%A9unis-r%C3%A9veillon-solidaire",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "rfi-0",
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
+      "summary": "La province canadienne se rêvait en grande puissance nord-américaine de l’industrie des batteries, mais des investissements ratés et le ralentissement de la demande mondiale pour les voitures électriques ont eu raison de ces ambitions.",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/28/batteries-electriques-au-quebec-le-reve-industriel-tourne-au-fiasco_6826046_3234.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Serbie: le candidat des étudiants Radomir Saicic donné vainqueur de l'élection présidentielle",
-      "summary": "La Liste étudiante a revendiqué dimanche 27 décembre la victoire à l'élection présidentielle serbe de son candidat, le professeur de chimie Radomir Saicic. Après le dépouillement de plus des deux tiers des bulletins, le candidat récolte plu…",
-      "link": "https://www.rfi.fr/fr/europe/20261227-pr%C3%A9sidentielle-en-serbie-le-candidat-des-%C3%A9tudiants-radomir-saicic-revendique-la-victoire",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "La Grande-Motte : une fillette de 7 ans meurt après avoir été projetée d'un manège",
-      "summary": "Une petite fille de 7 ans est morte ce dimanche 27 décembre à La Grande-Motte. Elle aurait chuté d’un manège. La personne chargée de la sécurité a été placée en garde à vue, tout comme le propriétaire du manège.",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/la-grande-motte-une-fillette-de-7-ans-meurt-apres-avoir-ete-projetee-d-un-manege_8346293.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
+      "title": "Cuba: presque 70 ans de tentatives américaines pour faire tomber le régime",
+      "summary": "Alors que le président des États-Unis, Donald Trump, multiplie les menaces à l'encontre de Cuba et annonce avoir lancé des frappes « de précision », retour sur plus d'un demi-siècle de tentatives de Washington pour déloger le pouvoir commun…",
+      "link": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261228-cuba-presque-70-ans-de-tentatives-am%C3%A9ricaines-pour-faire-tomber-le-r%C3%A9gime",
+      "published": "Il y a 4 h"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
-      "summary": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
-      "link": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "En Ukraine, trois morts dans une frappe russe à Zaporijjia",
+      "summary": "La frappe a détruit une maison et en a endommagé plusieurs autres, déclenchant un incendie qui a pu être éteint.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-trois-morts-dans-une-frappe-russe-a-zaporijjia_8346758.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
-      "summary": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
-      "link": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "rfi-3",
+      "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Cuba: l'alliance Caricom se propose comme médiateur «diplomatique» dans la crise avec les États-Unis",
-      "summary": "Tandis que Washington fait peser la menace d'une intervention militaire sur l'état insulaire, l'organisation caribéenne a proposé dimanche 27 décembre d'intervenir dans la crise afin de « désamorcer les tensions ». Elle fait part de ses pré…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261227-cuba-l-alliance-caricom-se-propose-comme-m%C3%A9diateur-diplomatique-dans-la-crise-avec-les-%C3%A9tats-unis",
+      "title": "DIRECT - Frappes américaines sur Cuba: le président cubain dénonce une «attaque injustifiée»",
+      "summary": "Le président ⁠états-unien Donald Trump a annoncé lundi que l'armée ⁠américaine ​a mené ​une frappe « de précision » contre Cuba, détruisant toutes ​les ‌armes offensives ⁠de l'île. Alors que le chef de l'État américain a dit ne pas prévoir …",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump",
       "published": "Il y a 5 h"
     },
     {
@@ -106,50 +126,40 @@
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An ?",
-      "summary": "Une vague de températures froides s'imposera en cette fin d'année 2026, avec de la neige \"possible\" à l'aube du jour de l'An, sur les hauteurs et les côtes de la Manche.",
-      "link": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences",
-      "summary": "Alors qu’une pollution naturelle au manganèse rend le peu d’eau disponible impropre à la consommation dans 41 villages de ce département français, le tribunal administratif a rejeté une requête qui visait à interrompre le chantier à Ironi B…",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/27/crise-de-l-eau-a-mayotte-la-reprise-autorisee-des-travaux-de-l-usine-de-dessalement-ne-repond-pas-aux-urgences_6825882_823448.html",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
-      "summary": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon.",
-      "link": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-      "published": "Il y a 10 h"
+      "title": "Faux billets, argent réclamé par des militaires chargés de la sécurité… Les premiers éléments de l'enquête après la bousculade mortelle au concert de Tiakola au Cameroun",
+      "summary": "Le bilan de la bousculade survenue samedi soir à Yaoundé avant un concert du rappeur français s'est alourdi à 21 morts. Des questions autour de la sécurité et de faux billets sont étudiées par les enquêteurs.",
+      "link": "https://www.franceinfo.fr/monde/afrique/cameroun/faux-billets-argent-reclame-par-des-militaires-charges-de-la-securite-les-premiers-elements-de-l-enquete-apres-la-bousculade-mortelle-au-concert-de-tiakola-au-cameroun_8346686.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "« Le consommateur croit acquérir un pain de meilleure qualité, alors qu’en réalité il est trompé »",
-      "summary": "Dans une tribune au « Monde », un collectif d’artisans et de chercheurs défend la fabrication du pain à base de levain 100 % naturel. Ils regrettent que le décret de 1993 autorise à désigner pareillement des produits fabriqués à grand renfo…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/27/le-consommateur-croit-acquerir-un-pain-de-meilleure-qualite-alors-qu-en-realite-il-est-trompe_6825870_3232.html",
-      "published": "Il y a 11 h"
+      "title": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+      "summary": "A compter du 1ᵉʳ janvier, l’Union européenne arrêtera d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui entraînera une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur u…",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+      "summary": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté d’imposer la transparence s’est étiolée.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+      "published": "Il y a 7 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - Liban: le Hezbollah promet de «dangereuses conséquences» après la mort de son commandant",
-      "summary": "L'armée israélienne a procédé dimanche 27 décembre à des frappes dans l'est du Liban. Cet appel intervient après l'annonce par Israël, dans la nuit de samedi à dimanche, de la mort de Bilal Abou Issa, haut responsable militaire du mouvement…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est",
-      "published": "Il y a 14 h"
+      "title": "DIRECT - Interdite de territoire au Bangladesh, l'ex-Première ministre Sheikh Hasina promet de revenir «le mois prochain»",
+      "summary": "L'ex-Première ministre du Bangladesh dit s'être vu refuser l'entrée sur le territoire ce lundi 28 décembre, après plus de deux ans d'exil en Inde. Condamnée à mort par contumace, elle s'exposait à une arrestation immédiate à son arrivée. Sh…",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261228-direct-le-bangladesh-en-%C3%A9tat-d-alerte-avant-le-retour-annonc%C3%A9-de-l-ex-premi%C3%A8re-ministre-sheikh-hasina",
+      "published": "Il y a 9 h"
     },
     {
       "id": "vert-0",
@@ -159,17 +169,7 @@
       "title": "Vert grandit et vous présente ses nouvelles plumes",
       "summary": "Ces dernières semaines, Vert a accueilli cinq nouvelles recrues au sein de son équipe. On fait les présentations.",
       "link": "https://vert.eco/vert-vous-parle/vert-grandit-et-vous-presente-ses-nouvelles-plumes/",
-      "published": "Il y a 16 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Pierre Rigaux, un naturaliste en mission contre les chasses à courre",
-      "summary": "Depuis plus de deux ans, le militant écologiste filme les pratiques du rallye de Fontainebleau lors de face-à-face tendus, avant de poster les vidéos sur les réseaux sociaux. Sa pétition appelant à abolir la vénerie, lancée le 3 novembre su…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/27/pierre-rigaux-un-naturaliste-en-mission-contre-les-chasses-a-courre_6825692_3244.html",
-      "published": "Il y a 17 h"
+      "published": "Il y a 1 j"
     },
     {
       "id": "vert-1",
@@ -179,7 +179,7 @@
       "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
       "summary": "Le Rassemblement national se targue de défendre la cause animale. Et Marine Le Pen s’affiche avec veau, brebis et chatons. Une instrumentalisation pour mieux servir les ambitions et l’idéologie du parti d’extrême droite.",
       "link": "https://vert.eco/chaleurs-actuelles/marine-le-pen-aime-les-chats-mais-le-rn-vote-pour-lelevage-intensif-lextreme-droite-est-elle-vraiment-lamie-des-animaux/",
-      "published": "Il y a 1 j"
+      "published": "Il y a 2 j"
     },
     {
       "id": "vert-2",
@@ -189,7 +189,7 @@
       "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
       "summary": "L’année 2026 a été marquée par une actualité souvent défavorable à l’environnement. Mais, à Vert, on cherche toujours à mettre en avant les bonnes nouvelles. À l’aube de la nouvelle année et pour aborder les fêtes de joyeuse humeur, on vous…",
       "link": "https://vert.eco/biodiversite/victoire-face-au-cadmium-recul-de-la-deforestation-grand-tetras-protege-100-bonnes-nouvelles-pour-lecologie-en-2026/",
-      "published": "Il y a 2 j"
+      "published": "Il y a 3 j"
     },
     {
       "id": "vert-3",
@@ -199,7 +199,7 @@
       "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
       "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à …",
       "link": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
-      "published": "Il y a 3 j"
+      "published": "Il y a 4 j"
     },
     {
       "id": "bonpote-0",
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 9 j"
+      "published": "Il y a 10 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 11 j"
+      "published": "Il y a 12 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 13 j"
+      "published": "Il y a 14 j"
     }
   ]
 }
