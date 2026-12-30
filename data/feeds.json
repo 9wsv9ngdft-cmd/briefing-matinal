@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-30T11:31:54.028303Z",
+  "updated_at": "2026-12-30T12:38:54.533807Z",
   "items": [
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Face à la \"vague de cyberattaques\" en France, Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l'Etat\"",
+      "summary": "Le Premier ministre a reconnu mercredi que \"l'intelligence artificielle permet désormais une industrialisation des attaques qui met à rude épreuve nos capacités de cyberdéfense, comme celles de nos partenaires étrangers\".",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-ampleur-et-une-intensite-sans-precedent-face-a-la-vague-de-cyberattaques-en-france-sebastien-lecornu-promet-d-accelerer-la-securisation-des-systemes-informatiques-existants-de-l-etat_8349866.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba",
+      "summary": "Donald Trump a défendu ​mardi soir sa décision d'attaquer Cuba promettant, lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine, d'éradiquer le communisme dans la région et de \"libérer\" l'île caraïbéenne.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-trump-au-c%C3%B4t%C3%A9-d-alli%C3%A9s-d-am%C3%A9rique-latine-promet-de-lib%C3%A9rer-cuba",
+      "published": "Il y a 37 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Tchad-Niger : une relation de voisinage marquée par le soupçon, sur fond de crise sécuritaire",
+      "summary": "Après l'attaque meurtrière menée jeudi dernier par Boko Haram au Tchad, qui a coûté la vie à 56 soldats, le président Mahamat Idriss Déby a affirmé que les assaillants étaient venus du Niger. De quoi enflammer un peu plus les tensions déjà …",
+      "link": "https://www.france24.com/fr/afrique/20261230-tchad-niger-relation-voisinage-marqu%C3%A9e-soup%C3%A7on-fond-crise-s%C3%A9curitaire",
+      "published": "Il y a 43 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages",
+      "summary": "À un peu plus de trois mois de l’élection présidentielle de 2027, les candidats multiplient les déplacements et les rencontres avec les élus pour obtenir les 500 parrainages indispensables à leur candidature.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-pr%C3%A9sidentielle-2027-les-candidats-%C3%A0-la-recherche-des-500-parrainages",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Une partie du Brésil accablée par une étouffante vague de chaleur",
+      "summary": "Les fortes températures, situées entre 5 °C et 7 °C au-dessus des normales de saison, devraient durer jusqu’au 7 janvier. Le phénomène, dû à un blocage atmosphérique, est amplifié par le changement climatique et El Niño, particulièrement in…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/30/une-partie-du-bresil-accablee-par-une-etouffante-vague-de-chaleur_6826581_3244.html",
+      "published": "Il y a 1 h"
+    },
     {
       "id": "rfi-2",
       "source": "RFI",
@@ -9,17 +59,17 @@
       "title": "En 2026, la Chine a battu un record de lancements spatiaux avec 99 fusées",
       "summary": "En 2026, la Chine a envoyé 99 fusées dans l’espace – dont une grande partie est du spatial commercial –, un chiffre record. Grâce au soutien des autorités, les entreprises chinoises font tout pour rattraper leur retard vis-à-vis des géants …",
       "link": "https://www.rfi.fr/fr/asie-pacifique/20261230-en-2026-la-chine-a-battu-un-record-de-lancements-spatiaux-avec-99-fus%C3%A9es",
-      "published": "Il y a 18 min"
+      "published": "Il y a 1 h"
     },
     {
-      "id": "france24-0",
+      "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
       "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
       "summary": "Le président américain ⁠Donald Trump a défendu mardi soir sa décision d'attaquer Cuba, décriée par des dirigeants à travers le monde, promettant lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine d'éradiquer le co…",
       "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
-      "published": "Il y a 23 min"
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-2",
@@ -29,46 +79,6 @@
       "title": "Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
       "summary": "Lié au gang de La Brise de mer, le Bastiais, tué mardi, était mis en cause dans une dizaine d'affaires criminelles. Il comptait de nombreuses condamnations pour des vols à main armée, des évasions et un meurtre.",
       "link": "https://www.franceinfo.fr/faits-divers/qui-etait-joseph-menconi-visage-du-grand-banditisme-corse-assassine-a-cannes_8349569.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 28 min"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d'année",
-      "summary": "Entre le développement d'IA spécialisées en cyberattaques, la découverte régulière de failles de sécurité critiques et la persistance de vulnérabilités élémentaires, tous les ingrédients sont réunis pour un raz-de-marée de piratages. Et ce …",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 40 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
-      "summary": "La Turquie a confirmé, mercredi, avoir renoncé à son système de défense antimissile russe S-400, dont l'achat en 2017 avait provoqué la colère de Washington. En représailles, les États-Unis avaient exclu Ankara du programme d'avions de comb…",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
-      "published": "Il y a 58 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Guerre en Ukraine :  Kiev attaquée quelques heures avant la trêve de nouvel an",
-      "summary": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve de nouvel a…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
-      "summary": "La communauté internationale a exhorté les États-Unis à s'abstenir de toute nouvelle attaque contre Cuba, mardi à l'ONU, quand Washington, isolé, a insisté sur la \"menace militaire\" que représente à ses yeux l'île communiste.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
       "published": "Il y a 1 h"
     },
     {
@@ -79,7 +89,7 @@
       "title": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
       "summary": "Le souverain pontife, de nationalité américaine, a également appelé au \"respect de la souveraineté nationale\", deux jours après les frappes des Etats-Unis sur l'île.",
       "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "vert-0",
@@ -89,27 +99,27 @@
       "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
       "summary": "Forêt parée. Ce mercredi, la loi anti-déforestation importée entre enfin en vigueur dans l’Union européenne. Une très bonne nouvelle pour les ONG environnementales, même si certains secteurs ont été exemptés.",
       "link": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
-      "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rap…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
+      "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+      "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rap…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
       "title": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
       "summary": "Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas issues de parcelles déboisées après 2020. Une vaste entreprise de traçabilité aussi méticule…",
       "link": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
-      "published": "Il y a 1 h"
+      "published": "Il y a 2 h"
     },
     {
       "id": "franceinfo-1",
@@ -119,7 +129,7 @@
       "title": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
       "summary": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "vert-1",
@@ -129,7 +139,7 @@
       "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
       "summary": "La commune de Sant’Angelo Limosano, dans le sud de l’Italie, devient la première municipalité européenne à reconnaître des droits écologiques aux abeilles. Une quarantaine d’autres villes doivent suivre. Une initiative qui entend faire évol…",
       "link": "https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "rfi-1",
@@ -139,17 +149,17 @@
       "title": "Irak: Saddam Hussein, l'ami des grandes puissances devenu l'ennemi à abattre",
       "summary": "Il y a 20 ans, Saddam Hussein était mis à mort par pendaison. À la tête de l'Irak durant plus de deux décennies, il aura connu les honneurs des grandes puissances, des États-Unis en particulier, avant de devenir un monstre à abattre.",
       "link": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre",
-      "published": "Il y a 5 h"
+      "published": "Il y a 6 h"
     },
     {
-      "id": "lemonde_planete-2",
+      "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
       "summary": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Chaleur humaine »",
       "link": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "rfi-0",
@@ -159,16 +169,6 @@
       "title": "DIRECT - Frappes états-uniennes sur Cuba: Washington affirme être en pourparlers avec La Havane",
       "summary": "Le président états-unien Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la communauté inte…",
       "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
-      "summary": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
       "published": "Il y a 7 h"
     },
     {
@@ -179,7 +179,7 @@
       "title": "DIRECT - En Russie, au moins une dizaine de morts dans une frappe ukrainienne dans la région de Koursk",
       "summary": "Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes sont égalem…",
       "link": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
-      "published": "Il y a 12 h"
+      "published": "Il y a 13 h"
     },
     {
       "id": "vert-2",
