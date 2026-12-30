@@ -1,178 +1,198 @@
 {
-  "updated_at": "2026-12-29T21:46:07.973061Z",
+  "updated_at": "2026-12-30T11:31:54.028303Z",
   "items": [
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
-      "summary": "Le Conseil de sécurité des Nations unies s'est réuni en urgence ce mardi après les frappes américaines sur Cuba. Mais que peut réellement faire cette institution quand le pays à l'origine de l'intervention militaire dispose lui-même d'un dr…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
-      "published": "Il y a 53 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-      "summary": "Pour justifier les frappes du 28 décembre sur Cuba, Donald Trump a partagé des images décontextualisées de drones cubains. Selon le secrétaire d'État américain Marco Rubio, le programme de drones du régime \"représentait une menace pour la s…",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
-      "published": "Il y a 1 h"
-    },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Congo-Brazzaville: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
-      "summary": "Au Congo-Brazzaville, le général Jean-Marie Michel Mokoko et André Okombi Salissa, deux des principaux opposants du pays, sont libres, a confirmé à RFI ce 29 décembre l'un de leurs avocats, maître Yvon Éric Ibouanga. Détenus respectivement …",
-      "link": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
-      "published": "Il y a 1 h"
+      "title": "En 2026, la Chine a battu un record de lancements spatiaux avec 99 fusées",
+      "summary": "En 2026, la Chine a envoyé 99 fusées dans l’espace – dont une grande partie est du spatial commercial –, un chiffre record. Grâce au soutien des autorités, les entreprises chinoises font tout pour rattraper leur retard vis-à-vis des géants …",
+      "link": "https://www.rfi.fr/fr/asie-pacifique/20261230-en-2026-la-chine-a-battu-un-record-de-lancements-spatiaux-avec-99-fus%C3%A9es",
+      "published": "Il y a 18 min"
     },
     {
-      "id": "france24-2",
+      "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-      "summary": "Joseph Menconi, figure du grand banditisme corse, a été abattu mardi au volant de sa voiture à Cannes dans un règlement de comptes qui a également fait un blessé, a-t-on appris auprès du procureur de Grasse, Eric Camous.",
-      "link": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
-      "published": "Il y a 2 h"
+      "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun",
+      "summary": "Le président américain ⁠Donald Trump a défendu mardi soir sa décision d'attaquer Cuba, décriée par des dirigeants à travers le monde, promettant lors d'un sommet en Floride auquel participaient des alliés d'Amérique latine d'éradiquer le co…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-frappes-sur-cuba-les-alli%C3%A9s-de-donald-trump-font-front-commun",
+      "published": "Il y a 23 min"
     },
     {
       "id": "franceinfo-2",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
-      "summary": "A l'issue de leur garde à vue, la gérante du manège, son conjoint et une employée mineure ont été mis en examen, annonce le parquet. Les deux adultes sont placés sous contrôle judiciaire.",
-      "link": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
-      "summary": "L'heure est au recueillement au Cameroun. Les familles des 21 victimes de la bousculade survenue alors d’un concert de l’artiste franco-congolais Tiakola sont sous le choc. Alors que le gouvernement camerounais affirme que les organisateurs…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Bunker, réservoirs d'eau, groupes électrogènes... Les travaux dans la villa de Sam Altman alimentent les fantasmes sur une apocalypse liée à l'IA",
-      "summary": "Selon la presse américaine, le dirigeant d'OpenAI fait installer dans sa résidence californienne des équipements permettant l'autonomie énergétique. Une nouvelle qui alimente les spéculations sur les dégâts que causerait le développement in…",
-      "link": "https://www.franceinfo.fr/internet/bunker-reservoirs-d-eau-groupes-electrogenes-les-travaux-dans-la-villa-de-sam-altman-alimentent-les-fantasmes-sur-une-apocalypse-liee-a-l-ia_8348612.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "En Israël, Benyamin Nétanyahou refuse de quitter la résidence officielle du Premier ministre, invoquant des travaux de sécurisation de sa maison privée",
-      "summary": "Désormais retourné dans les rangs de l'opposition, le leader du Likoud devait normalement quitter les lieux le 10 janvier pour permettre à son successeur, Gadi Eisenkot, de s'y installer.",
-      "link": "https://www.franceinfo.fr/monde/israel/en-israel-benyamin-netanyahou-refuse-de-quitter-la-residence-officielle-du-premier-ministre-invoquant-des-travaux-de-securisation-de-sa-maison-privee_8348333.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "Qui était Joseph Menconi, visage du grand banditisme corse assassiné à Cannes ?",
+      "summary": "Lié au gang de La Brise de mer, le Bastiais, tué mardi, était mis en cause dans une dizaine d'affaires criminelles. Il comptait de nombreuses condamnations pour des vols à main armée, des évasions et un meurtre.",
+      "link": "https://www.franceinfo.fr/faits-divers/qui-etait-joseph-menconi-visage-du-grand-banditisme-corse-assassine-a-cannes_8349569.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 28 min"
     },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "De quels moyens militaires dispose réellement Cuba face aux frappes américaines ?",
-      "summary": "Donald Trump justifie les frappes du lundi à La Havane par la menace des drones cubains. Pourtant, face à une armée cubaine vieillissante et peu équipée cette attaque interroge.",
-      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/de-quels-moyens-militaires-dispose-reellement-cuba-face-aux-frappes-americaines_8348597.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
+      "title": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d'année",
+      "summary": "Entre le développement d'IA spécialisées en cyberattaques, la découverte régulière de failles de sécurité critiques et la persistance de vulnérabilités élémentaires, tous les ingrédients sont réunis pour un raz-de-marée de piratages. Et ce …",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 40 min"
     },
     {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "L'Ukraine et la Russie annoncent un nouvel échange de 1400 prisonniers",
-      "summary": "C'est un nouvel échange de prisonniers entre la Russie et l'Ukraine. La nouvelle était attendue, mais elle a été confirmée par Kiev et Moscou. L'échange doit avoir lieu mercredi 30 décembre. Au total, ce sont 700 prisonniers de chaque camp,…",
-      "link": "https://www.rfi.fr/fr/europe/20261229-l-ukraine-et-la-russie-annoncent-un-nouvel-%C3%A9change-de-700-prisonniers",
-      "published": "Il y a 8 h"
+      "title": "La Turquie renonce aux S-400 russes, à l'origine d'un différend avec Washington",
+      "summary": "La Turquie a confirmé, mercredi, avoir renoncé à son système de défense antimissile russe S-400, dont l'achat en 2017 avait provoqué la colère de Washington. En représailles, les États-Unis avaient exclu Ankara du programme d'avions de comb…",
+      "link": "https://www.france24.com/fr/asie-pacifique/20261230-la-turquie-renonce-aux-s-400-russes-%C3%A0-l-origine-d-un-diff%C3%A9rend-avec-washington",
+      "published": "Il y a 58 min"
     },
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Les trafics d’animaux sauvages, de plantes, d’ivoire et de coraux en expansion, selon les douanes françaises",
-      "summary": "Cent trente-neuf pays, dont la France, ont participé à la dixième édition de l’opération « Thunder » entre les 15 septembre et 15 octobre, organisée par l’Organisation mondiale des douanes et Interpol.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/29/les-trafics-d-animaux-sauvages-de-plantes-d-ivoire-et-de-coraux-en-expansion-selon-les-douanes-francaises_6826243_3244.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Le réchauffement climatique dépassera 1,5 °C mais cet objectif ne doit pas être perdu de vue",
-      "summary": "Puisque la limite fixée par l’accord de Paris va être franchie, une des options consisterait à limiter la durée et l’ampleur du dépassement, puis à retirer progressivement du carbone de l’atmosphère. Un modèle qui permet aux responsables po…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/29/le-rechauffement-climatique-depassera-1-5-c-mais-cet-objectif-ne-doit-pas-etre-perdu-de-vue_6826227_3232.html",
-      "published": "Il y a 12 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "COP31 : « Un consensus entre près de 200 pays paraissant hors d’atteinte, il faut avancer avec ceux qui le veulent »",
-      "summary": "L’échec des négociations climatiques, en novembre, tient au blocage de pays qui espèrent poursuivre l’extraction pétrolière, ou miser sur les technologies de capture du CO₂. Trois économistes appellent, dans une tribune au « Monde », à forg…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/29/cop31-un-consensus-entre-pres-de-200-pays-paraissant-hors-d-atteinte-il-faut-avancer-avec-ceux-qui-le-veulent_6826226_3232.html",
-      "published": "Il y a 12 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "Pourquoi le Canada est l’autre victime des frappes américaines sur Cuba",
-      "summary": "Les frappes américaines sur Cuba ajoutent à l'incertitude pour des centaines de travailleurs canadiens. Contrairement aux États-Unis, le Canada n'a jamais rompu ses relations diplomatiques avec Cuba après la révolution castriste. Il s'est m…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-pourquoi-le-canada-est-l-autre-victime-des-frappes-am%C3%A9ricaines-sur-cuba",
-      "published": "Il y a 13 h"
+      "title": "Guerre en Ukraine :  Kiev attaquée quelques heures avant la trêve de nouvel an",
+      "summary": "Des frappes russes sur Kiev et sa région ont fait un mort et deux blessés mercredi matin, quelques heures après une mise en garde du président ukrainien, Volodymyr Zelensky, contre une attaque massive de la Russie avant la trêve de nouvel a…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-guerre-en-ukraine-kiev-attaqu%C3%A9e-quelques-heures-avant-la-tr%C3%AAve-de-nouvel-an",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque",
+      "summary": "La communauté internationale a exhorté les États-Unis à s'abstenir de toute nouvelle attaque contre Cuba, mardi à l'ONU, quand Washington, isolé, a insisté sur la \"menace militaire\" que représente à ses yeux l'île communiste.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261230-cuba-%C3%A0-l-onu-les-%C3%A9tats-unis-exhort%C3%A9s-%C3%A0-s-abstenir-de-toute-nouvelle-attaque",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Frappes américaines à Cuba : le pape appelle à un \"dialogue constructif\" entre les deux pays",
+      "summary": "Le souverain pontife, de nationalité américaine, a également appelé au \"respect de la souveraineté nationale\", deux jours après les frappes des Etats-Unis sur l'île.",
+      "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/direct-frappes-americaines-a-cuba-les-etats-unis-sont-en-pourparlers-avec-l-ile-affirme-donald-trump_8349407.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Le grand bêtisier écolo de l’année 2026",
-      "summary": "Des oiseaux incapables de voler qui s’envoient enfin en l’air, des jets privés «écolos» et un hôtel sur la Lune… l’actualité nous a réservé quelques surprises cette année. Avant de basculer en 2027, Vert revient sur les informations les plu…",
-      "link": "https://vert.eco/climat/le-grand-betisier-ecolo-de-lannee-2026/",
-      "published": "Il y a 15 h"
+      "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
+      "summary": "Forêt parée. Ce mercredi, la loi anti-déforestation importée entre enfin en vigueur dans l’Union européenne. Une très bonne nouvelle pour les ONG environnementales, même si certains secteurs ont été exemptés.",
+      "link": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
+      "published": "Il y a 1 h"
     },
     {
-      "id": "lemonde_planete-3",
+      "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-      "summary": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles …",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-      "published": "Il y a 16 h"
+      "title": "Recyclage textile : le gouvernement fixe un objectif de 165 000 tonnes de vêtements à traiter par an d’ici cinq ans ; le secteur dénonce des buts « disproportionnés »",
+      "summary": "Le nouveau cahier des charges prévoit un « objectif de réduction de 35 % », à l’horizon 2031, de la quantité des déchets issus des textiles d’habillement, chaussures et linge de maison « ne faisant pas l’objet d’une collecte séparée par rap…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/30/recyclage-textile-le-gouvernement-fixe-un-objectif-de-165-000-tonnes-de-vetements-a-traiter-par-an-d-ici-cinq-ans-le-secteur-denonce-des-buts-disproportionnes_6826572_3244.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En Côte d’Ivoire, la filière cacao sommée de s’adapter aux normes européennes contre la déforestation",
+      "summary": "Les producteurs ivoiriens exportant du cacao vers l’Union européenne devront désormais veiller à ce que les fèves mises sur le marché ne soient pas issues de parcelles déboisées après 2020. Une vaste entreprise de traçabilité aussi méticule…",
+      "link": "https://www.lemonde.fr/afrique/article/2026/12/30/en-cote-d-ivoire-la-filiere-cacao-sommee-de-s-adapter-aux-normes-europeennes-contre-la-deforestation_6826571_3212.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+      "summary": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
+      "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "vert-1",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
+      "summary": "La commune de Sant’Angelo Limosano, dans le sud de l’Italie, devient la première municipalité européenne à reconnaître des droits écologiques aux abeilles. Une quarantaine d’autres villes doivent suivre. Une initiative qui entend faire évol…",
+      "link": "https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Irak: Saddam Hussein, l'ami des grandes puissances devenu l'ennemi à abattre",
+      "summary": "Il y a 20 ans, Saddam Hussein était mis à mort par pendaison. À la tête de l'Irak durant plus de deux décennies, il aura connu les honneurs des grandes puissances, des États-Unis en particulier, avant de devenir un monstre à abattre.",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
+      "summary": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Chaleur humaine »",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
+      "published": "Il y a 6 h"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - Frappes américaines à Cuba: des ONG dénoncent l'arrestation de plusieurs opposants après l'attaque",
-      "summary": "Au lendemain des frappes américaines menées sur Cuba, lundi 28 décembre 2026, le Conseil de sécurité de l'ONU s'est réuni en urgence à New York. Cuba a accusé les États-Unis de « compromettre gravement la sécurité régionale et international…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-frappes-am%C3%A9ricaines-sur-cuba-le-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-tiendra-une-r%C3%A9union-d-urgence",
-      "published": "Il y a 16 h"
+      "title": "DIRECT - Frappes états-uniennes sur Cuba: Washington affirme être en pourparlers avec La Havane",
+      "summary": "Le président états-unien Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la communauté inte…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
+      "published": "Il y a 6 h"
     },
     {
-      "id": "vert-1",
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
+      "summary": "A compter du 30 décembre, le règlement européen contre la « déforestation importée » entre en vigueur, après deux ans de reports et d’allègements arrachés sous la pression de la droite européenne et de plusieurs pays producteurs.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/30/l-europe-ferme-une-partie-de-ses-marches-aux-produits-issus-de-terres-deforestees-une-mesure-phare-du-pacte-vert_6826484_3244.html",
+      "published": "Il y a 7 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "DIRECT - En Russie, au moins une dizaine de morts dans une frappe ukrainienne dans la région de Koursk",
+      "summary": "Des frappes russes ont fait au moins un mort et plusieurs blessés en Ukraine dans la nuit du mardi 29 au mercredi 30 décembre 2026, à quelques heures de l'entrée en vigueur de la trêve du Nouvel An. Plusieurs villes ukrainiennes sont égalem…",
+      "link": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes",
+      "published": "Il y a 12 h"
+    },
+    {
+      "id": "vert-2",
+      "source": "Vert",
+      "sourceKey": "vert",
+      "category": "ecolo",
+      "title": "Le grand bêtisier écolo de l’année 2026",
+      "summary": "Des oiseaux incapables de voler qui s’envoient enfin en l’air, des jets privés «écolos» et un hôtel sur la Lune… l’actualité nous a réservé quelques surprises cette année. Avant de basculer en 2027, Vert revient sur les informations les plu…",
+      "link": "https://vert.eco/climat/le-grand-betisier-ecolo-de-lannee-2026/",
+      "published": "Il y a 1 j"
+    },
+    {
+      "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
@@ -182,26 +202,6 @@
       "published": "Il y a 1 j"
     },
     {
-      "id": "vert-2",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Vert grandit et vous présente ses nouvelles plumes",
-      "summary": "Ces dernières semaines, Vert a accueilli cinq nouvelles recrues au sein de son équipe. On fait les présentations.",
-      "link": "https://vert.eco/vert-vous-parle/vert-grandit-et-vous-presente-ses-nouvelles-plumes/",
-      "published": "Il y a 2 j"
-    },
-    {
-      "id": "vert-3",
-      "source": "Vert",
-      "sourceKey": "vert",
-      "category": "ecolo",
-      "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
-      "summary": "Le Rassemblement national se targue de défendre la cause animale. Et Marine Le Pen s’affiche avec veau, brebis et chatons. Une instrumentalisation pour mieux servir les ambitions et l’idéologie du parti d’extrême droite.",
-      "link": "https://vert.eco/chaleurs-actuelles/marine-le-pen-aime-les-chats-mais-le-rn-vote-pour-lelevage-intensif-lextreme-droite-est-elle-vraiment-lamie-des-animaux/",
-      "published": "Il y a 3 j"
-    },
-    {
       "id": "bonpote-0",
       "source": "Bon Pote",
       "sourceKey": "bonpote",
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 11 j"
+      "published": "Il y a 12 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 13 j"
+      "published": "Il y a 14 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 15 j"
+      "published": "Il y a 16 j"
     }
   ]
 }
