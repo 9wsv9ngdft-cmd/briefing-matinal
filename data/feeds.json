@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-30T23:17:35.227197Z",
+  "updated_at": "2026-12-31T01:33:22.111278Z",
   "items": [
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "summary": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire loca…",
+      "link": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "published": "Il y a 14 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba",
+      "summary": "\"Beaucoup d'incertitudes persistent pour les personnes qui veulent se rendre à Cuba\", constate Pierrick Leurent, correspondant pour France 24 à Miami. Il constate des signes annonciateurs d'une amélioration de la situation aérienne : une re…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Avant son départ, Antonio Guterres salue la Finul et appelle les Houthis à libérer les employés de l'ONU",
+      "summary": "Le secrétaire général de l'ONU Antonio Guterres a salué, mercredi, le travail de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève jeudi. Avant son départ de l'institution, il a exhorté les Houthis à libérer l…",
+      "link": "https://www.france24.com/fr/moyen-orient/20261230-avant-depart-antonio-guterres-salue-finul-appelle-houthis-yemen-liberer-employes-onu-nations-unies-mandat-liban-humanitaire",
+      "published": "Il y a 1 h"
+    },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
@@ -9,7 +39,7 @@
       "title": "Guerre en Ukraine : la trêve du Nouvel an entre Moscou et Kiev est entrée en vigueur",
       "summary": "La journée avant la trêve a été marquée par de nombreuses frappes. L'Ukraine comme la Russie ont par ailleurs annoncé leur intention de répliquer en cas de violation par la partie adverse.",
       "link": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-debut-de-la-treve-du-nouvel-an-entre-moscou-et-kiev_8350544.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 58 min"
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-3",
@@ -19,7 +49,7 @@
       "title": "France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
       "summary": "Le Conseil constitutionnel a validé mercredi 30 décembre 2026 la majeure partie du budget de l'État pour 2027. Il a en revanche intégralement censuré la « taxe lapin », pénalité financière pour les patients qui n'honorent pas leurs rendez-v…",
       "link": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-3",
@@ -29,47 +59,37 @@
       "title": "La ministre déléguée chargée de l'Apprentissage, Sabrina Roubache, a présenté sa démission à Emmanuel Macron",
       "summary": "La démission sera effective jeudi, annonce l'entourage d'Emmanuel Macron, confirmant une information du \"Parisien\".",
       "link": "https://www.franceinfo.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-a-emmanuel-macron_8350550.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
-      "summary": "Des dizaines de milliers de Mahamid, minorité arabe du Niger, ont fui le pays avant une échéance d'expulsion fixée au 31 décembre par les militaires au pouvoir, qui les réprime violemment en affirmant qu'ils soutiennent les jihadistes.",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
-      "summary": "",
-      "link": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "france24-2",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Cyberattaques : la France à la merci des pirates ?",
-      "summary": "Après le cadastre et le ministère de l'Intérieur, c'est au tour des sites internet de l'Assemblée nationale et des élections législatives d'être victimes d'une cyberattaque. Le Premier ministre, Sébastien Lecornu, évoque une vague de cybera…",
-      "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates",
-      "published": "Il y a 2 h"
+      "title": "Les Mahamid expulsés fuient le Niger alors que les frontières se ferment et que l'échéance approche",
+      "summary": "Des dizaines de milliers de Mahamid, minorité arabe du Niger, ont fui le pays avant une échéance d'expulsion fixée au 31 décembre par les militaires au pouvoir, qui les réprime violemment en affirmant qu'ils soutiennent les jihadistes.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261230-les-mahamid-expuls%C3%A9s-fuient-le-niger-alors-que-les-fronti%C3%A8res-se-ferment-et-que-l-%C3%A9ch%C3%A9ance-approche",
+      "published": "Il y a 4 h"
     },
     {
-      "id": "lemonde_planete-0",
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "🔴 Début de la trêve du Nouvel An après des frappes meurtrières entre l'Ukraine et la Russie",
+      "summary": "",
+      "link": "https://www.france24.com/fr/europe/20261230-d%C3%A9but-de-la-tr%C3%AAve-du-nouvel-an-entre-la-russie-et-l-ukraine-apr%C3%A8s-de-nouvelles-frappes-meurtri%C3%A8res",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "lemonde_planete-1",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
       "summary": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjour…",
       "link": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
-      "published": "Il y a 3 h"
+      "published": "Il y a 5 h"
     },
     {
       "id": "franceinfo-2",
@@ -79,17 +99,7 @@
       "title": "Le Conseil constitutionnel valide l'essentiel du budget de l'Etat et de la Sécu pour 2027, mais censure la taxe sur les rendez-vous médicaux non honorés",
       "summary": "La \"taxe lapin\" prévoyait de faire payer les Français pour les rendez-vous médicaux injustement manqués, mais cette disposition a été censurée.",
       "link": "https://www.franceinfo.fr/economie/budget/le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-etat-et-de-la-secu-pour-2027-mais-censure-la-taxe-sur-les-rendez-vous-medicaux-non-honores_8350412.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "🔴 L'essentiel du budget de l'État pour 2027 validé par le Conseil constitutionnel",
-      "summary": "",
-      "link": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel?utm_slink=f24.my%2FCMvP",
-      "published": "Il y a 4 h"
+      "published": "Il y a 6 h"
     },
     {
       "id": "rfi-1",
@@ -99,27 +109,27 @@
       "title": "Guerre en Ukraine: à qui profitent vraiment les trêves entre Kiev et Moscou?",
       "summary": "Des frappes meurtrières ont été lancées par la Russie et l’Ukraine à quelques heures seulement de la nouvelle trêve prévue entre les deux pays. Une pause des combats prévue à 21h (TU) ce mercredi 30 décembre, insuffisante aux yeux des autor…",
       "link": "https://www.rfi.fr/fr/europe/20261230-guerre-en-ukraine-%C3%A0-qui-profitent-vraiment-les-tr%C3%AAves-entre-kiev-et-moscou",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
-      "summary": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les instances qui permettraient d’avoir ces débats n’existent pas, déplore un collectif de méd…",
-      "link": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
-      "published": "Il y a 5 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
+      "title": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
+      "summary": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les instances qui permettraient d’avoir ces débats n’existent pas, déplore un collectif de méd…",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
+      "published": "Il y a 8 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
       "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
       "summary": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord…",
       "link": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 8 h"
     },
     {
       "id": "franceinfo-1",
@@ -129,17 +139,7 @@
       "title": "\"Une cyberattaque généralement anodine\", mais qui peut en cacher d'autres : qu'est-ce qu'un \"défaçage\", le piratage qui a touché le site de l'Assemblée nationale ?",
       "summary": "Ce type de cyberattaque, très visible, n'a généralement pas de conséquences pour les internautes et sert surtout à passer des messages politiques ou à marquer les esprits. Mais il peut cacher une infection plus grave.",
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-cyberattaque-generalement-anodine-mais-qui-peut-en-cacher-d-autres-qu-est-ce-qu-un-defacage-le-piratage-qui-a-touche-le-site-de-l-assemblee-nationale_8349947.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
-      "summary": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentiel exceptionnel dont les contraintes sont peu à peu levées.",
-      "link": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
-      "published": "Il y a 9 h"
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-0",
@@ -149,7 +149,7 @@
       "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
       "summary": "Forêt parée. Ce mercredi, la loi anti-déforestation importée entre enfin en vigueur dans l’Union européenne. Une très bonne nouvelle pour les ONG environnementales, même si certains secteurs ont été exemptés.",
       "link": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
-      "published": "Il y a 13 h"
+      "published": "Il y a 15 h"
     },
     {
       "id": "vert-1",
@@ -159,7 +159,7 @@
       "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
       "summary": "La commune de Sant’Angelo Limosano, dans le sud de l’Italie, devient la première municipalité européenne à reconnaître des droits écologiques aux abeilles. Une quarantaine d’autres villes doivent suivre. Une initiative qui entend faire évol…",
       "link": "https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/",
-      "published": "Il y a 14 h"
+      "published": "Il y a 17 h"
     },
     {
       "id": "rfi-2",
@@ -169,7 +169,7 @@
       "title": "DIRECT - Le président Miguel Diaz-Canel affirme que Cuba ne se rendra pas «face à l'empire»",
       "summary": "Donald Trump a affirmé mardi 29 décembre que les États-Unis menaient des « discussions extrêmement bonnes » avec Cuba après avoir bombardé le port de La Havane. Cela alors que la majeure partie de la communauté internationale exhorte Washin…",
       "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261230-direct-frappes-%C3%A9tats-uniennes-%C3%A0-cuba-washington-affirme-%C3%AAtre-en-pourparlers-avec-la-havane",
-      "published": "Il y a 17 h"
+      "published": "Il y a 20 h"
     },
     {
       "id": "rfi-0",
