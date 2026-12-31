@@ -1,94 +1,44 @@
 {
-  "updated_at": "2026-12-31T12:56:06.393634Z",
+  "updated_at": "2026-12-31T20:28:51.914101Z",
   "items": [
     {
-      "id": "franceinfo-3",
+      "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Nouvel An : Wallis-et-Futuna est le premier territoire français à basculer en 2027",
-      "summary": "Les îles Kiribati ont été le premier pays à passer à la nouvelle année. Elles ont été suivies par la Nouvelle-Zélande et les Fidji.",
-      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/direct-nouvel-an-la-republique-des-kiribati-et-la-nouvelle-zelande-parmi-les-premiers-pays-a-avoir-bascule-en-2027_8351315.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 min"
+      "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
+      "summary": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\".",
+      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 20 min"
     },
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "\"Virus du chameau\" : attention à ces intox sur un \"coronavirus mortel\" en Chine",
-      "summary": "Un mystérieux \"virus du chameau\" se propagerait en Chine, selon des publications vues des millions de fois. En réalité, trois cas de Mers, un virus connu depuis 2012, ont été confirmés, dont un mortel. Plusieurs vidéos censées illustrer cet…",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261231-virus-du-chameau-attention-%C3%A0-ces-intox-sur-un-coronavirus-mortel-en-chine",
-      "published": "Il y a 8 min"
+      "title": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
+      "summary": "",
+      "link": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-1",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Les célébrations du Nouvel An 2027 à travers le monde",
-      "summary": "Le Pacifique ouvre le bal des célébrations du Nouvel An, avant que la planète ne bascule progressivement en 2027 aux sons et lumières des feux d'artifice. Retrouvez en images, au fil des fuseaux horaires, le passage à la nouvelle année aux …",
-      "link": "https://www.france24.com/fr/asie-pacifique/20261231-les-c%C3%A9l%C3%A9brations-du-nouvel-an-2027-%C3%A0-travers-le-monde",
-      "published": "Il y a 30 min"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "France: Emmanuel Macron à l'heure de ses derniers vœux en tant que président de la République",
-      "summary": "Ce jeudi 31 décembre, Emmanuel Macron va prononcer à 20 heures ses derniers vœux aux Français. Au mois de mai, il quittera l’Élysée après l’élection de son successeur. Comment parlera-t-il de l’avenir de la France, alors que la campagne pré…",
-      "link": "https://www.rfi.fr/fr/france/20261231-france-emmanuel-macron-%C3%A0-l-heure-de-ses-derniers-v%C5%93ux-en-tant-que-pr%C3%A9sident-de-la-r%C3%A9publique",
-      "published": "Il y a 40 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Niger : les Mahamid sommés de quitter le pays avant le 31 décembre",
-      "summary": "🇳🇪 Au Niger, la communauté arabe Mahamid a jusqu’à ce 31 décembre pour quitter le pays. Accusée par le régime militaire de soutenir les groupes djihadistes, l’ultimatum qui leur est fixé arrive à expiration.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-niger-les-mahamid-somm%C3%A9s-de-quitter-le-pays-avant-le-31-d%C3%A9cembre",
-      "published": "Il y a 46 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Sénégal : le bouye et le bissap au cœur des douceurs de fin d'année",
-      "summary": "Et si, cette année, les pâtisseries des fêtes avaient un petit goût du Sénégal ? Il faudra désormais compter avec le bouye, le bissap ou encore la noix de cajou. De quoi donner un tout autre goût aux fêtes de fin d’année ! Une jeune pâtissi…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-s%C3%A9n%C3%A9gal-le-bouye-et-le-bissap-au-c%C5%93ur-des-douceurs-de-fin-d-ann%C3%A9e",
-      "published": "Il y a 46 min"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le site de Parcoursup indisponible, le cybercriminel derrière l'attaque contre le site de l'Assemble nationale revendique un vol de données",
-      "summary": "Parmi les données sensibles, franceinfo a repéré les identifiants d'une soixantaine d'administrateurs et de contributeurs, accompagnés de leurs clés d'authentification.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 58 min"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
-      "summary": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+      "title": "Le Soudan accuse l'Éthiopie de soutenir les paramilitaires du FSR",
+      "summary": "🇸🇩 Les tensions montent entre le Soudan et l’Éthiopie. Khartoum accuse Addis-Abeba de faciliter les incursions des paramilitaires des Forces de soutien rapide sur son territoire. Une escalade qui fait craindre une extension régionale du con…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-le-soudan-accuse-l-%C3%A9thiopie-de-soutenir-les-paramilitaires-du-fsr",
       "published": "Il y a 1 h"
     },
     {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat »",
-      "summary": "Le dirigeant des Nations unies, qui quitte ses fonctions jeudi 31 décembre, a fait de la question climatique un axe structurant de ses deux mandats. Un positionnement qui a contribué au blocage autour de sa succession, estime, dans un entre…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/fin-du-mandat-d-antonio-guterres-a-l-onu-certains-pays-ne-veulent-plus-d-un-secretaire-general-aussi-offensif-sur-la-question-du-climat_6826973_3244.html",
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Pneus enflammés et quartiers paralysés: à Beyrouth, le Hezbollah poursuit ses blocages",
+      "summary": "Au Liban, le mouvement populaire déclenché par le Hezbollah le 1er décembre pour protester contre des décisions judiciaires le visant a bouclé ce jeudi son premier mois de protestations et de pression sur le pouvoir politique et judiciaire …",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20261231-%C3%A0-beyrouth-le-hezbollah-provoque-blocages-et-embouteillages-pour-le-r%C3%A9veillon",
       "published": "Il y a 1 h"
     },
     {
@@ -96,60 +46,120 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - La Russie accuse l'Ukraine d'avoir violé la trêve du Nouvel An avec des attaques de drones et d'artillerie",
-      "summary": "La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve entrée en vigueur entre leurs forces pour le Nouvel An, rapportant des centaines d'attaques de drones et d'artillerie. Cette trêve de 48 heures entre l'Ukraine et la Ru…",
-      "link": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+      "title": "DIRECT - «Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+      "summary": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix a…",
+      "link": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
       "published": "Il y a 2 h"
     },
     {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Secrétariat général de l’ONU: Antonio Guterres, un défenseur affiché de l’Afrique mais qui a peu pesé sur son sort",
-      "summary": "C'est l'heure du bilan pour Antonio Guterres, qui achève son mandat de secrétaire général après dix années à la tête des Nations unies. Grand défenseur de l'Afrique, il a multiplié les déclarations de soutien au continent, pour dénoncer sa …",
-      "link": "https://www.rfi.fr/fr/afrique/20261231-secr%C3%A9tariat-g%C3%A9n%C3%A9ral-de-l-onu-antonio-guterres-un-d%C3%A9fenseur-affich%C3%A9-de-l-afrique-mais-qui-a-peu-pes%C3%A9-sur-son-sort",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "franceinfo-2",
+      "id": "franceinfo-3",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Derniers vœux d'Emmanuel Macron : un discours à l'heure du bilan pour le président de la République",
-      "summary": "Le président de la République Emmanuel Macron doit présenter ses vœux de fin d'année au soir du réveillon du Nouvel An 2027. Ce seront les derniers après deux quinquennats et l'occasion pour lui de défendre son bilan après dix ans au pouvoi…",
-      "link": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/derniers-v-ux-d-emmanuel-macron-un-discours-a-l-heure-du-bilan-pour-le-president-de-la-republique_8351150.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
+      "title": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
+      "summary": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
+      "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Cuba: dans l’ombre du président Miguel Diaz-Canel, comment la famille Castro continue de peser sur le pouvoir",
+      "summary": "Si Miguel Díaz-Canel préside Cuba depuis 2018, son prédécesseur, Raul Castro, frère de Fidel Castro, continue en réalité de prendre les décisions stratégiques sur le plan diplomatique, politique et économique. C'est même avec la famille Cas…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-cuba-dans-l-ombre-du-pr%C3%A9sident-miguel-diaz-canel-comment-la-famille-castro-continue-de-peser-sur-le-pouvoir",
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Tempête Eric : 56 départements désormais concernés par la vigilance orange pour \"vent\" ou \"pluie-inondation\" vendredi",
-      "summary": "Les premières rafales tempétueuses sont attendues au lever du jour sur l'ouest du pays, avec des pointes de 90 à 110 km/h dans les terres et jusqu'à 130 km/h sur les côtes bretonnes et normandes, accompagnées de fortes vagues.",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html#xtor=RSS-3-[lestitres]",
+      "title": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?",
+      "summary": "Six départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretagne et le Cotentin.",
+      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 3 h"
+    },
+    {
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+      "published": "Il y a 3 h"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Les événements qui ont marqué l’actualité en 2026",
+      "summary": "Alors que 2026 touche à sa fin, France 24 vous propose de revenir sur les événements qui ont marqué l’actualité cette année.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-les-%C3%A9v%C3%A9nements-qui-ont-marqu%C3%A9-l-actualit%C3%A9-en-2026",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "2027 ! Les premières festivités en Australie et Nouvelle-Zélande",
+      "summary": "Sydney, la ville portuaire du sud-est de l'Australie, autoproclamée \"capitale mondiale du Nouvel An\", sera parmi les premières à accueillir 2027.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20261231-2027-les-premi%C3%A8res-festivit%C3%A9s-en-australie-et-nouvelle-z%C3%A9lande",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
+      "summary": "Laurent Nuñez indique jeudi qu'une \"compromission de données a été caractérisée en fin de matinée\", suite à la cyberattaque qui a touché le site France Titres. Les autres sites concernés vont être fermés durant les trois prochains jours.",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "link": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
+      "published": "Il y a 5 h"
     },
     {
       "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
-      "summary": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-56-departements-places-en-vigilance-orange-vendredi-le-trafic-ferroviaire-fortement-perturbe_6826617_3245.html",
-      "published": "Il y a 3 h"
+      "title": "Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
+      "summary": "Les vacanciers « peu ou mal équipés » dans le département alpin sont invités « soit à partir vendredi matin, soit à reporter leur départ dimanche, mais surtout pas vendredi après-midi et samedi », a indiqué la préfecture de Savoie.",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-en-savoie-l-acces-aux-stations-de-ski-rendu-difficile-par-de-fortes-chutes-de-neige_6826988_3244.html",
+      "published": "Il y a 6 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-      "published": "Il y a 3 h"
+      "title": "Au Pérou, des pluies diluviennes amplifiées par El Niño font des milliers de sinistrés",
+      "summary": "Des coulées de boue, des inondations et des glissements de terrain ont fait plus d’une centaine de morts dans le pays en quelques semaines. A Piura, dans le Nord, les autorités locales appellent à évacuer les populations riveraines de dix d…",
+      "link": "https://www.lemonde.fr/planete/article/2026/12/31/au-perou-des-pluies-diluviennes-amplifiees-par-el-nino-font-des-milliers-de-sinistres_6826986_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "DIRECT - L'Ukraine annonce la mort de trois civils dans des violations de la trêve du Nouvel An par la Russie",
+      "summary": "La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve du Nouvel An entrée en vigueur mercredi à 23h01 heure de Kiev, rapportant des centaines d'attaques de drones et d'artillerie. Des drones russes ont aussi frappé à deux …",
+      "link": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
+      "published": "Il y a 10 h"
     },
     {
       "id": "vert-0",
@@ -159,17 +169,7 @@
       "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
       "summary": "De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureuseme…",
       "link": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35",
-      "summary": "Après plusieurs semaines de tractations, le ministère turc de la Défense a annoncé, mercredi 30 décembre 2026, que le système de défense aérienne russe S-400 a quitté le territoire turc. Un pas en direction de Washington, qui pourra permett…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20261230-la-turquie-se-s%C3%A9pare-de-ses-syst%C3%A8mes-antia%C3%A9riens-russes-s-400-et-fait-un-pas-vers-l-obtention-d-avions-f-35",
-      "published": "Il y a 19 h"
+      "published": "Il y a 14 h"
     },
     {
       "id": "vert-1",
@@ -202,44 +202,44 @@
       "published": "Il y a 2 j"
     },
     {
-      "id": "bonpote-0",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
+      "id": "reporterre-0",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
       "category": "ecolo",
-      "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
-      "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
-      "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 13 j"
+      "title": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
+      "summary": "Il y a quatre ans, lors de sa réélection, Emmanuel Macron assurait vouloir « faire de la France une grande nation écologique ». Le président adresse, le 31 décembre, un dernier message à la nation, et laisse derrière lui un champ de politiq…",
+      "link": "https://reporterre.net/Derniers-voeux-d-Emmanuel-Macron-qui-aurait-pu-predire-une-telle-inaction-climatique",
+      "published": "Récent"
     },
     {
-      "id": "bonpote-1",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
+      "id": "reporterre-1",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
       "category": "ecolo",
-      "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
-      "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
-      "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 15 j"
+      "title": "Des peluches dopées à l'IA pour les tout-petits ? Une idée très dangereuse, met en garde un collectif de chercheurs",
+      "summary": "Lors de la course aux cadeaux de Noël de 2026, ils ont fait leur arrivée dans les magasins. Un collectif de chercheurs met en garde sur l'effet de ces nouveaux « compagnons IA » sur le cerveau et la socialisation des enfants. Il sont connec…",
+      "link": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
+      "published": "Récent"
     },
     {
-      "id": "bonpote-2",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
+      "id": "reporterre-2",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
       "category": "ecolo",
-      "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
-      "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
-      "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
-      "published": "Il y a 16 j"
+      "title": "« On a appelé notre première fille “Soline” » : quand un amour naît dans la lutte contre les mégabassines",
+      "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Axel et Max, qui ont depuis deux enfants, détaillent leur rencontre lors d'une manifestation contre les mégabassines. Re…",
+      "link": "https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les",
+      "published": "Récent"
     },
     {
-      "id": "bonpote-3",
-      "source": "Bon Pote",
-      "sourceKey": "bonpote",
+      "id": "reporterre-3",
+      "source": "Reporterre",
+      "sourceKey": "reporterre",
       "category": "ecolo",
-      "title": "Bon Pote rachète Datan",
-      "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
-      "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 17 j"
+      "title": "« Pourquoi adorons-nous le loup d'Intermarché alors que nous abattons ceux de nos montagnes ? »",
+      "summary": "Pour la seconde année consécutive, Intermarché a promu dans une publicité un loup végétarien. Un vrai « conte de Noël » avec des fondements historiques et sociétaux, prévient l'autrice de cette tribune. Irina Andryushchenko-Basquin est psyc…",
+      "link": "https://reporterre.net/Pourquoi-adorons-nous-le-loup-d-Intermarche-alors-que-nous-abattons-ceux-de-nos-montagnes",
+      "published": "Récent"
     }
   ]
 }
