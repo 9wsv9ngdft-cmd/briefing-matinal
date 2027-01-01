@@ -1,15 +1,35 @@
 {
-  "updated_at": "2027-01-01T12:08:44.643214Z",
+  "updated_at": "2027-01-01T13:28:52.974596Z",
   "items": [
     {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
-      "summary": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027 face aux quotas d’importations sur leurs voitures hybrides.",
-      "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
-      "published": "Il y a 23 min"
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Royaume-Uni : une loi pionnière pour une génération sans tabac",
+      "summary": "Une loi pionnière visant à créer progressivement une génération sans tabac au Royaume-Uni, en interdisant à vie la vente de cigarettes aux personnes nées après 2008, entre en vigueur vendredi, une première en Europe.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-royaume-uni-une-loi-pionni%C3%A8re-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "published": "Il y a 1 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+      "summary": "La France compte 52.000 foyers \"privés d'électricité en raison du passage de la tempête Éric qui traverse le pays avec des vents violents\", essentiellement dans le Nord-Ouest du pays, a annoncé vendredi Enedis.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+      "published": "Il y a 4 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Haïti : plus de 300 militaires ivoiriens arrivés pour lutter contre les gangs",
+      "summary": "Un premier contingent de plus de 300 militaires ivoiriens est arrivé jeudi en Haïti pour rejoindre la Force de répression des gangs soutenue par l'ONU, a annoncé le Bureau d'appui des Nations unies en Haïti (UNSOH). Roromme Chantal, ancien …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-ha%C3%AFti-plus-de-300-militaires-ivoiriens-arriv%C3%A9s-pour-lutter-contre-les-gangs",
+      "published": "Il y a 15 min"
     },
     {
       "id": "franceinfo-0",
@@ -19,67 +39,77 @@
       "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
       "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
       "link": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 25 min"
+      "published": "Il y a 19 min"
     },
     {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
       "category": "actu",
-      "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
-      "summary": "",
-      "link": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
-      "published": "Il y a 49 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
-      "summary": "Des exploits, des records et des larmes : retour en images sur les temps forts qui ont fait vibrer le sport en 2026.",
-      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20270101-r%C3%A9trospective-2026-les-meilleurs-moments-de-sport-de-l-ann%C3%A9e",
-      "published": "Il y a 59 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Pluies, inondations et glissements de terrain : chaos en Californie",
-      "summary": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
-      "published": "Il y a 1 h"
+      "title": "La Chine fait de la construction de ponts une vitrine de sa présence en Afrique",
+      "summary": "À Zanzibar, en Tanzanie, un nouveau pont de 2,2 km construit par des entreprises chinoises est inauguré lundi 4 janvier. Il permet aux habitants de l’île d’Uzi de rejoindre l’île principale, quelle que soit la marée. Du Mozambique au Sénéga…",
+      "link": "https://www.rfi.fr/fr/afrique/20270101-la-chine-fait-de-la-construction-de-ponts-une-vitrine-de-sa-pr%C3%A9sence-en-afrique",
+      "published": "Il y a 40 min"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Le monde accueille 2027, découvrez les festivités en images !",
-      "summary": "Le monde accueille 2027, découvrez les célébrations tout autour du monde.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-le-monde-accueille-2027-d%C3%A9couvrez-les-festivit%C3%A9s-en-images",
-      "published": "Il y a 1 h"
+      "title": "Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+      "summary": "Noga Tarnopolsky décrypte la situation en direct de Jérusalem.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens",
+      "published": "Il y a 41 min"
     },
     {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
-      "summary": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
-      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+      "summary": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions su…",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+      "published": "Il y a 58 min"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
+      "title": "Sénégal: le président a «des raisons de croire» en une année 2027 «moins rude que celle qui s'en va»",
+      "summary": "Le président du Sénégal veut croire en une année 2027 « moins rude » que la précédente, marquée par des tensions politiques sur la gestion de l'importante dette du pays et sur le déblocage d’un prêt du FMI de 2 milliards de dollars. Avec so…",
+      "link": "https://www.rfi.fr/fr/afrique/20270101-s%C3%A9n%C3%A9gal-le-pr%C3%A9sident-a-des-raisons-de-croire-en-une-ann%C3%A9e-2027-moins-rude-que-celle-qui-s-en-va",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+      "summary": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides.",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
+      "summary": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
+      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
       "title": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
       "summary": "Pour ses derniers voeux, suivi par près de 9,5 millions de téléspectateurs, Emmanuel Macron a fait court, onze minutes face aux Français dans un plan fixe, avec un ton grave, et presque nostalgique sur la fin. Usé par dix ans de pouvoir, de…",
       "link": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
-      "published": "Il y a 1 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "rfi-3",
@@ -89,17 +119,17 @@
       "title": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
       "summary": "Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islam…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
-      "id": "lemonde_planete-1",
+      "id": "lemonde_planete-2",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
       "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
       "summary": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
       "link": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "franceinfo-3",
@@ -109,37 +139,17 @@
       "title": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
       "summary": "Lors du dernier match de NBA de 2026 jeudi, Victor Wembanyama a porté à 19 matchs d'affilée à 25 points ou plus le record des Spurs et y a ajouté 13 rebonds et quatre contres.",
       "link": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "EN DIRECT, tempête Eric : les Landes et la Gironde en vigilance rouge pour pluie et inondation ; des rafales jusqu’à 140 km/h enregistrées sur la pointe bretonne",
-      "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six autres d…",
-      "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Venezuela: six mois après les séismes de La Guaira, une vie précaire et toujours la recherche des morts",
-      "summary": "Sur la côte caraïbe du Venezuela, six mois après le double tremblement de terre qui a secoué l’État de La Guaira, la vie reste très compliquée pour de nombreuses victimes. Les fêtes de fin d’année n’ont fait que raviver une douleur toujours…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-venezuela-six-mois-apr%C3%A8s-les-s%C3%A9ismes-de-la-guaira-une-vie-pr%C3%A9caire-et-la-recherche-des-morts",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
-      "summary": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
-      "link": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
-      "published": "Il y a 4 h"
+      "title": "EN DIRECT, tempête Eric : 52 000 foyers privés d’électricité dans le nord-ouest de la France",
+      "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale vendredi, cause déjà de fortes rafales de vent, jusqu’à 140 km/h sur la pointe bretonne. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits…",
+      "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+      "published": "Il y a 3 h"
     },
     {
       "id": "vert-0",
@@ -149,27 +159,17 @@
       "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
       "summary": "Qualité de l’eau, pollution des sols, rénovation énergétique… Le 1er janvier 2027 marque l’entrée en vigueur de plusieurs évolutions réglementaires en matière d’environnement. Vert fait le point sur les principaux changements à retenir.",
       "link": "https://vert.eco/biodiversite/surveillance-des-pfas-reduction-du-cadmium-et-tirs-de-loups-tout-ce-qui-change-au-1er-janvier-2027-sur-lecologie/",
-      "published": "Il y a 4 h"
+      "published": "Il y a 5 h"
     },
     {
-      "id": "franceinfo-2",
+      "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
       "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
       "summary": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
       "link": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "États-Unis: malgré les renoncements, «les New-Yorkais soutiennent leur maire Zohran Mamdani, un an après»",
-      "summary": "Ce vendredi 1er janvier, cela fait un an que Zohran Mamdani a pris officiellement la tête de la mairie de New York. Le démocrate socialiste avait créé la sensation en remportant le scrutin face à des démocrates centristes. Une campagne réus…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-malgr%C3%A9-les-renoncements-les-new-yorkais-soutiennent-leur-maire-zohran-mamdani-un-an-apr%C3%A8s",
-      "published": "Il y a 6 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "vert-1",
