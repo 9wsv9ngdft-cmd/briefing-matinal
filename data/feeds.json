@@ -1,184 +1,184 @@
 {
-  "updated_at": "2027-01-01T01:50:02.149259Z",
+  "updated_at": "2027-01-01T12:08:44.643214Z",
   "items": [
     {
-      "id": "rfi-1",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Australie, Ukraine, France... Les images des célébrations du Nouvel An dans le monde",
-      "summary": "Des premières célébrations dans le Pacifique aux derniers coups de minuit sur le continent américain, la planète bascule progressivement en 2027. Feux d'artifice et rassemblements populaires : au fil des fuseaux horaires, les pays accueille…",
-      "link": "https://www.rfi.fr/fr/monde/20261231-australie-ukraine-france-les-images-des-c%C3%A9l%C3%A9brations-du-nouvel-an-dans-le-monde",
-      "published": "Il y a 2 h"
-    },
-    {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
-      "summary": "Un nouvel échange de 350 prisonniers de guerre de chaque camp a eu lieu entre l'Ukraine et la Russie jeudi, la dernière étape d'un échange de grande ampleur portant sur 3 404 personnes au total et annoncé en novembre.",
-      "link": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Rétrospective de 2026 : nos correspondants nous racontent leur évènement marquant de l'année",
-      "summary": "A l'occasion du dernier journal de l'Afrique de l'année, nos correspondants nous racontent l'évènement qui les a marqués en 2026. De la visite historique du Pape Léon XIV au Cameroun en passant par la nouvelle épidémie Ebola déclarée en RD …",
-      "link": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261231-r%C3%A9trospective-de-2026-nos-correspondants-nous-racontent-leur-%C3%A9v%C3%A8nement-marquant-de-l-ann%C3%A9e",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "rfi-3",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
-      "summary": "Le Front pour la refondation de la nation (FRN) et le gouvernement de la République démocratique du Congo ont annoncé ce jeudi 31 décembre, dans un communiqué, un accord pour un cessez-le-feu d'une durée d'un mois « renouvelable par accord …",
-      "link": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois",
-      "published": "Il y a 4 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Cuba : un \"dialogue respectueux\" est possible avec les États-Unis, assure le président Diaz-Canel",
-      "summary": "Un \"dialogue respectueux\" avec les États-Unis est \"possible\" pour aborder les \"différends\" avec Cuba, a assuré le président Miguel Diaz-Canel jeudi.",
-      "link": "https://www.france24.com/fr/am%C3%A9riques/20261231-cuba-dialogue-respectueux-possible-%C3%A9tats-unis-assure-pr%C3%A9sident-diaz-canel",
-      "published": "Il y a 4 h"
+      "id": "lemonde_planete-0",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+      "summary": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027 face aux quotas d’importations sur leurs voitures hybrides.",
+      "link": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+      "published": "Il y a 23 min"
     },
     {
       "id": "franceinfo-0",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An d'Emmanuel Macron",
-      "summary": "Lors de ses traditionnels vœux du Nouvel An, Emmanuel Macron a admis n'avoir \"pas tout réussi\" en dix ans à l'Elysée. Avant de quitter le pouvoir, il a lancé un appel à l'unité, à la paix et à \"l'esprit de résistance\".",
-      "link": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
+      "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric",
+      "summary": "Il s'agira d'un \"épisode pluvieux exceptionnel, comparable à celui observé en mai 2020\", a précisé vendredi l'institut météorologique.",
+      "link": "https://www.franceinfo.fr/environnement/meteo/les-departements-des-landes-et-de-la-gironde-places-en-vigilance-rouge-pour-pluie-inondation-a-partir-de-18-heures-en-raison-du-passage-de-la-tempete-eric_8352362.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 25 min"
+    },
+    {
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Escalade entre le Soudan et l'Éthiopie, cessez-le-feu en RDC, Ebola court toujours : l'hebdo Afrique",
+      "summary": "",
+      "link": "https://www.france24.com/fr/afrique/20270101-escalade-entre-soudan-%C3%A9thiopie-cessez-le-feu-rdc-ebola-court-toujours-l-hebdo-afrique",
+      "published": "Il y a 49 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Rétrospective 2026 : les meilleurs moments de sport de l'année",
+      "summary": "Des exploits, des records et des larmes : retour en images sur les temps forts qui ont fait vibrer le sport en 2026.",
+      "link": "https://www.france24.com/fr/%C3%A9missions/sports/20270101-r%C3%A9trospective-2026-les-meilleurs-moments-de-sport-de-l-ann%C3%A9e",
+      "published": "Il y a 59 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Pluies, inondations et glissements de terrain : chaos en Californie",
+      "summary": "Des tempêtes alimentées par El Niño ont déjà déversé jeudi plus d'un mois de précipitations dans certaines régions de Californie, avant une nouvelle dégradation attendue dans la nuit du Nouvel An.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-pluies-inondations-et-glissements-de-terrain-chaos-en-californie",
+      "published": "Il y a 1 h"
     },
     {
       "id": "france24-3",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "🔴 En direct : Emmanuel Macron présente ses derniers vœux du Nouvel An avant la fin de son mandat",
-      "summary": "",
-      "link": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir",
-      "published": "Il y a 6 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
-      "summary": "Le président de la République Emmanuel Macron a adressé ce jeudi 31 décembre, à 20h, ses derniers vœux aux Français en tant que chef de l'État. Pendant une dizaine de minutes il a évoqué l'avenir de la France, tout en revenant sur ses dix a…",
-      "link": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
-      "published": "Il y a 7 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Australie, Thaïlande, Inde... Le monde bascule peu à peu en 2027",
-      "summary": "Avant l'Afrique, l'Europe et l'Amérique, les continents océanien et asiatique ont déjà commencé à célébrer le passage à la nouvelle année. Tour d'horizon des festivités à travers le monde.",
-      "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/en-images-australie-thailande-inde-le-monde-bascule-peu-a-peu-en-2027_8351408.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
+      "title": "Le monde accueille 2027, découvrez les festivités en images !",
+      "summary": "Le monde accueille 2027, découvrez les célébrations tout autour du monde.",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-le-monde-accueille-2027-d%C3%A9couvrez-les-festivit%C3%A9s-en-images",
+      "published": "Il y a 1 h"
     },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Vents violents, transports perturbés, déplacements déconseillés... A quoi faut-il s'attendre au passage de la tempête Eric le 1er janvier ?",
-      "summary": "Six départements seront en vigilance orange en raison des fortes pluies attendues, cinq pour neige et verglas et cinquante-deux à cause du vent. Les rafales pourront atteindre 130 km/h entre la Bretagne et le Cotentin.",
-      "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/vents-violents-transports-perturbes-deplacements-deconseilles-a-quoi-faut-il-s-attendre-au-passage-de-la-tempete-eric-le-1er-janvier_8351105.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 8 h"
-    },
-    {
-      "id": "lemonde_planete-0",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
-      "published": "Il y a 9 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Après différentes cyberattaques, tous les sites ouverts au public du ministère de l'Intérieur\" fermés durant trois jours \"pour effectuer les vérifications nécessaires\"",
-      "summary": "Laurent Nuñez indique jeudi qu'une \"compromission de données a été caractérisée en fin de matinée\", suite à la cyberattaque qui a touché le site France Titres. Les autres sites concernés vont être fermés durant les trois prochains jours.",
-      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
-      "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
-      "link": "https://www.lemonde.fr/argent/article/2026/12/31/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657007.html",
-      "published": "Il y a 10 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
-      "summary": "Les vacanciers « peu ou mal équipés » dans le département alpin sont invités « soit à partir vendredi matin, soit à reporter leur départ dimanche, mais surtout pas vendredi après-midi et samedi », a indiqué la préfecture de Savoie.",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-en-savoie-l-acces-aux-stations-de-ski-rendu-difficile-par-de-fortes-chutes-de-neige_6826988_3244.html",
-      "published": "Il y a 11 h"
-    },
-    {
-      "id": "lemonde_planete-3",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Au Pérou, des pluies diluviennes amplifiées par El Niño font des milliers de sinistrés",
-      "summary": "Des coulées de boue, des inondations et des glissements de terrain ont fait plus d’une centaine de morts dans le pays en quelques semaines. A Piura, dans le Nord, les autorités locales appellent à évacuer les populations riveraines de dix d…",
-      "link": "https://www.lemonde.fr/planete/article/2026/12/31/au-perou-des-pluies-diluviennes-amplifiees-par-el-nino-font-des-milliers-de-sinistres_6826986_3244.html",
-      "published": "Il y a 12 h"
+      "title": "Hommage aux victimes de Crans-Montana : le père de Caroline, l'une des victimes de l'incendie, décrit une nuit \"qui a bouleversé\" sa vie \"à tout jamais\"",
+      "summary": "A l'occasion du premier anniversaire du tragique incendie qui a fait 41 morts et 115 blessés en Suisse, une cérémonie officielle de commémoration se tient vendredi à Grône, à une quinzaine de kilomètres de la station endeuillée.",
+      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/direct-hommage-aux-victimes-de-crans-montana-une-ceremonie-de-commemoration-debute-a-10-heures-a-grone-en-suisse_8352248.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 1 h"
     },
     {
       "id": "rfi-2",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - L'Ukraine annonce la mort de trois civils dans des violations de la trêve du Nouvel An par la Russie",
-      "summary": "La Russie a accusé, jeudi 31 décembre, l'Ukraine d'avoir violé la trêve du Nouvel An entrée en vigueur mercredi à 23h01 heure de Kiev, rapportant des centaines d'attaques de drones et d'artillerie. Des drones russes ont aussi frappé à deux …",
-      "link": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie",
-      "published": "Il y a 15 h"
+      "title": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
+      "summary": "Pour ses derniers voeux, suivi par près de 9,5 millions de téléspectateurs, Emmanuel Macron a fait court, onze minutes face aux Français dans un plan fixe, avec un ton grave, et presque nostalgique sur la fin. Usé par dix ans de pouvoir, de…",
+      "link": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-3",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Palestine: au moins treize morts dans des frappes israéliennes à Gaza",
+      "summary": "Treize personnes, dont deux enfants, ont été tuées vendredi 1er janvier dans des frappes et des tirs israéliens dans la bande de Gaza, ont annoncé les secours du territoire palestinien ravagé par la guerre entre Israël et le mouvement islam…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20270101-palestine-au-moins-treize-morts-dans-des-frappes-isra%C3%A9liennes-%C3%A0-gaza",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+      "summary": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin.",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Wemby bat un nouveau record en NBA et fait briller les Spurs face aux Hornets pour le Nouvel An",
+      "summary": "Lors du dernier match de NBA de 2026 jeudi, Victor Wembanyama a porté à 19 matchs d'affilée à 25 points ou plus le record des Spurs et y a ajouté 13 rebonds et quatre contres.",
+      "link": "https://www.franceinfo.fr/sports/basket/victor-wembanyama/wemby-bat-un-nouveau-record-en-nba-et-fait-briller-les-spurs-face-aux-hornets-pour-le-nouvel-an_8352296.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "EN DIRECT, tempête Eric : les Landes et la Gironde en vigilance rouge pour pluie et inondation ; des rafales jusqu’à 140 km/h enregistrées sur la pointe bretonne",
+      "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six autres d…",
+      "link": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Venezuela: six mois après les séismes de La Guaira, une vie précaire et toujours la recherche des morts",
+      "summary": "Sur la côte caraïbe du Venezuela, six mois après le double tremblement de terre qui a secoué l’État de La Guaira, la vie reste très compliquée pour de nombreuses victimes. Les fêtes de fin d’année n’ont fait que raviver une douleur toujours…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-venezuela-six-mois-apr%C3%A8s-les-s%C3%A9ismes-de-la-guaira-une-vie-pr%C3%A9caire-et-la-recherche-des-morts",
+      "published": "Il y a 2 h"
+    },
+    {
+      "id": "lemonde_planete-3",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
+      "summary": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
-      "summary": "De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureuseme…",
-      "link": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
-      "published": "Il y a 19 h"
+      "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
+      "summary": "Qualité de l’eau, pollution des sols, rénovation énergétique… Le 1er janvier 2027 marque l’entrée en vigueur de plusieurs évolutions réglementaires en matière d’environnement. Vert fait le point sur les principaux changements à retenir.",
+      "link": "https://vert.eco/biodiversite/surveillance-des-pfas-reduction-du-cadmium-et-tirs-de-loups-tout-ce-qui-change-au-1er-janvier-2027-sur-lecologie/",
+      "published": "Il y a 4 h"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Election présidentielle, Coupe du monde de rugby, éclipse solaire... Les vingt-sept événements qui rythmeront l'année 2027",
+      "summary": "Politique, justice, sport, culture... Franceinfo a listé les rendez-vous incontournables de l'année à venir, en France et dans le reste du monde.",
+      "link": "https://www.franceinfo.fr/societe/election-presidentielle-coupe-du-monde-de-rugby-eclipse-solaire-les-vingt-sept-evenements-qui-rythmeront-l-annee-2027_8333631.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-1",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "États-Unis: malgré les renoncements, «les New-Yorkais soutiennent leur maire Zohran Mamdani, un an après»",
+      "summary": "Ce vendredi 1er janvier, cela fait un an que Zohran Mamdani a pris officiellement la tête de la mairie de New York. Le démocrate socialiste avait créé la sensation en remportant le scrutin face à des démocrates centristes. Une campagne réus…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-malgr%C3%A9-les-renoncements-les-new-yorkais-soutiennent-leur-maire-zohran-mamdani-un-an-apr%C3%A8s",
+      "published": "Il y a 6 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
-      "summary": "Forêt parée. Ce mercredi, la loi anti-déforestation importée entre enfin en vigueur dans l’Union européenne. Une très bonne nouvelle pour les ONG environnementales, même si certains secteurs ont été exemptés.",
-      "link": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
+      "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
+      "summary": "De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureuseme…",
+      "link": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
       "published": "Il y a 1 j"
     },
     {
@@ -186,60 +186,60 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
-      "summary": "La commune de Sant’Angelo Limosano, dans le sud de l’Italie, devient la première municipalité européenne à reconnaître des droits écologiques aux abeilles. Une quarantaine d’autres villes doivent suivre. Une initiative qui entend faire évol…",
-      "link": "https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/",
-      "published": "Il y a 1 j"
+      "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
+      "summary": "Forêt parée. Ce mercredi, la loi anti-déforestation importée entre enfin en vigueur dans l’Union européenne. Une très bonne nouvelle pour les ONG environnementales, même si certains secteurs ont été exemptés.",
+      "link": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
+      "published": "Il y a 2 j"
     },
     {
       "id": "vert-3",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Le grand bêtisier écolo de l’année 2026",
-      "summary": "Des oiseaux incapables de voler qui s’envoient enfin en l’air, des jets privés «écolos» et un hôtel sur la Lune… l’actualité nous a réservé quelques surprises cette année. Avant de basculer en 2027, Vert revient sur les informations les plu…",
-      "link": "https://vert.eco/climat/le-grand-betisier-ecolo-de-lannee-2026/",
+      "title": "C’est une première en Europe : dans cette commune du Sud de l’Italie, les abeilles ont désormais des droits",
+      "summary": "La commune de Sant’Angelo Limosano, dans le sud de l’Italie, devient la première municipalité européenne à reconnaître des droits écologiques aux abeilles. Une quarantaine d’autres villes doivent suivre. Une initiative qui entend faire évol…",
+      "link": "https://vert.eco/biodiversite/cest-une-premiere-en-europe-dans-cette-commune-du-sud-de-litalie-les-abeilles-ont-desormais-des-droits/",
       "published": "Il y a 2 j"
     },
     {
-      "id": "reporterre-0",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-0",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
-      "summary": "Il y a quatre ans, lors de sa réélection, Emmanuel Macron assurait vouloir « faire de la France une grande nation écologique ». Le président adresse, le 31 décembre, un dernier message à la nation, et laisse derrière lui un champ de politiq…",
-      "link": "https://reporterre.net/Derniers-voeux-d-Emmanuel-Macron-qui-aurait-pu-predire-une-telle-inaction-climatique",
-      "published": "Récent"
+      "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
+      "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
+      "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
+      "published": "Il y a 14 j"
     },
     {
-      "id": "reporterre-1",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-1",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "Des peluches dopées à l'IA pour les tout-petits ? Une idée très dangereuse, met en garde un collectif de chercheurs",
-      "summary": "Lors de la course aux cadeaux de Noël de 2026, ils ont fait leur arrivée dans les magasins. Un collectif de chercheurs met en garde sur l'effet de ces nouveaux « compagnons IA » sur le cerveau et la socialisation des enfants. Il sont connec…",
-      "link": "https://reporterre.net/Des-peluches-dopees-a-l-IA-pour-les-tout-petits-Une-idee-tres-dangereuse-met-en-garde-un",
-      "published": "Récent"
+      "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
+      "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
+      "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
+      "published": "Il y a 16 j"
     },
     {
-      "id": "reporterre-2",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-2",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "« On a appelé notre première fille “Soline” » : quand un amour naît dans la lutte contre les mégabassines",
-      "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Axel et Max, qui ont depuis deux enfants, détaillent leur rencontre lors d'une manifestation contre les mégabassines. Re…",
-      "link": "https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les",
-      "published": "Récent"
+      "title": "Quand Miss France pointe le RN, les médias regardent le doigt",
+      "summary": "Triste époque où partager une information critique envers le RN suffit à exposer une personnalité publique à la vindicte médiatique. C’est ce qui est arrivé à Shana Mendes ce lundi 14 décembre, la nouvelle miss France, après que des journal…",
+      "link": "https://bonpote.com/quand-miss-france-pointe-le-rn-les-medias-regardent-le-doigt/",
+      "published": "Il y a 17 j"
     },
     {
-      "id": "reporterre-3",
-      "source": "Reporterre",
-      "sourceKey": "reporterre",
+      "id": "bonpote-3",
+      "source": "Bon Pote",
+      "sourceKey": "bonpote",
       "category": "ecolo",
-      "title": "« Pourquoi adorons-nous le loup d'Intermarché alors que nous abattons ceux de nos montagnes ? »",
-      "summary": "Pour la seconde année consécutive, Intermarché a promu dans une publicité un loup végétarien. Un vrai « conte de Noël » avec des fondements historiques et sociétaux, prévient l'autrice de cette tribune. Irina Andryushchenko-Basquin est psyc…",
-      "link": "https://reporterre.net/Pourquoi-adorons-nous-le-loup-d-Intermarche-alors-que-nous-abattons-ceux-de-nos-montagnes",
-      "published": "Récent"
+      "title": "Bon Pote rachète Datan",
+      "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
+      "link": "https://bonpote.com/bon-pote-rachete-datan/",
+      "published": "Il y a 18 j"
     }
   ]
 }
