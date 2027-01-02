@@ -1,14 +1,94 @@
 {
-  "updated_at": "2027-01-01T21:38:23.089254Z",
+  "updated_at": "2027-01-02T11:04:36.766234Z",
   "items": [
     {
       "id": "france24-0",
       "source": "France 24",
       "sourceKey": "france24",
       "category": "actu",
-      "title": "Au Royaume-Uni, une loi pionnière entre en vigueur pour une génération sans tabac",
-      "summary": "À partir du 1er janvier, les Britanniques nés après 2008 ne pourront plus acheter de tabac. Une mesure pionnière en Europe pour empêcher l'entrée dans le tabagisme de toute une génération.",
-      "link": "https://www.france24.com/fr/europe/20270101-au-royaume-uni-une-loi-pionni%C3%A8re-entre-en-vigueur-pour-une-g%C3%A9n%C3%A9ration-sans-tabac",
+      "title": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
+      "summary": "Les États-Unis et Israël ont mené une intense offensive contre l’Iran, visant des infrastructures militaires et des figures du régime. Un premier bilan fait état de huit morts, tandis que le sort du guide suprême reste incertain. Si la repr…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
+      "published": "Il y a 9 min"
+    },
+    {
+      "id": "franceinfo-0",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+      "summary": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones con…",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 13 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Frappes sur l’Iran : Téhéran annonce 25 morts et affirme qu’il ne cédera pas",
+      "summary": "La situation semble relativement calme après une nuit de frappes américaines contre l’Iran, mais l’offensive devrait se poursuivre. Les bombardements ont notamment visé des infrastructures militaires et des figures du régime iranien. Selon …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-sur-l-iran-t%C3%A9h%C3%A9ran-annonce-25-morts-et-affirme-qu-il-ne-c%C3%A9dera-pas",
+      "published": "Il y a 13 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Riposte iranienne contre Israël, deux blessés à Jérusalem après des tirs de missiles",
+      "summary": "En réponse aux frappes israélo-américaines, l’Iran mène une riposte d’ampleur, visant notamment Israël. Deux personnes ont été blessées à Jérusalem après des tirs de missiles iraniens. À Jérusalem comme à Tel-Aviv, les rues sont désertes et…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-riposte-iranienne-contre-isra%C3%ABl-deux-bless%C3%A9s-%C3%A0-j%C3%A9rusalem-apr%C3%A8s-des-tirs-de-missiles",
+      "published": "Il y a 16 min"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
+      "summary": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l’Iran, visant notamment le sommet du régime iranien, tandis que Téhéran mène une riposte d’ampleur dans la région. Après la \"guerre des 40 jours\" de février 2026 et les affro…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
+      "published": "Il y a 18 min"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
+      "summary": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols.",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 44 min"
+    },
+    {
+      "id": "franceinfo-1",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
+      "summary": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 49 min"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
+      "summary": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles d’il y a presq…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
+      "published": "Il y a 58 min"
+    },
+    {
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+      "summary": "Son père, l'ancien guide Ali Khamenei, avait été tué dans les premières heures de la guerre en Iran déclenchée par les Etats-Unis et Israël fin février.",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]",
       "published": "Il y a 1 h"
     },
     {
@@ -16,179 +96,99 @@
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Les sept élections qui pourraient changer le visage de l'Europe en 2027",
-      "summary": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la fa…",
-      "link": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
+      "title": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
+      "summary": "La cybercriminalité fait chaque jour ou presque la une de l'actualité. Plus aucune entreprise ou service public ne semble pouvoir y échapper. Les hackers sont de plus en plus performants, bénéficiant aujourd'hui de la vitesse d'exécution de…",
+      "link": "https://www.rfi.fr/fr/monde/20270102-comment-faire-face-%C3%A0-la-g%C3%A9n%C3%A9ralisation-des-cyberattaques-%C3%A0-travers-le-monde",
       "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Ils ont tout détruit en trois heures\", dénonce une propriétaire des Yvelines après le saccage de ses logements loués pour le Nouvel An",
-      "summary": "Près de 150 personnes se sont retrouvées dans ses trois appartements mitoyens à Jouy-en-Josas (Yvelines) le soir du réveillon. Du mobilier a été jeté par les fenêtres, dans cette soirée qui était selon la propriétaire \"un événement commerci…",
-      "link": "https://www.franceinfo.fr/monde/nouvel-an-2026/temoignage-ils-ont-tout-detruit-en-trois-heures-denonce-une-proprietaire-des-yvelines-apres-le-saccage-de-ses-logements-loues-pour-le-nouvel-an_8352836.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
-    },
-    {
-      "id": "franceinfo-0",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Tempête Eric : \"Les premiers constats font état de dégâts significatifs sur le réseau ferroviaire\", prévient la SNCF",
-      "summary": "\"A ce stade, entre 500 et 700 arbres sont tombés sur les voies\", a annoncé la compagnie, vendredi soir. La Gironde et les Landes sont en vigilance rouge vendredi soir et 40 départements sont concernés par une vigilance orange pour un risque…",
-      "link": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-1",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Donald Trump exhume une vieille loi anti-communiste contre la gauche américaine qui défend Cuba",
-      "summary": "Le président américain n'a pas hésité à déterrer une vieille loi de 1954, de l'époque de la fin du Maccarthysme, pour s'en prendre aux figures de l'aile gauche du Parti démocrate. Ces dernières avaient dénoncé la frappe ordonnée par le prés…",
-      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-donald-trump-exhume-une-vieille-loi-anti-communiste-contre-la-gauche-am%C3%A9ricaine-qui-d%C3%A9fend-cuba",
+      "title": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
+      "summary": "La trêve du Nouvel An entre Moscou et Kiev a pris fin vendredi soir, les deux camps s'accusant mutuellement de violations du cessez-le-feu le long de la ligne de front. Kiev fait état d'au moins 16 civils tués et de 44 blessés pendant cette…",
+      "link": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
       "published": "Il y a 2 h"
-    },
-    {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Routes coupées, trains annulés, pannes de courant: la tempête Éric perturbe le début d'année en France",
-      "summary": "La France débute l'année 2027 sous de fortes intempéries avec la tempête Éric, qui balaie vendredi 1er janvier une grande partie du pays, notamment sa façade ouest, accompagnée de vents violents, de fortes pluies et de chutes de neige en mo…",
-      "link": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
-      "summary": "Le nombre de véhicules incendiés est en nette baisse par rapport à l'an dernier (1 173) .En revanche, il est en augmentation pour les interpellations (505) et pour les forces de l'ordre blessées (26).",
-      "link": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 3 h"
     },
     {
       "id": "lemonde_planete-0",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
-      "summary": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-…",
-      "link": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+      "title": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+      "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+      "link": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
       "published": "Il y a 3 h"
-    },
-    {
-      "id": "rfi-0",
-      "source": "RFI",
-      "sourceKey": "rfi",
-      "category": "actu",
-      "title": "Chine: les défis de Xi Jinping en 2027 avant de viser un quatrième mandat",
-      "summary": "Cela fait 15 ans qu'il dirige la Chine... Et Xi Jinping compte bien rempiler pour cinq ans de plus. D'ailleurs, dans ses vœux de fin d'année, il a donné rendez-vous aux Chinois à l'automne 2027 pour le 21e congrès du Parti communiste. L'ann…",
-      "link": "https://www.rfi.fr/fr/podcasts/l-asie-en-mouvement/20270101-chine-les-d%C3%A9fis-de-xi-jinping-en-2027-avant-de-viser-un-quatri%C3%A8me-mandat",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Sénégal : Diomaye Faye évoque le prêt du FMI dans son message à la Nation",
-      "summary": "🇸🇳 Bassirou Diomaye Faye espère une année 2027 \"moins rude\" pour le Sénégal. Après une année de tensions autour de la dette, le président salue l’obtention d’un prêt du FMI. Selon lui, cet accord lève l’incertitude sur les finances du pays.",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-s%C3%A9n%C3%A9gal-diomaye-faye-%C3%A9voque-le-pr%C3%AAt-du-fmi-dans-son-message-%C3%A0-la-nation",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "lemonde_planete-1",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
-      "summary": "Une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque avalancheux.",
-      "link": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Retro 2026 : nos correspondants racontent leur événement marquant de l'année",
-      "summary": "🌍 Quels événements ont marqué nos correspondants en 2026 ? Pour le dernier Journal de l’Afrique de l’année, ils nous en racontent. Du pape Léon XIV au Cameroun à Ebola en RDC, jusqu’aux premiers JOJ africains à Dakar...",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270101-retro-2026-nos-correspondants-racontent-leur-%C3%A9v%C3%A9nement-marquant-de-l-ann%C3%A9e",
-      "published": "Il y a 3 h"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
-      "summary": "Les recherches continuent pour retrouver d'éventuels survivants dans le Cachemire indien, où des chutes de neige historiques ont provoqué des avalanches faisant au moins 72 morts, alors que dix personnes sont toujours portées disparues selo…",
-      "link": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "franceinfo-1",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "\"Faites vivre la mémoire de ces 41 étoiles\" : à Crans-Montana, une émotion intacte un an après l'incendie du Constellation",
-      "summary": "Les familles endeuillées et les rescapés de l'incendie qui a fait 41 morts et 115 blessés lors du réveillon du Nouvel An 2026 ont livré de poignants témoignages devant les plus hautes autorités suisses, à l'occasion d'une cérémonie d'hommag…",
-      "link": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/reportage-faites-vivre-la-memoire-de-ces-41-etoiles-a-crans-montana-une-emotion-intacte-un-an-apres-l-incendie-du-constellation_8352476.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 5 h"
-    },
-    {
-      "id": "lemonde_planete-2",
-      "source": "Le Monde Planète",
-      "sourceKey": "lemonde_planete",
-      "category": "ecolo",
-      "title": "Tempête Eric : les images de son passage sur les côtes bretonnes",
-      "summary": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
-      "link": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
-      "published": "Il y a 5 h"
     },
     {
       "id": "vert-0",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
-      "summary": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principale…",
-      "link": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
-      "published": "Il y a 8 h"
+      "title": "Alimentation, transports, climat : un an après sa prise de fonction, Zohran Mamdani a-t-il changé New York ?",
+      "summary": "Il y a un an, le socialiste devenait maire de New York. Accès à l’alimentation, bus gratuits, réduction des émissions carbone et résilience climatique : Vert dresse un premier bilan.",
+      "link": "https://vert.eco/international/alimentation-transports-climat-un-an-apres-sa-prise-de-fonction-zohran-mamdani-a-t-il-change-new-york/",
+      "published": "Il y a 5 h"
+    },
+    {
+      "id": "lemonde_planete-1",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "A Salindres, l’usine chimique Solvay, fermée en 2025, continue de polluer massivement les eaux aux PFAS",
+      "summary": "Le géant de la chimie renâcle, pour des raisons de coût, à appliquer les mesures prescrites par l’Etat visant à mettre fin à ses rejets illégaux sur son site du Gard. Selon les informations du « Monde », des enquêtes ont été ouvertes par la…",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/02/a-salindres-l-usine-chimique-solvay-fermee-en-2025-continue-de-polluer-massivement-les-eaux-aux-pfas_6827446_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "lemonde_planete-2",
+      "source": "Le Monde Planète",
+      "sourceKey": "lemonde_planete",
+      "category": "ecolo",
+      "title": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+      "summary": "Santé publique France a confirmé l’existence d’un cluster de tumeurs du cerveau dans les communes de Salindres et Rousson. Des habitants réclament une étude de biosurveillance.",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
+      "published": "Il y a 6 h"
+    },
+    {
+      "id": "rfi-0",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "DIRECT - Frappes en Iran: Israël confirme avoir visé le guide suprême Mojtaba Khamenei et cherche à savoir s'il est mort",
+      "summary": "Des explosions ont été entendues dans plusieurs villes iraniennes, dont Téhéran, Machhad ou Ispahan dans la nuit du vendredi 1er au samedi 2 janvier. Les États-Unis et Israël ont ensuite confirmé mener des frappes conjointes contre la Répub…",
+      "link": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+      "published": "Il y a 12 h"
     },
     {
       "id": "lemonde_planete-3",
       "source": "Le Monde Planète",
       "sourceKey": "lemonde_planete",
       "category": "ecolo",
-      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
-      "summary": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions su…",
-      "link": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
-      "published": "Il y a 9 h"
+      "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+      "summary": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-…",
+      "link": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
+      "published": "Il y a 16 h"
     },
     {
       "id": "vert-1",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
-      "summary": "Qualité de l’eau, pollution des sols, rénovation énergétique… Le 1er janvier 2027 marque l’entrée en vigueur de plusieurs évolutions réglementaires en matière d’environnement. Vert fait le point sur les principaux changements à retenir.",
-      "link": "https://vert.eco/biodiversite/surveillance-des-pfas-reduction-du-cadmium-et-tirs-de-loups-tout-ce-qui-change-au-1er-janvier-2027-sur-lecologie/",
-      "published": "Il y a 14 h"
+      "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+      "summary": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principale…",
+      "link": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
+      "published": "Il y a 21 h"
     },
     {
       "id": "vert-2",
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
-      "summary": "De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureuseme…",
-      "link": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
+      "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
+      "summary": "Qualité de l’eau, pollution des sols, rénovation énergétique… Le 1er janvier 2027 marque l’entrée en vigueur de plusieurs évolutions réglementaires en matière d’environnement. Vert fait le point sur les principaux changements à retenir.",
+      "link": "https://vert.eco/biodiversite/surveillance-des-pfas-reduction-du-cadmium-et-tirs-de-loups-tout-ce-qui-change-au-1er-janvier-2027-sur-lecologie/",
       "published": "Il y a 1 j"
     },
     {
@@ -196,9 +196,9 @@
       "source": "Vert",
       "sourceKey": "vert",
       "category": "ecolo",
-      "title": "«Une étape porteuse d’espoir» : la majorité des produits issus de la déforestation interdits dans l’Union européenne",
-      "summary": "Forêt parée. Ce mercredi, la loi anti-déforestation importée entre enfin en vigueur dans l’Union européenne. Une très bonne nouvelle pour les ONG environnementales, même si certains secteurs ont été exemptés.",
-      "link": "https://vert.eco/biodiversite/une-etape-porteuse-despoir-la-majorite-des-produits-issus-de-la-deforestation-interdits-dans-lunion-europeenne/",
+      "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
+      "summary": "De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureuseme…",
+      "link": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
       "published": "Il y a 2 j"
     },
     {
@@ -209,7 +209,7 @@
       "title": "14 à 24 milliards d’euros perdus chaque année : comment les multinationales évitent l’impôt en France",
       "summary": "Première entreprise de France, TotalEnergies paie moins souvent d’impôts sur les sociétés que beaucoup de petites et moyennes entreprises du pays. Son patron Patrick Pouyanné l’a reconnu, Total est parvenu à 4 reprises à ne payer aucun impô…",
       "link": "https://bonpote.com/14-a-24-milliards-deuros-perdus-chaque-annee-comment-les-multinationales-evitent-limpot-en-france/",
-      "published": "Il y a 14 j"
+      "published": "Il y a 15 j"
     },
     {
       "id": "bonpote-1",
@@ -219,7 +219,7 @@
       "title": "Comment vos impôts financent des dizaines de milliards d’euros d’énergies fossiles",
       "summary": "Alors que les débats sur la dette et la nécessité de couper dans les dépenses publiques vont bon train sur les plateaux télé, il y a une dépense dont personne ne parle : les milliards d’euros déversés chaque année par les contribuables pour…",
       "link": "https://bonpote.com/comment-vos-impots-financent-des-dizaines-de-milliards-deuros-denergies-fossiles/",
-      "published": "Il y a 16 j"
+      "published": "Il y a 17 j"
     },
     {
       "id": "bonpote-2",
@@ -239,7 +239,7 @@
       "title": "Bon Pote rachète Datan",
       "summary": "Nous sommes très heureux de vous annoncer que Bon Pote rachète le site internet Datan.fr. Avec notre nouvelle ligne éditoriale et nos 3 piliers Ecologie | Numérique | Démocratie, Datan vient ainsi renforcer notre pilier « Démocratie ». Car …",
       "link": "https://bonpote.com/bon-pote-rachete-datan/",
-      "published": "Il y a 18 j"
+      "published": "Il y a 19 j"
     }
   ]
 }
