@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-02T11:04:36.766234Z",
+  "updated_at": "2027-01-02T11:59:46.965127Z",
   "items": [
     {
-      "id": "france24-0",
-      "source": "France 24",
-      "sourceKey": "france24",
+      "id": "franceinfo-2",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
-      "summary": "Les États-Unis et Israël ont mené une intense offensive contre l’Iran, visant des infrastructures militaires et des figures du régime. Un premier bilan fait état de huit morts, tandis que le sort du guide suprême reste incertain. Si la repr…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
-      "published": "Il y a 9 min"
+      "title": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+      "summary": "La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouvelles frappes israélo…",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 11 min"
     },
     {
       "id": "franceinfo-0",
@@ -19,87 +19,87 @@
       "title": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
       "summary": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones con…",
       "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 13 min"
-    },
-    {
-      "id": "france24-1",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Frappes sur l’Iran : Téhéran annonce 25 morts et affirme qu’il ne cédera pas",
-      "summary": "La situation semble relativement calme après une nuit de frappes américaines contre l’Iran, mais l’offensive devrait se poursuivre. Les bombardements ont notamment visé des infrastructures militaires et des figures du régime iranien. Selon …",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-sur-l-iran-t%C3%A9h%C3%A9ran-annonce-25-morts-et-affirme-qu-il-ne-c%C3%A9dera-pas",
-      "published": "Il y a 13 min"
-    },
-    {
-      "id": "france24-2",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Riposte iranienne contre Israël, deux blessés à Jérusalem après des tirs de missiles",
-      "summary": "En réponse aux frappes israélo-américaines, l’Iran mène une riposte d’ampleur, visant notamment Israël. Deux personnes ont été blessées à Jérusalem après des tirs de missiles iraniens. À Jérusalem comme à Tel-Aviv, les rues sont désertes et…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-riposte-iranienne-contre-isra%C3%ABl-deux-bless%C3%A9s-%C3%A0-j%C3%A9rusalem-apr%C3%A8s-des-tirs-de-missiles",
-      "published": "Il y a 16 min"
-    },
-    {
-      "id": "france24-3",
-      "source": "France 24",
-      "sourceKey": "france24",
-      "category": "actu",
-      "title": "Nouvelle escalade au Moyen-Orient après les frappes israélo-américaines et la riposte iranienne",
-      "summary": "Les États-Unis et Israël ont lancé une nouvelle offensive contre l’Iran, visant notamment le sommet du régime iranien, tandis que Téhéran mène une riposte d’ampleur dans la région. Après la \"guerre des 40 jours\" de février 2026 et les affro…",
-      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-nouvelle-escalade-au-moyen-orient-apr%C3%A8s-les-frappes-isra%C3%A9lo-am%C3%A9ricaines-et-la-riposte-iranienne",
-      "published": "Il y a 18 min"
-    },
-    {
-      "id": "franceinfo-3",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient",
-      "summary": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols.",
-      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 44 min"
+      "published": "Il y a 17 min"
     },
     {
       "id": "franceinfo-1",
       "source": "Franceinfo",
       "sourceKey": "franceinfo",
       "category": "actu",
-      "title": "Guerre au Moyen-Orient : des explosions entendues dans le centre de Riyad, en Arabie saoudite, l'Iran riposte aux nouvelles frappes israélo-américaines",
-      "summary": "En Irak, l'ambassade américaine à Bagdad a été frappée par des drones, tandis qu'un ressortissant indien a été tué par des débris après l'interception d'un missile à Dubaï, selon les autorités émiraties.",
+      "title": "Guerre au Moyen-Orient : le site nucléaire d'enrichissement de Natanz, dans le centre de l'Iran, visé par de nouvelles frappes",
+      "summary": "Le site nucléaire de \"Natanz a de nouveau été attaqué\", a déclaré la télévision d'Etat iranienne, sans fournir plus d'information.",
       "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 49 min"
+      "published": "Il y a 21 min"
     },
     {
-      "id": "rfi-2",
-      "source": "RFI",
-      "sourceKey": "rfi",
+      "id": "france24-0",
+      "source": "France 24",
+      "sourceKey": "france24",
       "category": "actu",
-      "title": "Frappes en Iran: Donald Trump essaie «d'inverser un rapport de force défavorable aux États-Unis et à Israël»",
-      "summary": "La guerre est relancée au Moyen-Orient après les attaques israélo-américaines et la riposte de Téhéran dans la région, dans la nuit du vendredi 1er au samedi 2 janvier. Ce sont des frappes deux fois plus puissantes que celles d’il y a presq…",
-      "link": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-donald-trump-essaie-d-inverser-un-rapport-de-force-d%C3%A9favorable-aux-%C3%A9tats-unis-et-%C3%A0-isra%C3%ABl",
-      "published": "Il y a 58 min"
-    },
-    {
-      "id": "franceinfo-2",
-      "source": "Franceinfo",
-      "sourceKey": "franceinfo",
-      "category": "actu",
-      "title": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
-      "summary": "Son père, l'ancien guide Ali Khamenei, avait été tué dans les premières heures de la guerre en Iran déclenchée par les Etats-Unis et Israël fin février.",
-      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-[lestitres]",
-      "published": "Il y a 1 h"
+      "title": "🔴 En direct : 97 morts et 389 blessés en Iran selon le ministère de la Santé",
+      "summary": "",
+      "link": "https://www.france24.com/fr/moyen-orient/20270102-%F0%9F%94%B4-en-direct-etats-unis-israel-frappent-nouveau-iran-donald-trump-eisenkot-hezbollah",
+      "published": "Il y a 21 min"
     },
     {
       "id": "rfi-3",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
-      "summary": "La cybercriminalité fait chaque jour ou presque la une de l'actualité. Plus aucune entreprise ou service public ne semble pouvoir y échapper. Les hackers sont de plus en plus performants, bénéficiant aujourd'hui de la vitesse d'exécution de…",
-      "link": "https://www.rfi.fr/fr/monde/20270102-comment-faire-face-%C3%A0-la-g%C3%A9n%C3%A9ralisation-des-cyberattaques-%C3%A0-travers-le-monde",
+      "title": "États-Unis: la Californie frappée par une tempête et des inondations",
+      "summary": "La nouvelle année a débuté sous des pluies torrentielles en Californie. Une puissante tempête, accompagnée de tornades, a provoqué des inondations et des glissements de terrain, notamment dans le sud de cet État de la côte ouest américaine.…",
+      "link": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-%C3%A9tats-unis-la-californie-frapp%C3%A9e-par-une-temp%C3%AAte-et-des-inondations",
+      "published": "Il y a 22 min"
+    },
+    {
+      "id": "franceinfo-3",
+      "source": "Franceinfo",
+      "sourceKey": "franceinfo",
+      "category": "actu",
+      "title": "L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines",
+      "summary": "Dans un communiqué, les Gardiens de la Révolution ont qualifié samedi ces accusations de \"nouveaux mensonges\" des Etats-Unis.",
+      "link": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-[lestitres]",
+      "published": "Il y a 26 min"
+    },
+    {
+      "id": "france24-1",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Frappes en Iran : Israël confirme avoir visé Mojtaba Khamenei",
+      "summary": "Israël a confirmé samedi avoir visé le guide suprême iranien Mojtaba Khamenei dans le cadre de l’offensive menée conjointement avec les États-Unis. Aucune information n’a pour l’heure été communiquée sur son état de santé. Déjà blessé lors …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-en-iran-isra%C3%ABl-confirme-avoir-vis%C3%A9-mojtaba-khamenei",
+      "published": "Il y a 31 min"
+    },
+    {
+      "id": "france24-2",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Frappes israélo-américaines sur l’Iran, l’incertitude règne à Téhéran",
+      "summary": "Les États-Unis et Israël ont mené une intense offensive contre l’Iran, visant des infrastructures militaires et des figures du régime. Un premier bilan fait état de huit morts, tandis que le sort du guide suprême reste incertain. Si la repr…",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-isra%C3%A9lo-am%C3%A9ricaines-sur-l-iran-l-incertitude-r%C3%A8gne-%C3%A0-t%C3%A9h%C3%A9ran",
       "published": "Il y a 1 h"
+    },
+    {
+      "id": "france24-3",
+      "source": "France 24",
+      "sourceKey": "france24",
+      "category": "actu",
+      "title": "Frappes sur l’Iran : Téhéran annonce 25 morts et affirme qu’il ne cédera pas",
+      "summary": "La situation semble relativement calme après une nuit de frappes américaines contre l’Iran, mais l’offensive devrait se poursuivre. Les bombardements ont notamment visé des infrastructures militaires et des figures du régime iranien. Selon …",
+      "link": "https://www.france24.com/fr/vid%C3%A9o/20270102-frappes-sur-l-iran-t%C3%A9h%C3%A9ran-annonce-25-morts-et-affirme-qu-il-ne-c%C3%A9dera-pas",
+      "published": "Il y a 1 h"
+    },
+    {
+      "id": "rfi-2",
+      "source": "RFI",
+      "sourceKey": "rfi",
+      "category": "actu",
+      "title": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+      "summary": "Coorganisation de la CAN 2027, élections au Soudan du Sud, situation au Sahara occidental, dette du Sénégal ou encore Constitution en RDC : RFI a interrogé plusieurs experts sur cinq dossiers brûlants qui pourraient rythmer l'année sur le c…",
+      "link": "https://www.rfi.fr/fr/afrique/20270102-can-dette-s%C3%A9n%C3%A9galaise-constitution-en-rdc-cinq-grandes-questions-qui-pourraient-marquer-l-ann%C3%A9e-2027-en-afrique",
+      "published": "Il y a 2 h"
     },
     {
       "id": "rfi-1",
@@ -109,7 +109,7 @@
       "title": "Guerre en Ukraine: fin de la fragile trêve du Nouvel An",
       "summary": "La trêve du Nouvel An entre Moscou et Kiev a pris fin vendredi soir, les deux camps s'accusant mutuellement de violations du cessez-le-feu le long de la ligne de front. Kiev fait état d'au moins 16 civils tués et de 44 blessés pendant cette…",
       "link": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
-      "published": "Il y a 2 h"
+      "published": "Il y a 3 h"
     },
     {
       "id": "lemonde_planete-0",
@@ -119,7 +119,7 @@
       "title": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
       "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "link": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
-      "published": "Il y a 3 h"
+      "published": "Il y a 4 h"
     },
     {
       "id": "vert-0",
@@ -149,14 +149,14 @@
       "title": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
       "summary": "Santé publique France a confirmé l’existence d’un cluster de tumeurs du cerveau dans les communes de Salindres et Rousson. Des habitants réclament une étude de biosurveillance.",
       "link": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
-      "published": "Il y a 6 h"
+      "published": "Il y a 7 h"
     },
     {
       "id": "rfi-0",
       "source": "RFI",
       "sourceKey": "rfi",
       "category": "actu",
-      "title": "DIRECT - Frappes en Iran: Israël confirme avoir visé le guide suprême Mojtaba Khamenei et cherche à savoir s'il est mort",
+      "title": "DIRECT - Iran: des frappes «de grande ampleur» sur le site d'enrichissement d'uranium de Natanz, dit Israël",
       "summary": "Des explosions ont été entendues dans plusieurs villes iraniennes, dont Téhéran, Machhad ou Ispahan dans la nuit du vendredi 1er au samedi 2 janvier. Les États-Unis et Israël ont ensuite confirmé mener des frappes conjointes contre la Répub…",
       "link": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
       "published": "Il y a 12 h"
@@ -169,7 +169,7 @@
       "title": "Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
       "summary": "Plusieurs villages isolés ont été frappés par une série d’avalanches ces derniers jours dans la vallée de Gurez, faisant au moins 72 morts. La région himalayenne connaît depuis le 25 décembre sa pire tempête hivernale depuis plus d’un demi-…",
       "link": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html",
-      "published": "Il y a 16 h"
+      "published": "Il y a 17 h"
     },
     {
       "id": "vert-1",
@@ -179,7 +179,7 @@
       "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
       "summary": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principale…",
       "link": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
-      "published": "Il y a 21 h"
+      "published": "Il y a 22 h"
     },
     {
       "id": "vert-2",
